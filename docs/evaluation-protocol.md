@@ -85,4 +85,4 @@ Every run writes raw output under `results/raw/` and a summary under `results/`.
 
 ## Changes after freezing
 
-None.
+- 2026-12-15, A, before any result existed: trials run as an import inside a transaction that is rolled back, on the same database, instead of on separate copies. Copying a database with every locale took about four minutes per copy on the shared VM, which put the run at three hours. Every trial still starts from the identical state; the measured duration now ends before COMMIT, so commit time is not included for either strategy. The equivalence check still uses one committed database per strategy.
