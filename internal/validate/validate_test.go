@@ -59,6 +59,7 @@ func TestValid(t *testing.T) {
 		{Format: l10n.FormatXLIFF, Locale: "de", Source: `Go <g id="1">now</g>`, Forms: []string{`<g id="1">Jetzt</g> los`}},
 		{Format: l10n.FormatTS, Locale: "de", Source: "<empty URL>", Forms: []string{"<leere URL>"}},
 		{Format: l10n.FormatTS, Locale: "tr", Source: "More than 10% are reused.", Forms: []string{"%10 oranında fazlası."}},
+		{Format: l10n.FormatTS, Locale: "uz@Latn", Source: "Open", Forms: []string{"Ochish"}},
 		{Format: l10n.FormatTS, Locale: "ro", Source: "<html><body><p>A</p></body></html>", Forms: []string{"<html><body><p>B"}},
 	}
 	for _, in := range ok {

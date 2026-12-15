@@ -71,7 +71,7 @@ type Input struct {
 	MaxLengthRatio float64
 }
 
-var localeRe = regexp.MustCompile(`^[a-z]{2,3}([_-][A-Za-z0-9]{2,8})*(@[a-z]+)?$`)
+var localeRe = regexp.MustCompile(`^[a-z]{2,3}([_-][A-Za-z0-9]{2,8})*(@[A-Za-z]+)?$`)
 
 func ValidLocale(l string) bool { return localeRe.MatchString(l) }
 
