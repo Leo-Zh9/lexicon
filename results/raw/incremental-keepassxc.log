@@ -7,3 +7,8 @@
 2026/12/15 18:20:14 2.7.9 -> 2.7.10
 2.7.9->2.7.10 locales=41 strings=2329 changes=map[added:105 modified:8 modified_by_similarity:8 removed:28 unchanged:2216] jobs inc=16604 full=95489 writes inc=193791 full=272676 ms inc=5266 full=6689 drafts_identical=true upstream_edits=479/78838
 2026/12/15 18:22:01 2.7.10 -> 2.7.11
+2.7.10->2.7.11 locales=41 strings=2373 changes=map[added:102 modified:24 modified_by_similarity:24 removed:58 unchanged:2247] jobs inc=16887 full=97293 writes inc=197982 full=278388 ms inc=3945 full=4788 drafts_identical=true upstream_edits=8326/80394
+2026/12/15 18:23:46 2.7.11 -> 2.7.12
+2.7.11->2.7.12 locales=42 strings=2373 changes=map[added:0 modified:0 modified_by_similarity:0 removed:0 unchanged:2373] jobs inc=12520 full=99666 writes inc=201706 full=288852 ms inc=5052 full=6090 drafts_identical=true upstream_edits=354/87137
+2026/12/15 18:25:33 2.7.12 -> 2.8.0
+2.7.12->2.8.0 locales=43 strings=2502 changes=map[added:162 modified:12 modified_by_similarity:12 removed:33 unchanged:2328] jobs inc=19402 full=107586 writes inc=218477 full=306661 ms inc=5564 full=7236 drafts_identical=true upstream_edits=1863/88060

@@ -24,7 +24,8 @@ func ParseTS(data []byte) (*Document, error) {
 		return nil, err
 	}
 	d := &Document{Format: FormatTS, Prolog: prolog, Style: StyleQt}
-	if strings.Contains(string(data), "<translation><numerusform>") || strings.Contains(string(data), "<translation type=\"unfinished\"><numerusform>") {
+	if strings.Contains(string(data), "<translation><numerusform>") || strings.Contains(string(data), "<translation type=\"unfinished\"><numerusform>") ||
+		strings.Contains(string(data), "<translation type=\"unfinished\"/>") {
 		d.Style = StyleCompact
 	}
 	for _, a := range root.Attr {
@@ -400,6 +401,11 @@ func writeTSMessage(b *strings.Builder, u *Unit, style string) {
 		if u.State != "" {
 			b.WriteString(` type="` + u.State + `"`)
 		}
+		// Transifex writes an empty translation as a self-closing element.
+		if style == StyleCompact && !u.Numerus && (len(u.Forms) == 0 || u.Forms[0] == "") {
+			b.WriteString("/>\n")
+			goto extras
+		}
 		b.WriteString(">")
 		if !u.Numerus {
 			if len(u.Forms) > 0 {
@@ -419,6 +425,7 @@ func writeTSMessage(b *strings.Builder, u *Unit, style string) {
 		}
 		b.WriteString("</translation>\n")
 	}
+extras:
 	for _, e := range u.Extras {
 		b.WriteString("        <" + e.Name + ">" + escapeTS(e.Value) + "</" + e.Name + ">\n")
 	}

@@ -1,0 +1,6 @@
+2026/12/15 18:27:32 2026-09-24 -> 2026-10-23
+2026-09-24->2026-10-23 locales=12 strings=1973 changes=map[added:78 modified:0 modified_by_similarity:0 removed:74 unchanged:1895] jobs inc=1921 full=23676 writes inc=49482 full=71237 ms inc=1089 full=1236 drafts_identical=true upstream_edits=22/21755
+2026/12/15 18:27:58 2026-10-23 -> 2026-11-26
+2026-10-23->2026-11-26 locales=12 strings=2013 changes=map[added:44 modified:0 modified_by_similarity:0 removed:4 unchanged:1969] jobs inc=1951 full=24156 writes inc=50414 full=72619 ms inc=1058 full=1214 drafts_identical=true upstream_edits=68/22205
+2026/12/15 18:28:27 2026-11-26 -> 2026-12-14
+2026-11-26->2026-12-14 locales=12 strings=2145 changes=map[added:132 modified:3 modified_by_similarity:0 removed:0 unchanged:2010] jobs inc=2813 full=25740 writes inc=53922 full=76849 ms inc=1046 full=1302 drafts_identical=true upstream_edits=35/22927

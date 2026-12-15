@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15T22:49:26Z",
+ "date": "2026-12-15T23:30:52Z",
  "go": "go1.27.4",
  "parser_firefox-ios": {
   "files": 52,
@@ -17,8 +17,7 @@
   "files_structurally_identical": 343,
   "files_byte_identical": 8,
   "byte_difference_kinds": {
-   "apostrophe escaping": 78,
-   "other": 257
+   "apostrophe or quote escaping only": 335
   },
   "unit_field_differences": {}
  },

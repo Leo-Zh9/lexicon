@@ -1,0 +1,1099 @@
+{
+ "cpus": 10,
+ "dataset": "keepassxc",
+ "date": "2026-12-15T23:27:32Z",
+ "go": "go1.27.4",
+ "goarch": "arm64",
+ "goos": "darwin",
+ "mysql": "8.4.13",
+ "pairs": [
+  {
+   "from": "2.7.6",
+   "to": "2.7.7",
+   "locales": 41,
+   "strings": 2231,
+   "changes": {
+    "added": 163,
+    "modified": 20,
+    "modified_by_similarity": 20,
+    "removed": 44,
+    "unchanged": 2048
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 6450.255,
+     "heap_peak_bytes": 6342432,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 15730,
+      "work_items": 167991
+     },
+     "writes_total": 186319,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 91471,
+      "exact_reuse": 75731,
+      "candidate_exists": 10,
+      "jobs_scheduled": 15730,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 10943.422,
+     "heap_peak_bytes": 12946856,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 91471,
+      "work_items": 167991
+     },
+     "writes_total": 262060,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 91471,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 91471,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 5248.278,
+     "heap_peak_bytes": 5596832,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 15730,
+      "work_items": 167991
+     },
+     "writes_total": 186319,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 91471,
+      "exact_reuse": 75731,
+      "candidate_exists": 10,
+      "jobs_scheduled": 15730,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 5683.969,
+     "heap_peak_bytes": 12777120,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 91471,
+      "work_items": 167991
+     },
+     "writes_total": 262060,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 91471,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 91471,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 5588.462,
+     "heap_peak_bytes": 6269072,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 15730,
+      "work_items": 167991
+     },
+     "writes_total": 186319,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 91471,
+      "exact_reuse": 75731,
+      "candidate_exists": 10,
+      "jobs_scheduled": 15730,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 5518.844,
+     "heap_peak_bytes": 16423416,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2231,
+      "source_revisions": 183,
+      "string_identities": 183,
+      "translation_jobs": 91471,
+      "work_items": 167991
+     },
+     "writes_total": 262060,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 91471,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 91471,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 6400,
+   "unchanged_pairs_with_translation_in_both": 73944,
+   "jobs_for_unchanged_but_untranslated": 8227
+  },
+  {
+   "from": "2.7.7",
+   "to": "2.7.8",
+   "locales": 41,
+   "strings": 2245,
+   "changes": {
+    "added": 23,
+    "modified": 25,
+    "modified_by_similarity": 25,
+    "removed": 9,
+    "unchanged": 2197
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 4854.286,
+     "heap_peak_bytes": 6691936,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 14421,
+      "work_items": 170230
+     },
+     "writes_total": 186993,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92045,
+      "exact_reuse": 77624,
+      "candidate_exists": 0,
+      "jobs_scheduled": 14421,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 5547.028,
+     "heap_peak_bytes": 13575480,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 92045,
+      "work_items": 170230
+     },
+     "writes_total": 264617,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92045,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92045,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 4583.015,
+     "heap_peak_bytes": 6395456,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 14421,
+      "work_items": 170230
+     },
+     "writes_total": 186993,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92045,
+      "exact_reuse": 77624,
+      "candidate_exists": 0,
+      "jobs_scheduled": 14421,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 5271.753,
+     "heap_peak_bytes": 16730592,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 92045,
+      "work_items": 170230
+     },
+     "writes_total": 264617,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92045,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92045,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 7433.667,
+     "heap_peak_bytes": 7048320,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 14421,
+      "work_items": 170230
+     },
+     "writes_total": 186993,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92045,
+      "exact_reuse": 77624,
+      "candidate_exists": 0,
+      "jobs_scheduled": 14421,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 6242.854,
+     "heap_peak_bytes": 13930144,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2245,
+      "source_revisions": 48,
+      "string_identities": 48,
+      "translation_jobs": 92045,
+      "work_items": 170230
+     },
+     "writes_total": 264617,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92045,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92045,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 95,
+   "unchanged_pairs_with_translation_in_both": 77624,
+   "jobs_for_unchanged_but_untranslated": 12453
+  },
+  {
+   "from": "2.7.8",
+   "to": "2.7.9",
+   "locales": 41,
+   "strings": 2252,
+   "changes": {
+    "added": 12,
+    "modified": 1,
+    "modified_by_similarity": 1,
+    "removed": 5,
+    "unchanged": 2239
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 5602.302,
+     "heap_peak_bytes": 6572408,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 13266,
+      "work_items": 171435
+     },
+     "writes_total": 186980,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92332,
+      "exact_reuse": 79066,
+      "candidate_exists": 0,
+      "jobs_scheduled": 13266,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 5721.411,
+     "heap_peak_bytes": 19664744,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 92332,
+      "work_items": 171435
+     },
+     "writes_total": 266046,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92332,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92332,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 5652.174,
+     "heap_peak_bytes": 6202616,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 13266,
+      "work_items": 171435
+     },
+     "writes_total": 186980,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92332,
+      "exact_reuse": 79066,
+      "candidate_exists": 0,
+      "jobs_scheduled": 13266,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 5115.076,
+     "heap_peak_bytes": 19180744,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 92332,
+      "work_items": 171435
+     },
+     "writes_total": 266046,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92332,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92332,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 6245.833,
+     "heap_peak_bytes": 6574064,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 13266,
+      "work_items": 171435
+     },
+     "writes_total": 186980,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 92332,
+      "exact_reuse": 79066,
+      "candidate_exists": 0,
+      "jobs_scheduled": 13266,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 5907.243,
+     "heap_peak_bytes": 19434160,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2252,
+      "source_revisions": 13,
+      "string_identities": 13,
+      "translation_jobs": 92332,
+      "work_items": 171435
+     },
+     "writes_total": 266046,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 92332,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 92332,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 139,
+   "unchanged_pairs_with_translation_in_both": 79036,
+   "jobs_for_unchanged_but_untranslated": 12733
+  },
+  {
+   "from": "2.7.9",
+   "to": "2.7.10",
+   "locales": 41,
+   "strings": 2329,
+   "changes": {
+    "added": 105,
+    "modified": 8,
+    "modified_by_similarity": 8,
+    "removed": 28,
+    "unchanged": 2216
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 5266.207,
+     "heap_peak_bytes": 6630528,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 16604,
+      "work_items": 174631
+     },
+     "writes_total": 193791,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 95489,
+      "exact_reuse": 78885,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16604,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 8186.051,
+     "heap_peak_bytes": 15112376,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 95489,
+      "work_items": 174631
+     },
+     "writes_total": 272676,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 95489,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 95489,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 7076.978,
+     "heap_peak_bytes": 6427288,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 16604,
+      "work_items": 174631
+     },
+     "writes_total": 193791,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 95489,
+      "exact_reuse": 78885,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16604,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 6688.707,
+     "heap_peak_bytes": 20174856,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 95489,
+      "work_items": 174631
+     },
+     "writes_total": 272676,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 95489,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 95489,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 4958.338,
+     "heap_peak_bytes": 6663240,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 16604,
+      "work_items": 174631
+     },
+     "writes_total": 193791,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 95489,
+      "exact_reuse": 78885,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16604,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 6054.456,
+     "heap_peak_bytes": 20168248,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2329,
+      "source_revisions": 113,
+      "string_identities": 113,
+      "translation_jobs": 95489,
+      "work_items": 174631
+     },
+     "writes_total": 272676,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 95489,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 95489,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 479,
+   "unchanged_pairs_with_translation_in_both": 78838,
+   "jobs_for_unchanged_but_untranslated": 11971
+  },
+  {
+   "from": "2.7.10",
+   "to": "2.7.11",
+   "locales": 41,
+   "strings": 2373,
+   "changes": {
+    "added": 102,
+    "modified": 24,
+    "modified_by_similarity": 24,
+    "removed": 58,
+    "unchanged": 2247
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 4889.012,
+     "heap_peak_bytes": 6312048,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 16887,
+      "work_items": 178469
+     },
+     "writes_total": 197982,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 97293,
+      "exact_reuse": 80406,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16887,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 4787.944,
+     "heap_peak_bytes": 20025864,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 97293,
+      "work_items": 178469
+     },
+     "writes_total": 278388,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 97293,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 97293,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 3914.167,
+     "heap_peak_bytes": 7060584,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 16887,
+      "work_items": 178469
+     },
+     "writes_total": 197982,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 97293,
+      "exact_reuse": 80406,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16887,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 5736.378,
+     "heap_peak_bytes": 15102672,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 97293,
+      "work_items": 178469
+     },
+     "writes_total": 278388,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 97293,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 97293,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 3944.678,
+     "heap_peak_bytes": 6741072,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 16887,
+      "work_items": 178469
+     },
+     "writes_total": 197982,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 97293,
+      "exact_reuse": 80406,
+      "candidate_exists": 0,
+      "jobs_scheduled": 16887,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 4454.026,
+     "heap_peak_bytes": 20027432,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "source_revisions": 126,
+      "string_identities": 126,
+      "translation_jobs": 97293,
+      "work_items": 178469
+     },
+     "writes_total": 278388,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 97293,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 97293,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 8326,
+   "unchanged_pairs_with_translation_in_both": 80394,
+   "jobs_for_unchanged_but_untranslated": 11721
+  },
+  {
+   "from": "2.7.11",
+   "to": "2.7.12",
+   "locales": 42,
+   "strings": 2373,
+   "changes": {
+    "added": 0,
+    "modified": 0,
+    "modified_by_similarity": 0,
+    "removed": 0,
+    "unchanged": 2373
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 5052.298,
+     "heap_peak_bytes": 6539288,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 12520,
+      "work_items": 186812
+     },
+     "writes_total": 201706,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 99666,
+      "exact_reuse": 87137,
+      "candidate_exists": 9,
+      "jobs_scheduled": 12520,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 6041.75,
+     "heap_peak_bytes": 20175192,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 99666,
+      "work_items": 186812
+     },
+     "writes_total": 288852,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 99666,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 99666,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 5030.081,
+     "heap_peak_bytes": 6151760,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 12520,
+      "work_items": 186812
+     },
+     "writes_total": 201706,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 99666,
+      "exact_reuse": 87137,
+      "candidate_exists": 9,
+      "jobs_scheduled": 12520,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 6090.075,
+     "heap_peak_bytes": 20179928,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 99666,
+      "work_items": 186812
+     },
+     "writes_total": 288852,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 99666,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 99666,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 5105.418,
+     "heap_peak_bytes": 6957112,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 12520,
+      "work_items": 186812
+     },
+     "writes_total": 201706,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 99666,
+      "exact_reuse": 87137,
+      "candidate_exists": 9,
+      "jobs_scheduled": 12520,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 8206.554,
+     "heap_peak_bytes": 19935872,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2373,
+      "translation_jobs": 99666,
+      "work_items": 186812
+     },
+     "writes_total": 288852,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 99666,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 99666,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 354,
+   "unchanged_pairs_with_translation_in_both": 87137,
+   "jobs_for_unchanged_but_untranslated": 12520
+  },
+  {
+   "from": "2.7.12",
+   "to": "2.8.0",
+   "locales": 43,
+   "strings": 2502,
+   "changes": {
+    "added": 162,
+    "modified": 12,
+    "modified_by_similarity": 12,
+    "removed": 33,
+    "unchanged": 2328
+   },
+   "trials": [
+    {
+     "strategy": "incremental",
+     "trial": 1,
+     "duration_ms": 5564.361,
+     "heap_peak_bytes": 6712232,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 19402,
+      "work_items": 196224
+     },
+     "writes_total": 218477,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 107586,
+      "exact_reuse": 88175,
+      "candidate_exists": 9,
+      "jobs_scheduled": 19402,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 1,
+     "duration_ms": 7695.791,
+     "heap_peak_bytes": 19976072,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 107586,
+      "work_items": 196224
+     },
+     "writes_total": 306661,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 107586,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 107586,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 2,
+     "duration_ms": 7834.998,
+     "heap_peak_bytes": 6873352,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 19402,
+      "work_items": 196224
+     },
+     "writes_total": 218477,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 107586,
+      "exact_reuse": 88175,
+      "candidate_exists": 9,
+      "jobs_scheduled": 19402,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 2,
+     "duration_ms": 6071.586,
+     "heap_peak_bytes": 17091392,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 107586,
+      "work_items": 196224
+     },
+     "writes_total": 306661,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 107586,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 107586,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "incremental",
+     "trial": 3,
+     "duration_ms": 5433.146,
+     "heap_peak_bytes": 7061264,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 19402,
+      "work_items": 196224
+     },
+     "writes_total": 218477,
+     "schedule": {
+      "strategy": "incremental",
+      "pairs": 107586,
+      "exact_reuse": 88175,
+      "candidate_exists": 9,
+      "jobs_scheduled": 19402,
+      "jobs_superseded": 0
+     }
+    },
+    {
+     "strategy": "full",
+     "trial": 3,
+     "duration_ms": 7235.67,
+     "heap_peak_bytes": 20476024,
+     "writes": {
+      "release_files": 1,
+      "release_strings": 2502,
+      "source_revisions": 174,
+      "string_identities": 174,
+      "translation_jobs": 107586,
+      "work_items": 196224
+     },
+     "writes_total": 306661,
+     "schedule": {
+      "strategy": "full",
+      "pairs": 107586,
+      "exact_reuse": 0,
+      "candidate_exists": 0,
+      "jobs_scheduled": 107586,
+      "jobs_superseded": 0
+     }
+    }
+   ],
+   "drafts_identical_after_upstream_import": true,
+   "upstream_edits_on_unchanged_source": 1863,
+   "unchanged_pairs_with_translation_in_both": 88060,
+   "jobs_for_unchanged_but_untranslated": 11920
+  }
+ ],
+ "trials": 3
+}

@@ -123,29 +123,17 @@ func diffField(d string) string {
 	return strings.SplitN(d, " ", 2)[0]
 }
 
-// byteDiffKind names the first difference between original and rewritten
-// bytes by the kind of text around it.
+// byteDiffKind classifies why a rewritten file differs from the original.
 func byteDiffKind(a, b []byte) string {
-	i := 0
-	for i < len(a) && i < len(b) && a[i] == b[i] {
-		i++
+	norm := func(x []byte) []byte {
+		x = bytes.ReplaceAll(x, []byte("&apos;"), []byte("'"))
+		return bytes.ReplaceAll(x, []byte("&quot;"), []byte("\""))
 	}
-	ctx := func(x []byte) string {
-		lo, hi := max(0, i-20), min(len(x), i+20)
-		return string(x[lo:hi])
+	if bytes.Equal(norm(a), norm(b)) {
+		return "apostrophe or quote escaping only"
 	}
-	ca, cb := ctx(a), ctx(b)
-	switch {
-	case i >= len(a) || i >= len(b):
-		return "trailing"
-	case strings.Contains(ca, "&apos;") != strings.Contains(cb, "&apos;") || strings.Contains(ca, "'") != strings.Contains(cb, "'"):
-		return "apostrophe escaping"
-	case strings.Contains(ca, "&quot;") != strings.Contains(cb, "&quot;") || strings.Contains(ca, "\"") != strings.Contains(cb, "\""):
-		return "quote escaping"
-	case strings.Contains(ca, "&gt;") != strings.Contains(cb, "&gt;"):
-		return "> escaping"
-	case strings.TrimSpace(ca) == strings.TrimSpace(cb) || strings.Contains(ca, "\n") != strings.Contains(cb, "\n"):
-		return "whitespace or layout"
+	if bytes.Equal(bytes.TrimSpace(norm(a)), bytes.TrimSpace(norm(b))) {
+		return "escaping and trailing whitespace"
 	}
 	return "other"
 }
