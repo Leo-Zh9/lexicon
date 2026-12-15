@@ -1,0 +1,43 @@
+{
+  "keepassxc": {
+    "description": "KeePassXC password manager, Qt Linguist TS files shipped with each release",
+    "repo": "keepassxreboot/keepassxc",
+    "license": "GPL-2.0-only OR GPL-3.0-only (KeePassXC COPYING); translations are contributed through Transifex and ship in the repository",
+    "format": "ts",
+    "resource": "keepassxc.ts",
+    "source_locale": "en",
+    "source_path": "share/translations/keepassxc_en.ts",
+    "locale_dir": "share/translations",
+    "locale_pattern": "^keepassxc_(?P<locale>[A-Za-z_]+)\\.ts$",
+    "exclude_locales": ["en", "en_GB", "en_US"],
+    "exclude_reason": "English variants are not translation work in this evaluation",
+    "releases": [
+      {"name": "2.7.6", "ref": "2.7.6", "commit": "dd21defcf38e06e6aa4286fe85bfbb399b1e36e9"},
+      {"name": "2.7.7", "ref": "2.7.7", "commit": "68e2dd8d22fdef79c72ad5902e026c698e2ff087"},
+      {"name": "2.7.8", "ref": "2.7.8", "commit": "f6757d35aded625318e34ec745583604c814b7c3"},
+      {"name": "2.7.9", "ref": "2.7.9", "commit": "8f6dd13b0add1dd3fb666cc43ae1e5db478b1827"},
+      {"name": "2.7.10", "ref": "2.7.10", "commit": "b342be457153aa098c8bbce0f8b0fd3baa8c158f"},
+      {"name": "2.7.11", "ref": "2.7.11", "commit": "01e5b6ee1d3e8fdef203505c645962696cb8d97c"},
+      {"name": "2.7.12", "ref": "2.7.12", "commit": "860e51d8e9a5a67e73de79b173ae9bd5bdb5ebda"},
+      {"name": "2.8.0", "ref": "2.8.0", "commit": "1c2f23ef5914c0f442a00533def1689857afb5a7"}
+    ]
+  },
+  "firefox-ios": {
+    "description": "Firefox for iOS, XLIFF 1.2 exported from Xcode; snapshots of the l10n repository a month apart",
+    "repo": "mozilla-l10n/firefoxios-l10n",
+    "license": "MPL-2.0",
+    "format": "xliff",
+    "resource": "firefox-ios.xliff",
+    "source_locale": "en-US",
+    "source_path": "en-US/firefox-ios.xliff",
+    "locale_paths": "{locale}/firefox-ios.xliff",
+    "locales": ["de", "fr", "es-ES", "it", "ja", "zh-CN", "ru", "pl", "pt-BR", "ko", "cs", "ar"],
+    "locale_selection": "fixed list chosen before any measurement: twelve widely used languages covering one, two, three and six plural categories and three scripts",
+    "releases": [
+      {"name": "2026-09-24", "commit": "875b49bb698c90f2f6a6da3abfca380e0bd0ef92"},
+      {"name": "2026-10-23", "commit": "ddded332d6e05e9ef2baa073a79178d48d7e1bc3"},
+      {"name": "2026-11-26", "commit": "18c86ae9218faa29a36a796fd62bf73c7fdeaeac"},
+      {"name": "2026-12-14", "commit": "459c043f75642d747ae9f6ebc3b2a15f9fb3f154"}
+    ]
+  }
+}

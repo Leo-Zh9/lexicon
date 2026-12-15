@@ -1,0 +1,572 @@
+{
+ "description": "Firefox for iOS, XLIFF 1.2 exported from Xcode; snapshots of the l10n repository a month apart",
+ "repo": "mozilla-l10n/firefoxios-l10n",
+ "license": "MPL-2.0",
+ "format": "xliff",
+ "resource": "firefox-ios.xliff",
+ "source_locale": "en-US",
+ "source_path": "en-US/firefox-ios.xliff",
+ "locale_paths": "{locale}/firefox-ios.xliff",
+ "locales": [
+  "de",
+  "fr",
+  "es-ES",
+  "it",
+  "ja",
+  "zh-CN",
+  "ru",
+  "pl",
+  "pt-BR",
+  "ko",
+  "cs",
+  "ar"
+ ],
+ "locale_selection": "fixed list chosen before any measurement: twelve widely used languages covering one, two, three and six plural categories and three scripts",
+ "dataset": "firefox-ios",
+ "releases": [
+  {
+   "name": "2026-09-24",
+   "commit": "875b49bb698c90f2f6a6da3abfca380e0bd0ef92",
+   "files": [
+    {
+     "locale": "en-US",
+     "role": "source",
+     "path": "en-US/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "de",
+     "role": "translation",
+     "path": "de/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "fr",
+     "role": "translation",
+     "path": "fr/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "es-ES",
+     "role": "translation",
+     "path": "es-ES/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "it",
+     "role": "translation",
+     "path": "it/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "ja",
+     "role": "translation",
+     "path": "ja/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "zh-CN",
+     "role": "translation",
+     "path": "zh-CN/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "ru",
+     "role": "translation",
+     "path": "ru/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "pl",
+     "role": "translation",
+     "path": "pl/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "pt-BR",
+     "role": "translation",
+     "path": "pt-BR/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "ko",
+     "role": "translation",
+     "path": "ko/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "cs",
+     "role": "translation",
+     "path": "cs/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    },
+    {
+     "locale": "ar",
+     "role": "translation",
+     "path": "ar/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-09-24/firefox-ios.xliff",
+     "bytes": 699425,
+     "sha256": "d032aa190f375eef19b94437697e30f1cbe89989bac4a75afa720cd5f1da448b",
+     "units": 1969,
+     "translated": 1969
+    }
+   ]
+  },
+  {
+   "name": "2026-10-23",
+   "commit": "ddded332d6e05e9ef2baa073a79178d48d7e1bc3",
+   "files": [
+    {
+     "locale": "en-US",
+     "role": "source",
+     "path": "en-US/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "de",
+     "role": "translation",
+     "path": "de/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "fr",
+     "role": "translation",
+     "path": "fr/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "es-ES",
+     "role": "translation",
+     "path": "es-ES/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "it",
+     "role": "translation",
+     "path": "it/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "ja",
+     "role": "translation",
+     "path": "ja/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "zh-CN",
+     "role": "translation",
+     "path": "zh-CN/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "ru",
+     "role": "translation",
+     "path": "ru/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "pl",
+     "role": "translation",
+     "path": "pl/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "pt-BR",
+     "role": "translation",
+     "path": "pt-BR/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "ko",
+     "role": "translation",
+     "path": "ko/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "cs",
+     "role": "translation",
+     "path": "cs/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    },
+    {
+     "locale": "ar",
+     "role": "translation",
+     "path": "ar/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-10-23/firefox-ios.xliff",
+     "bytes": 706625,
+     "sha256": "38b54335fe692a33358edd943e4dd78a24e6ff85474267ea083170fabcc7a3b4",
+     "units": 1973,
+     "translated": 1973
+    }
+   ]
+  },
+  {
+   "name": "2026-11-26",
+   "commit": "18c86ae9218faa29a36a796fd62bf73c7fdeaeac",
+   "files": [
+    {
+     "locale": "en-US",
+     "role": "source",
+     "path": "en-US/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "de",
+     "role": "translation",
+     "path": "de/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "fr",
+     "role": "translation",
+     "path": "fr/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "es-ES",
+     "role": "translation",
+     "path": "es-ES/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "it",
+     "role": "translation",
+     "path": "it/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "ja",
+     "role": "translation",
+     "path": "ja/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "zh-CN",
+     "role": "translation",
+     "path": "zh-CN/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "ru",
+     "role": "translation",
+     "path": "ru/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "pl",
+     "role": "translation",
+     "path": "pl/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "pt-BR",
+     "role": "translation",
+     "path": "pt-BR/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "ko",
+     "role": "translation",
+     "path": "ko/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "cs",
+     "role": "translation",
+     "path": "cs/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    },
+    {
+     "locale": "ar",
+     "role": "translation",
+     "path": "ar/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-11-26/firefox-ios.xliff",
+     "bytes": 723521,
+     "sha256": "2de7245a538e97ec98790f940533252e5da8a4099db1f82a2d8c3221148c9587",
+     "units": 2013,
+     "translated": 2013
+    }
+   ]
+  },
+  {
+   "name": "2026-12-14",
+   "commit": "459c043f75642d747ae9f6ebc3b2a15f9fb3f154",
+   "files": [
+    {
+     "locale": "en-US",
+     "role": "source",
+     "path": "en-US/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "de",
+     "role": "translation",
+     "path": "de/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "fr",
+     "role": "translation",
+     "path": "fr/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "es-ES",
+     "role": "translation",
+     "path": "es-ES/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "it",
+     "role": "translation",
+     "path": "it/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "ja",
+     "role": "translation",
+     "path": "ja/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "zh-CN",
+     "role": "translation",
+     "path": "zh-CN/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "ru",
+     "role": "translation",
+     "path": "ru/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "pl",
+     "role": "translation",
+     "path": "pl/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "pt-BR",
+     "role": "translation",
+     "path": "pt-BR/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "ko",
+     "role": "translation",
+     "path": "ko/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "cs",
+     "role": "translation",
+     "path": "cs/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    },
+    {
+     "locale": "ar",
+     "role": "translation",
+     "path": "ar/firefox-ios.xliff",
+     "cache": "cache/firefox-ios/2026-12-14/firefox-ios.xliff",
+     "bytes": 770339,
+     "sha256": "4f0c473c8f8192c288bac5f54d12b89990962a9d020e116eff3abcb1aa3eb654",
+     "units": 2145,
+     "translated": 2145
+    }
+   ]
+  }
+ ]
+}
