@@ -5,7 +5,7 @@ this repository and are not taken from any project.
   translation for a made-up vehicle UI. Covers locations, translator and
   disambiguation comments, explicit ids, plurals, rich text, an unfinished
   and a vanished message. Synthetic demo content; not part of any evaluation.
-- `ts/demo_en_v2.ts`: the next "release" of the template: one string edited,
+- `ts/demo_en_v2.ts`, `ts/demo_de_v2.ts`: the next "release": one string edited,
   one with an id edited, one added, one removed, one moved.
 - `xliff/demo_de.xliff`: XLIFF 1.2 with positional printf placeholders,
   inline `<g>`/`<x>`, target states and a header.

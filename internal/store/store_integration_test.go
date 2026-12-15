@@ -187,7 +187,7 @@ func TestReviewConcurrency(t *testing.T) {
 func TestJobLeases(t *testing.T) {
 	s := newStore(t)
 	ctx := context.Background()
-	_, _, r2, _ := setup(t, s)
+	setup(t, s)
 	jobs, err := s.Claim(ctx, "w1", 10, 200*time.Millisecond)
 	if err != nil || len(jobs) != 3 {
 		t.Fatalf("claim: %d %v", len(jobs), err)
@@ -244,8 +244,38 @@ func TestJobLeases(t *testing.T) {
 	if next, _ := s.Fail(ctx, m.ID, m.Token, FailPermanent, "400"); next != "failed" {
 		t.Errorf("permanent: %s", next)
 	}
-	// A new release that edits a string supersedes its pending job.
-	_ = r2
+}
+
+func TestSupersededResult(t *testing.T) {
+	s := newStore(t)
+	ctx := context.Background()
+	p, _, _, _ := setup(t, s)
+	jobs, err := s.Claim(ctx, "w1", 10, time.Minute)
+	if err != nil || len(jobs) != 3 {
+		t.Fatalf("claim: %d %v", len(jobs), err)
+	}
+	// Release 3 goes back to the v1 template: every string the jobs were
+	// for changes revision again or disappears.
+	r3, _ := s.CreateRelease(ctx, p.ID, "3.0", false)
+	rep, err := s.Import(ctx, p, r3, fixture(t, "ts/demo_en.ts"), ImportOptions{Resource: "demo.ts", Locale: "en", Schedule: true})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if rep.Schedule.JobsSuperseded != 3 {
+		t.Errorf("superseded at import: %+v", rep.Schedule)
+	}
+	for _, j := range jobs {
+		res := JobResult{Forms: make([]string, len(j.PluralForms)), Provider: "mock", Model: "m", PromptVersion: "t", PromptSHA256: "x"}
+		for i := range res.Forms {
+			res.Forms[i] = j.Source
+		}
+		if _, err := s.Complete(ctx, j.ID, j.Token, res); !errors.Is(err, ErrConflict) {
+			t.Errorf("job %d: result for a replaced revision accepted: %v", j.ID, err)
+		}
+	}
+	if n := count(t, s, `SELECT COUNT(*) FROM translation_revisions WHERE origin = 'llm'`); n != 0 {
+		t.Errorf("stored %d candidates for replaced revisions", n)
+	}
 }
 
 func TestExportGate(t *testing.T) {
