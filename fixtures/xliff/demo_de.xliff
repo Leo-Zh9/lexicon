@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="Navigation/en.lproj/Localizable.strings" source-language="en" target-language="de" datatype="plaintext">
+    <header>
+      <tool tool-id="demo" tool-name="handwritten"/>
+    </header>
+    <body>
+      <trans-unit id="nav.arrival" xml:space="preserve">
+        <source>Arrive at %1$@ in %2$d min</source>
+        <target>Ankunft in %1$@ in %2$d Min.</target>
+        <note>Navigation banner. %1$@ is a place, %2$d minutes.</note>
+      </trans-unit>
+      <trans-unit id="nav.reroute" xml:space="preserve">
+        <source>Rerouting <g id="1">around traffic</g> &amp; closures<x id="2"/></source>
+        <target state="translated">Neue Route <g id="1">um Stau</g> &amp; Sperrungen<x id="2"/></target>
+      </trans-unit>
+      <trans-unit id="nav.chargers" xml:space="preserve">
+        <source>%@ chargers nearby</source>
+        <target state="needs-review-translation">%@ Ladestationen in der Nähe</target>
+      </trans-unit>
+      <trans-unit id="nav.cancel" xml:space="preserve">
+        <source>Cancel navigation</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

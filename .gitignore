@@ -1,0 +1,8 @@
+bin/
+.env
+datasets/cache/
+results/raw/*.tmp
+worker/.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,360 @@
+// Package validate checks translations deterministically. It enforces
+// structure and explicit constraints; it cannot judge whether a translation
+// is linguistically right.
+package validate
+
+import (
+	"fmt"
+	"regexp"
+	"sort"
+	"strings"
+	"unicode/utf8"
+
+	"github.com/Leo-Zh9/lexicon/internal/l10n"
+)
+
+type Severity string
+
+const (
+	Error   Severity = "error"   // blocks approval and export
+	Warning Severity = "warning" // shown, does not block
+	Review  Severity = "review"  // needs a human decision
+)
+
+// Rules. Each issue names one.
+const (
+	RuleMissing          = "missing_translation"
+	RuleEmptyForm        = "empty_form"
+	RulePlaceholderMiss  = "placeholder_missing"
+	RulePlaceholderExtra = "placeholder_extra"
+	RulePlaceholderCount = "placeholder_count"
+	RulePlaceholderType  = "placeholder_type"
+	RulePluralCountRef   = "plural_count_missing"
+	RulePluralForms      = "plural_forms"
+	RulePluralExtra      = "plural_forms_extra"
+	RuleXMLInvalid       = "xml_invalid"
+	RuleInlineTags       = "inline_tags"
+	RuleMarkupBroken     = "markup_unbalanced"
+	RuleMarkupDiffers    = "markup_differs"
+	RuleLocale           = "locale_invalid"
+	RuleGlossary         = "glossary_term"
+	RuleLength           = "length"
+	RuleWhitespace       = "whitespace"
+	RuleNewlines         = "newlines"
+	RuleUnapproved       = "unapproved"
+	RuleStale            = "stale"
+)
+
+type Issue struct {
+	Rule     string   `json:"rule"`
+	Severity Severity `json:"severity"`
+	Form     int      `json:"form"`
+	Message  string   `json:"message"`
+}
+
+type GlossaryTerm struct {
+	Source string `json:"source"`
+	Target string `json:"target"`
+}
+
+// Input is one translation to check.
+type Input struct {
+	Format       l10n.Format
+	Placeholders string // l10n.PlaceholdersQt or PlaceholdersPrintf
+	Locale       string
+	Source       string
+	Numerus      bool
+	Forms        []string
+	Glossary     []GlossaryTerm
+	// MaxLengthRatio warns when a form is longer than this multiple of the
+	// source (plus a small allowance for short strings). 0 disables it.
+	MaxLengthRatio float64
+}
+
+var localeRe = regexp.MustCompile(`^[a-z]{2,3}([_-][A-Za-z0-9]{2,8})*(@[a-z]+)?$`)
+
+func ValidLocale(l string) bool { return localeRe.MatchString(l) }
+
+// Check returns every issue found, errors first.
+func Check(in Input) []Issue {
+	var out []Issue
+	add := func(rule string, sev Severity, form int, format string, args ...any) {
+		out = append(out, Issue{Rule: rule, Severity: sev, Form: form, Message: fmt.Sprintf(format, args...)})
+	}
+	if !ValidLocale(in.Locale) {
+		add(RuleLocale, Error, -1, "locale %q is not a valid locale tag", in.Locale)
+	}
+	if len(in.Forms) == 0 {
+		add(RuleMissing, Error, -1, "no translation")
+		return out
+	}
+	rule, _ := l10n.PluralRuleFor(in.Locale)
+	if in.Numerus {
+		switch {
+		case len(in.Forms) < rule.N():
+			add(RulePluralForms, Error, -1, "%s needs %d plural forms (%s), got %d", in.Locale, rule.N(), strings.Join(rule.Forms, ", "), len(in.Forms))
+		case len(in.Forms) > rule.N():
+			// Usually CLDR categories from a translation platform. Qt picks
+			// forms by position and ignores the rest, so whether the result
+			// is right depends on which category sits in each position.
+			add(RulePluralExtra, Review, -1, "%s uses %d plural forms (%s), got %d; Qt ignores forms after the %s one, check that each position holds the right form",
+				in.Locale, rule.N(), strings.Join(rule.Forms, ", "), len(in.Forms), ordinal(rule.N()))
+		}
+	} else if len(in.Forms) != 1 {
+		add(RulePluralForms, Error, -1, "message is not plural but has %d forms", len(in.Forms))
+	}
+	style := in.Placeholders
+	if style == "" {
+		style = l10n.DefaultPlaceholderStyle(in.Format)
+	}
+	src := l10n.Placeholders(style, in.Source)
+	srcTags := sourceMarkup(in)
+	for i, f := range in.Forms {
+		if strings.TrimSpace(f) == "" {
+			add(RuleEmptyForm, Error, i, "form %d is empty", i)
+			continue
+		}
+		countOptional := in.Numerus && i < len(rule.CountOptional) && rule.CountOptional[i]
+		checkPlaceholders(style, src, f, i, countOptional, in.Numerus, add)
+		checkMarkup(in, srcTags, f, i, add)
+		checkText(in, f, i, add)
+	}
+	for _, g := range in.Glossary {
+		if !containsTerm(in.Source, g.Source) {
+			continue
+		}
+		for i, f := range in.Forms {
+			if !strings.Contains(strings.ToLower(f), strings.ToLower(g.Target)) {
+				add(RuleGlossary, Review, i, "source uses %q; glossary requires %q", g.Source, g.Target)
+			}
+		}
+	}
+	sort.SliceStable(out, func(a, b int) bool { return rank(out[a].Severity) < rank(out[b].Severity) })
+	return out
+}
+
+func ordinal(n int) string {
+	switch n {
+	case 1:
+		return "first"
+	case 2:
+		return "second"
+	case 3:
+		return "third"
+	}
+	return fmt.Sprintf("%dth", n)
+}
+
+func rank(s Severity) int {
+	switch s {
+	case Error:
+		return 0
+	case Review:
+		return 1
+	}
+	return 2
+}
+
+type addFn func(rule string, sev Severity, form int, format string, args ...any)
+
+// lookalike matches markers that read like a placeholder but are not
+// substituted: the Arabic percent sign, a full-width percent, digit before
+// the percent (right-to-left typing), or a dollar sign.
+var lookalike = regexp.MustCompile(`[٪﹪％]L?[0-9]+|[0-9]+[%٪]|\$[0-9]+|% [0-9]+`)
+
+func checkPlaceholders(style string, src []l10n.Placeholder, text string, form int, countOptional, numerus bool, add addFn) {
+	dst := l10n.Placeholders(style, text)
+	looks := lookalike.FindAllString(text, -1)
+	count := func(ps []l10n.Placeholder) (map[string]int, map[int]string) {
+		m := map[string]int{}
+		conv := map[int]string{}
+		for _, p := range ps {
+			m[l10n.PlaceholderKey(p)]++
+			if p.Conv != "" && p.Conv != "n" {
+				conv[p.Arg] = p.Conv
+			}
+		}
+		return m, conv
+	}
+	sm, sconv := count(src)
+	dm, dconv := count(dst)
+	if style == l10n.PlaceholdersPrintf {
+		// A conversion change on the same argument is its own error, not a
+		// missing plus an extra placeholder.
+		for arg, c := range dconv {
+			if sc, ok := sconv[arg]; ok && sc != c && !compatible(sc, c) {
+				add(RulePlaceholderType, Error, form, "argument %d is %%%s in the source but %%%s here", arg, sc, c)
+				delete(sm, fmt.Sprintf("%%%d$%s", arg, sc))
+				delete(dm, fmt.Sprintf("%%%d$%s", arg, c))
+			}
+		}
+	}
+	keys := make([]string, 0, len(sm))
+	for k := range sm {
+		keys = append(keys, k)
+	}
+	sort.Strings(keys)
+	for _, k := range keys {
+		n := sm[k]
+		switch d := dm[k]; {
+		case d == 0 && k == "%n" && countOptional:
+		case d == 0 && k == "%n" && numerus:
+			add(RulePluralCountRef, Warning, form, "plural form %d does not show the count (%%n)", form)
+		case d == 0 && countOptional && len(looks) == 0:
+			// A form that covers one number ("once", "twice") may spell
+			// the count out; the missing argument may be that count.
+			add(RulePluralCountRef, Warning, form, "placeholder %s is missing in a plural form that covers one number", display(src, k))
+		case d == 0 && len(looks) > 0:
+			add(RulePlaceholderMiss, Error, form, "placeholder %s is missing; found %q, which is not substituted", display(src, k), looks[0])
+		case d == 0:
+			add(RulePlaceholderMiss, Error, form, "placeholder %s is missing", display(src, k))
+		case d != n && style == l10n.PlaceholdersPrintf:
+			add(RulePlaceholderCount, Error, form, "placeholder %s appears %d times, source has %d", display(src, k), d, n)
+		case d != n:
+			add(RulePlaceholderCount, Warning, form, "placeholder %s appears %d times, source has %d", display(src, k), d, n)
+		}
+	}
+	extra := []string{}
+	for k := range dm {
+		if _, ok := sm[k]; !ok {
+			extra = append(extra, display(dst, k))
+		}
+	}
+	sort.Strings(extra)
+	for _, k := range extra {
+		add(RulePlaceholderExtra, Error, form, "placeholder %s is not in the source", k)
+	}
+}
+
+// %d and %ld (both stored as "d") or %@ and %s are not interchangeable, but
+// integer spellings are.
+func compatible(a, b string) bool {
+	ints := "diu"
+	return strings.Contains(ints, a) && strings.Contains(ints, b)
+}
+
+func display(ps []l10n.Placeholder, key string) string {
+	for _, p := range ps {
+		if l10n.PlaceholderKey(p) == key {
+			return p.Token
+		}
+	}
+	return key
+}
+
+type markupInfo struct {
+	html      []l10n.Tag
+	htmlOK    bool
+	inline    []l10n.InlineElement
+	inlineErr error
+}
+
+func sourceMarkup(in Input) markupInfo {
+	var m markupInfo
+	if in.Format == l10n.FormatXLIFF {
+		m.inline, m.inlineErr = l10n.ParseInline(in.Source)
+	} else {
+		m.html = l10n.HTMLTags(in.Source)
+		m.htmlOK = l10n.HTMLBalanced(m.html)
+	}
+	return m
+}
+
+func checkMarkup(in Input, src markupInfo, f string, form int, add addFn) {
+	if in.Format == l10n.FormatXLIFF {
+		els, err := l10n.ParseInline(f)
+		if err != nil {
+			add(RuleXMLInvalid, Error, form, "content is not well-formed XLIFF inline markup: %v", err)
+			return
+		}
+		if src.inlineErr == nil && inlineSig(els) != inlineSig(src.inline) {
+			add(RuleInlineTags, Error, form, "inline elements %s do not match the source's %s", inlineSig(els), inlineSig(src.inline))
+		}
+		return
+	}
+	tags := l10n.HTMLTags(f)
+	if src.htmlOK && !l10n.HTMLBalanced(tags) {
+		add(RuleMarkupBroken, Error, form, "rich-text tags are not balanced")
+		return
+	}
+	if tagSig(tags) != tagSig(src.html) {
+		add(RuleMarkupDiffers, Review, form, "rich-text tags %s differ from the source's %s", tagSig(tags), tagSig(src.html))
+	}
+}
+
+func inlineSig(els []l10n.InlineElement) string {
+	s := make([]string, len(els))
+	for i, e := range els {
+		s[i] = e.Name + "#" + e.ID
+	}
+	sort.Strings(s)
+	return "[" + strings.Join(s, " ") + "]"
+}
+
+func tagSig(tags []l10n.Tag) string {
+	s := make([]string, 0, len(tags))
+	for _, t := range tags {
+		if t.Closing {
+			continue
+		}
+		s = append(s, t.Name)
+	}
+	sort.Strings(s)
+	return "[" + strings.Join(s, " ") + "]"
+}
+
+func checkText(in Input, f string, form int, add addFn) {
+	src := l10n.DisplayText(in.Format, in.Source)
+	dst := l10n.DisplayText(in.Format, f)
+	if lead(src) != lead(dst) || trail(src) != trail(dst) {
+		add(RuleWhitespace, Warning, form, "leading or trailing whitespace differs from the source")
+	}
+	if strings.Count(src, "\n") > 0 && strings.Count(dst, "\n") == 0 {
+		add(RuleNewlines, Warning, form, "source has %d line breaks, translation has none", strings.Count(src, "\n"))
+	}
+	if in.MaxLengthRatio > 0 {
+		s, d := utf8.RuneCountInString(src), utf8.RuneCountInString(dst)
+		if float64(d) > in.MaxLengthRatio*float64(s)+10 {
+			add(RuleLength, Warning, form, "translation is %d characters, source is %d", d, s)
+		}
+	}
+}
+
+func lead(s string) string  { return s[:len(s)-len(strings.TrimLeft(s, " \t\n"))] }
+func trail(s string) string { return s[len(strings.TrimRight(s, " \t\n")):] }
+
+func containsTerm(text, term string) bool {
+	re, err := regexp.Compile(`(?i)\b` + regexp.QuoteMeta(term) + `\b`)
+	if err != nil {
+		return false
+	}
+	return re.MatchString(text)
+}
+
+// Blocking reports whether any issue blocks approval or export.
+func Blocking(issues []Issue) bool {
+	for _, i := range issues {
+		if i.Severity == Error {
+			return true
+		}
+	}
+	return false
+}
+
+// Status summarizes issues for the review table.
+func Status(issues []Issue) string {
+	st := "ok"
+	for _, i := range issues {
+		switch i.Severity {
+		case Error:
+			return "error"
+		case Review:
+			st = "review"
+		case Warning:
+			if st == "ok" {
+				st = "warning"
+			}
+		}
+	}
+	return st
+}
