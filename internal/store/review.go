@@ -445,8 +445,9 @@ func (s *Store) Edit(ctx context.Context, p *Project, req EditRequest, reviewer 
 	if _, err := tx.ExecContext(ctx, `INSERT INTO review_decisions (translation_revision_id, release_id, decision, reviewer) VALUES (?, ?, 'edit', ?)`, trID, req.ReleaseID, reviewer); err != nil {
 		return nil, err
 	}
-	// A human candidate replaces a queued machine request.
-	if _, err := tx.ExecContext(ctx, `UPDATE translation_jobs SET status = 'cancelled', finished_at = NOW(6), lease_token = NULL WHERE source_revision_id = ? AND locale = ? AND status = 'pending'`, cur.rev, req.Locale); err != nil {
+	// A human candidate replaces a queued or running machine request; a
+	// leased job's result is then refused.
+	if _, err := tx.ExecContext(ctx, `UPDATE translation_jobs SET status = 'cancelled', finished_at = NOW(6), lease_token = NULL WHERE source_revision_id = ? AND locale = ? AND status IN ('pending','leased')`, cur.rev, req.Locale); err != nil {
 		return nil, err
 	}
 	if err := s.recomputeRevisions(ctx, tx, req.Locale, []int64{cur.rev}, w); err != nil {

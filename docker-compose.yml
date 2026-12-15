@@ -3,12 +3,13 @@ name: lexicon
 services:
   mysql:
     image: mysql:8.4.13
+    restart: unless-stopped
     environment:
       MYSQL_DATABASE: lexicon
       MYSQL_USER: lexicon
       MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lexicon}
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-lexicon-root}
-    command: ["--innodb-buffer-pool-size=512M", "--max-connections=200", "--innodb-ft-enable-stopword=OFF"]
+    command: ["--innodb-buffer-pool-size=512M", "--max-connections=200", "--innodb-ft-enable-stopword=OFF", "--disable-log-bin"]
     ports: ["127.0.0.1:${MYSQL_PORT:-3306}:3306"]
     volumes: [mysql-data:/var/lib/mysql]
     healthcheck:
@@ -19,6 +20,7 @@ services:
 
   postgres:
     image: pgvector/pgvector:1.0.0-pg17
+    restart: unless-stopped
     environment:
       POSTGRES_DB: lexicon_tm
       POSTGRES_USER: lexicon

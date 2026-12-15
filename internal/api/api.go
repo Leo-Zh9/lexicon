@@ -10,6 +10,7 @@ import (
 	"io"
 	"log/slog"
 	"net/http"
+	"net/url"
 	"strconv"
 	"strings"
 	"time"
@@ -42,7 +43,7 @@ func (s *Server) Router() *gin.Engine {
 	r.GET("/readyz", s.ready)
 	r.GET("/metrics", gin.WrapH(promhttp.Handler()))
 
-	a := r.Group("/api")
+	a := r.Group("/api", sameOrigin)
 	a.GET("/projects", s.listProjects)
 	a.POST("/projects", s.createProject)
 	a.GET("/projects/:project", s.getProject)
@@ -121,6 +122,25 @@ func (s *Server) ready(c *gin.Context) {
 		return
 	}
 	c.JSON(200, gin.H{"status": "ready", "mysql": "ok"})
+}
+
+// sameOrigin refuses state-changing requests a browser sends from another
+// site. The API has no login, so without this any page the reviewer opens
+// could post approvals to it. Browsers always send Origin on cross-site
+// POSTs; command-line clients send none.
+func sameOrigin(c *gin.Context) {
+	if c.Request.Method == http.MethodGet || c.Request.Method == http.MethodHead {
+		c.Next()
+		return
+	}
+	if o := c.GetHeader("Origin"); o != "" {
+		u, err := url.Parse(o)
+		if err != nil || u.Host != c.Request.Host {
+			c.AbortWithStatusJSON(403, gin.H{"error": "cross-origin request refused"})
+			return
+		}
+	}
+	c.Next()
 }
 
 func (s *Server) workerAuth(c *gin.Context) {
@@ -243,6 +263,7 @@ func (s *Server) importFile(c *gin.Context) {
 	}
 	var data []byte
 	var err error
+	c.Request.Body = http.MaxBytesReader(c.Writer, c.Request.Body, l10n.MaxFileBytes+1<<20)
 	if strings.HasPrefix(c.ContentType(), "multipart/") {
 		fh, ferr := c.FormFile("file")
 		if ferr != nil {

@@ -9,3 +9,4 @@ __pycache__/
 worker/.pytest_cache/
 ci-build-*.log
 node_modules/
+release-report.json

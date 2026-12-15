@@ -59,7 +59,11 @@ type trBest struct {
 // revision had an approved translation, else missing. Rows whose state did
 // not change keep their version.
 func (s *Store) recompute(ctx context.Context, tx *sql.Tx, where string, args []any, w writes) error {
-	rows, err := tx.QueryContext(ctx, `SELECT wi.release_id, wi.identity_id, wi.source_revision_id, wi.prev_revision_id, wi.locale FROM work_items wi WHERE `+where, args...)
+	// Locking the rows first, in key order, makes a concurrent decision on
+	// the same revision wait, so its state is read after it commits instead
+	// of being overwritten with what was there before.
+	rows, err := tx.QueryContext(ctx, `SELECT wi.release_id, wi.identity_id, wi.source_revision_id, wi.prev_revision_id, wi.locale FROM work_items wi WHERE `+where+
+		` ORDER BY wi.release_id, wi.locale, wi.identity_id FOR UPDATE`, args...)
 	if err != nil {
 		return err
 	}
@@ -421,9 +425,25 @@ func (s *Store) schedule(ctx context.Context, tx *sql.Tx, p *Project, r *Release
 		if strategy == StrategyFull {
 			// MySQL counts an upsert that updated a row as 2.
 			sr.JobsScheduled += hi - lo
-		} else {
-			sr.JobsScheduled += int(n)
+			return nil
 		}
+		sr.JobsScheduled += int(n)
+		// A pair that still needs work but whose job already ended (failed,
+		// cancelled, superseded, or done with a candidate a reviewer
+		// rejected) is queued again.
+		keys := make([]any, 0, (hi-lo)*2)
+		for _, pr := range need[lo:hi] {
+			keys = append(keys, pr.rev, pr.locale)
+		}
+		res, err = tx.ExecContext(ctx, `UPDATE translation_jobs SET status = 'pending', attempts = 0, available_at = NOW(6), release_id = ?,
+			lease_token = NULL, finished_at = NULL, error_kind = NULL, last_error = NULL, result_revision_id = NULL
+			WHERE status IN ('failed','cancelled','superseded','done') AND (source_revision_id, locale) IN (`+placeholders(hi-lo, 2)+`)`, append([]any{r.ID}, keys...)...)
+		if err != nil {
+			return err
+		}
+		w.add("translation_jobs", res)
+		n, _ = res.RowsAffected()
+		sr.JobsScheduled += int(n)
 		return nil
 	})
 	if err != nil {

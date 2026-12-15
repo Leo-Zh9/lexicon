@@ -307,3 +307,31 @@ func TestExportGate(t *testing.T) {
 	}
 	_ = sql.ErrNoRows
 }
+
+func TestRequeueAfterFailure(t *testing.T) {
+	s := newStore(t)
+	ctx := context.Background()
+	p, _, r2, _ := setup(t, s)
+	jobs, err := s.Claim(ctx, "w1", 10, time.Minute)
+	if err != nil || len(jobs) != 3 {
+		t.Fatalf("claim: %d %v", len(jobs), err)
+	}
+	for _, j := range jobs {
+		if next, _ := s.Fail(ctx, j.ID, j.Token, FailPermanent, "401 no key"); next != "failed" {
+			t.Fatalf("permanent failure: %s", next)
+		}
+	}
+	// Once the cause is fixed, scheduling again queues the same pairs.
+	sr, err := s.Schedule(ctx, p, r2, StrategyIncremental)
+	if err != nil || sr.JobsScheduled != 3 {
+		t.Fatalf("reschedule: %+v %v", sr, err)
+	}
+	if n := count(t, s, `SELECT COUNT(*) FROM translation_jobs WHERE status = 'pending' AND attempts = 0`); n != 3 {
+		t.Errorf("pending after reschedule: %d", n)
+	}
+	// Scheduling again changes nothing.
+	sr, _ = s.Schedule(ctx, p, r2, StrategyIncremental)
+	if sr.JobsScheduled != 0 {
+		t.Errorf("second reschedule queued %d", sr.JobsScheduled)
+	}
+}

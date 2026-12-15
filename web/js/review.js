@@ -3,7 +3,8 @@
 (async function () {
   const text = DataTable.render.text();
   const filters = ['status', 'validation', 'change'];
-  const selected = new Map(); // identity_id -> row
+  const selected = new Map(); // identity_id:locale -> row
+  const key = row => row.identity_id + ':' + row.locale;
   let ctx = await lx.pickers(() => { selected.clear(); table.ajax.reload(); });
   if (!ctx) {
     document.getElementById('detail').querySelector('.card-body').textContent = 'No projects yet. Import a file through the API first.';
@@ -48,7 +49,7 @@
     ],
     columnDefs: [{targets: [8], visible: window.innerWidth > 1400}],
     rowCallback(tr, row) {
-      tr.querySelector('.row-sel').checked = selected.has(row.identity_id);
+      tr.querySelector('.row-sel').checked = selected.has(key(row));
       tr.tabIndex = -1;
     },
   });
@@ -74,8 +75,8 @@
   function toggle(rowIdx, on) {
     const row = table.row(rowIdx).data();
     const tr = table.row(rowIdx).node();
-    if (on ?? !selected.has(row.identity_id)) selected.set(row.identity_id, row); else selected.delete(row.identity_id);
-    tr.querySelector('.row-sel').checked = selected.has(row.identity_id);
+    if (on ?? !selected.has(key(row))) selected.set(key(row), row); else selected.delete(key(row));
+    tr.querySelector('.row-sel').checked = selected.has(key(row));
     updateBulk();
   }
   $('#review tbody').on('click', 'input.row-sel', function (e) {
