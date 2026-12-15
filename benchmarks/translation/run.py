@@ -55,11 +55,13 @@ def target_units(text, locale):
 
 def build_glossary(mem, locale):
     """English UI terms seen in >= 10 memory sources whose most common
-    target rendering covers >= 80% of them and appears in < 20% of the
-    other memory translations."""
+    target rendering covers >= 80% of them, appears in <= 5% of the other
+    memory translations, and is not one of the 50 most common target
+    units overall."""
     docs = [(set(w for w in re.findall(r"[a-z]+", m["source"].lower()) if len(w) >= 4 and w not in STOP),
              target_units(" ".join(m["forms"]), locale)) for m in mem]
     df = Counter(w for src, _ in docs for w in src)
+    common = {u for u, _ in Counter(u for _, tgt in docs for u in tgt).most_common(50)}
     glossary = {}
     for term, n in df.items():
         if n < 10:
@@ -71,8 +73,10 @@ def build_glossary(mem, locale):
         for unit, c in cov.most_common(40):
             if c / len(with_t) < 0.8:
                 break
+            if unit in common or (locale.startswith("ja") and re.search(r"[\u3040-\u309f]", unit)):
+                continue
             other = sum(1 for tgt in without if unit in tgt) / max(1, len(without))
-            if other < 0.2 and (best is None or len(unit) > len(best)):
+            if other <= 0.05 and (best is None or len(unit) > len(best)):
                 best = unit
         if best:
             glossary[term] = best
