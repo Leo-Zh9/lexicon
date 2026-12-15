@@ -1,5 +1,83 @@
 # lexicon
 
-Localization registry for software that ships translated UI across releases. Imports Qt Linguist TS and XLIFF 1.2 files, versions source strings per release, schedules translation only for strings whose source changed, and blocks exports that would ship missing, stale or structurally broken translations.
+Localization registry for software that ships translated UI release after release. It imports Qt Linguist TS and XLIFF 1.2 files into versioned source strings, asks for translation only where a string's source actually changed, drafts candidates with an LLM and approved translation memory, and blocks any export that would ship a missing, stale or structurally broken translation.
 
-Work in progress. See `docs/EVIDENCE.md` for what is measured so far.
+Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and model calls, PostgreSQL + pgvector as a derived translation memory, a jQuery/DataTables review UI, Docker Compose, and a Jenkins pipeline.
+
+![Review of a modified string](docs/screenshots/review-modified.png)
+
+## What it measured on real releases
+
+All numbers come from runs on two open-source projects' shipped translations: KeePassXC (Qt TS, 8 releases, up to 45 locales) and Firefox for iOS (XLIFF, 4 snapshots, 12 locales). The protocol was committed before any method was compared ([docs/evaluation-protocol.md](docs/evaluation-protocol.md)), with every later change logged at its end.
+
+| | result |
+|---|---|
+| Incremental releases ([A](results/incremental.md)) | Across 7 KeePassXC release pairs, version-aware scheduling queued 108,830 translation requests where full reprocessing queued 675,882: 84% fewer model calls, with byte-identical exports once the same translations arrived. Firefox iOS: 91% fewer. |
+| Translation memory ([B](results/retrieval.md)) | On KeePassXC strings not seen in earlier releases, hybrid retrieval (trigram + embedding, reciprocal rank fusion) found a useful approved example in the top 5 for 85% of answerable strings, +4.6 points over trigram search alone (95% CI +1.9 to +7.4). On Firefox iOS no method beat trigram search. |
+| Validation ([D](results/validation.md)) | In KeePassXC 2.8.0's shipped files the validator found 107 strings in 22 locales with defects users see: placeholders written as `٪1`, `1%` or `$1` that Qt never fills, dropped values, missing plural forms, broken rich text. 163 of 168 findings were real when read by hand (97% precision). On labelled corruptions, with the rules as frozen, it caught every added placeholder, lookalike placeholder and missing plural form (300 of 300 each), and flagged none of 1,200 benign edits. |
+| Review table ([E](results/review-table.md)) | One release with 112,590 rows across 45 locales: server-side DataTables drew the first page in 56 ms with a 48 KB response, against 813 ms and 39.9 MB for loading every row into the browser. Each search then costs a database round trip (0.4 s over all locales). |
+| Export fidelity ([F](results/fidelity.md)) | All 395 dataset files round-trip with every unit field intact; the 60 written by `lupdate` and Xcode are byte-identical, the 335 written by Transifex differ only in apostrophe escaping. 135,625 units exported through the registry matched the originals field for field. |
+| Job queue ([recovery](results/recovery.md)) | A worker killed mid-request while holding 8 leases: another worker finished all 291 jobs, 121 injected failures retried, no job stored two candidates, nothing auto-approved. |
+
+Translation quality with and without retrieved examples (experiment C) is built and checked with a mock provider but has not been run on a real model; it needs a paid API budget (about $1.50 for 900 requests to `grok-4.5`).
+
+## How it works
+
+- **Versioned strings.** A string's identity (resource, context, key) is separate from its content. Each release records which revision of each string it contains, so importing release N+1 classifies every string as added, modified, unchanged or removed, and reuses approved translations of unchanged revisions. Identical English text in two contexts stays two strings.
+- **Idempotent, transactional imports.** One transaction per file; the same file twice writes nothing; different content for an existing release is refused. The original file is kept verbatim.
+- **Leased jobs in MySQL.** Workers claim jobs with `FOR UPDATE SKIP LOCKED`, an expiring lease and a per-claim token. A result is stored only while the lease and the source revision are current. Transient failures back off exponentially; permanent ones fail.
+- **Translation memory as a derived index.** Approvals go to a transactional outbox; the indexer applies each event using the translation's state at read time, so replays converge. Holdout releases never enter it. Retrieved examples are rechecked against MySQL before they reach a prompt.
+- **Structured model output.** A versioned prompt keeps imported text in a data block; the model must return JSON matching a schema; provenance (model, prompt hash, retrieved ids, tokens, latency) is stored with each candidate. Machine output is never approved automatically.
+- **Deterministic validation** of Qt and printf placeholders (including lookalikes), Qt plural rules per locale, XLIFF inline markup and rich text, run on every write and again at export. Errors block approval and export; review items and warnings do not.
+- **Review UI.** Server-side DataTables with filters kept in the URL, bulk approve/reject, inline editing of each plural form, a diff against the previous source revision, retrieved examples, keyboard navigation. Every decision carries the row version it was made on; stale ones are refused.
+- **Deterministic exports** with a manifest and SHA-256, and Prometheus metrics on both services.
+
+More in [docs/architecture.md](docs/architecture.md); API in [docs/api.md](docs/api.md); limitations in [docs/limitations.md](docs/limitations.md).
+
+## Quick start
+
+Needs Docker (Docker Desktop or Colima), Go 1.27, Python 3.12 with [uv](https://docs.astral.sh/uv/), and `gh` for dataset acquisition.
+
+```bash
+cp .env.example .env
+docker compose up -d --build          # MySQL, pgvector, migrations, API on :8080, worker (mock model)
+make build
+```
+
+Import the demo files and open the review UI:
+
+```bash
+curl -X POST localhost:8080/api/projects -d '{"slug":"demo","name":"Demo"}'
+curl -X POST localhost:8080/api/projects/demo/releases -d '{"name":"1.0"}'
+curl -X POST "localhost:8080/api/projects/demo/releases/1.0/files?resource=demo.ts&locale=en" --data-binary @fixtures/ts/demo_en.ts
+curl -X POST "localhost:8080/api/projects/demo/releases/1.0/files?resource=demo.ts&locale=de" --data-binary @fixtures/ts/demo_de.ts
+open "http://localhost:8080/review?project=demo&release=1.0&locale=de"
+```
+
+Real data and the benchmarks:
+
+```bash
+make datasets                          # KeePassXC and Firefox iOS at pinned commits into datasets/cache (not redistributed)
+make load                              # every KeePassXC release through the API
+make test && make test-integration     # unit tests; integration tests against the compose MySQL
+```
+
+Each `results/*.md` file names the command that produced it. To use a real model, set `LLM_PROVIDER=openai_compatible`, `LLM_MODEL=grok-4.5` and `LLM_API_KEY` in `.env`. CI: [docs/ci.md](docs/ci.md).
+
+## Layout
+
+```
+cmd/api            API server and migrations
+cmd/lexicon        CLI: round trip, validate, dataset loading
+internal/l10n      TS and XLIFF parsing and writing, placeholders, Qt plural rules
+internal/validate  validation rules
+internal/store     imports, scheduling, review, jobs, export, outbox
+internal/api       HTTP handlers
+worker/            Python worker: providers, prompts, retrieval, indexer
+web/               review UI and dashboard
+migrations/        MySQL and PostgreSQL schema
+datasets/          acquisition script and manifests
+benchmarks/        experiments A–F
+results/           outputs and summaries
+ci/, Jenkinsfile   local Jenkins and pipeline
+```
