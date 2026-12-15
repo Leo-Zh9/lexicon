@@ -54,6 +54,32 @@ services:
       interval: 3s
       retries: 20
 
+  worker:
+    build: ./worker
+    environment:
+      API_URL: http://api:8080
+      WORKER_TOKEN: ${WORKER_TOKEN:-change-me}
+      POSTGRES_DSN: postgresql://lexicon:${POSTGRES_PASSWORD:-lexicon}@postgres:5432/lexicon_tm
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.x.ai/v1}
+      LLM_MODEL: ${LLM_MODEL:-grok-4.5}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-fastembed}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-BAAI/bge-small-en-v1.5}
+      WORKER_CONCURRENCY: ${WORKER_CONCURRENCY:-4}
+    volumes: [embed-cache:/cache]
+    depends_on:
+      api: {condition: service_healthy}
+      postgres: {condition: service_healthy}
+
+  prometheus:
+    image: prom/prometheus:v3.17.0
+    profiles: [monitoring]
+    volumes: [./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro]
+    ports: ["127.0.0.1:${PROMETHEUS_PORT:-9090}:9090"]
+    depends_on: [api, worker]
+
 volumes:
   mysql-data:
   pg-data:
+  embed-cache:

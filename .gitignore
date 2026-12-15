@@ -6,3 +6,4 @@ worker/.venv/
 __pycache__/
 *.pyc
 .DS_Store
+worker/.pytest_cache/
