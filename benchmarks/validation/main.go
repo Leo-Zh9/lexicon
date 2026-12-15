@@ -111,24 +111,49 @@ func main() {
 			}
 		}
 		rng.Shuffle(len(clean), func(i, j int) { clean[i], clean[j] = clean[j], clean[i] })
-		sample := clean
-		if len(sample) > *perDataset {
-			sample = sample[:*perDataset]
-		}
 		byKey := map[string][]unit{}
 		for _, u := range clean {
 			byKey[u.Key] = append(byKey[u.Key], u)
 		}
-		for _, u := range sample {
-			for name, f := range corruptors {
-				forms, ok := f(u, rng)
+		// Each case gets up to perDataset clean units where it applies, taken
+		// in the same shuffled order.
+		names := make([]string, 0, len(corruptors))
+		for n := range corruptors {
+			names = append(names, n)
+		}
+		sort.Strings(names)
+		missed := map[string][]finding{}
+		missedInline := map[string]int{}
+		for _, name := range names {
+			for _, u := range clean {
+				if c := corruptions[m.Dataset+"/"+name]; c != nil && c.Applied >= *perDataset {
+					break
+				}
+				forms, ok := corruptors[name](u, rng)
 				if !ok {
 					continue
 				}
-				record(corruptions, m.Dataset+"/"+name, u, forms)
+				if !record(corruptions, m.Dataset+"/"+name, u, forms) {
+					if len(missed[name]) < 5 {
+						missed[name] = append(missed[name], finding{u.Dataset, u.Locale, u.Context, u.Key, u.Source, forms, validate.Issue{Rule: name}})
+					}
+					if name == "broken_inline_formatting" {
+						missedInline[droppedTag(u.Forms, forms)]++
+					}
+				}
+			}
+		}
+		for _, u := range clean {
+			if c := benign[m.Dataset+"/reorder_placeholders"]; c != nil && c.Applied >= *perDataset {
+				break
 			}
 			if forms, ok := reorder(u); ok {
 				record(benign, m.Dataset+"/reorder_placeholders", u, forms)
+			}
+		}
+		for _, u := range clean {
+			if c := benign[m.Dataset+"/other_locale_translation"]; c != nil && c.Applied >= *perDataset {
+				break
 			}
 			for _, other := range byKey[u.Key] {
 				if other.Locale != u.Locale && len(other.Forms) == len(u.Forms) {
@@ -137,7 +162,9 @@ func main() {
 				}
 			}
 		}
-		res["natural_"+m.Dataset] = map[string]any{"release": rel.Name, "units": len(units), "clean_units": len(clean), "sample": len(sample),
+		res["missed_"+m.Dataset] = missed
+		res["missed_inline_by_tag_"+m.Dataset] = missedInline
+		res["natural_"+m.Dataset] = map[string]any{"release": rel.Name, "units": len(units), "clean_units": len(clean),
 			"errors_by_rule": natural, "locales_with_errors": len(naturalLocales)}
 		fmt.Printf("%s %s: %d translated units, %d clean, errors %v in %d locales\n", m.Dataset, rel.Name, len(units), len(clean), natural, len(naturalLocales))
 	}
@@ -166,7 +193,8 @@ func main() {
 	must(os.WriteFile(*out, append(b, '\n'), 0o644))
 }
 
-func record(m map[string]*caseStats, name string, u unit, forms []string) {
+// record checks one variant and reports whether it was flagged as an error.
+func record(m map[string]*caseStats, name string, u unit, forms []string) bool {
 	c := m[name]
 	if c == nil {
 		c = &caseStats{}
@@ -180,6 +208,7 @@ func record(m map[string]*caseStats, name string, u unit, forms []string) {
 	if len(is) > 0 {
 		c.AsAnyIssue++
 	}
+	return validate.Blocking(is)
 }
 
 // load returns finished translations of every locale whose source unit is
@@ -324,6 +353,28 @@ var corruptors = map[string]func(unit, *rand.Rand) ([]string, bool){
 	},
 }
 
+// droppedTag names the closing tag a corruption removed.
+func droppedTag(before, after []string) string {
+	for i := range before {
+		if i < len(after) && before[i] != after[i] {
+			b, a := htmlClose.FindAllString(before[i], -1), htmlClose.FindAllString(after[i], -1)
+			cb := map[string]int{}
+			for _, t := range b {
+				cb[t]++
+			}
+			for _, t := range a {
+				cb[t]--
+			}
+			for t, n := range cb {
+				if n > 0 {
+					return t
+				}
+			}
+		}
+	}
+	return "?"
+}
+
 // reorder swaps the first two distinct positional placeholders, which
 // positional substitution allows.
 func reorder(u unit) ([]string, bool) {
@@ -427,6 +478,22 @@ func exportGate(root string, rng *rand.Rand) map[string]any {
 	// Unapproved.
 	km := readManifest("datasets/manifests/keepassxc.json")
 	krel := km.Releases[len(km.Releases)-1]
+	// The locale with the most unfinished translations in the release.
+	best := -1
+	for _, f := range krel.Files {
+		if f.Role != "translation" {
+			continue
+		}
+		n := 0
+		for _, u := range parse(f.Cache).Units {
+			if !u.Obsolete() && u.State == "unfinished" && !empty(u.Forms) {
+				n++
+			}
+		}
+		if n > best {
+			best, locale = n, f.Locale
+		}
+	}
 	kp, _ := st.CreateProject(ctx, store.Project{Slug: "k", Name: "k", SourceLocale: km.SourceLocale})
 	kr, _ := st.CreateRelease(ctx, kp.ID, krel.Name, false)
 	ks, kt := pick(krel.Files, "source", ""), pick(krel.Files, "translation", locale)

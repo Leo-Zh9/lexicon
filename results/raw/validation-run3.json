@@ -1,0 +1,411 @@
+{
+ "benign": {
+  "firefox-ios/other_locale_translation": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "firefox-ios/reorder_placeholders": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "keepassxc/other_locale_translation": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "keepassxc/reorder_placeholders": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  }
+ },
+ "corruptions": {
+  "firefox-ios/add_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/broken_xml": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/delete_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/duplicate_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/lookalike_placeholder": {
+   "applied": 300,
+   "detected_as_error": 299,
+   "detected_as_any_issue": 299
+  },
+  "keepassxc/add_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/broken_inline_formatting": {
+   "applied": 300,
+   "detected_as_error": 170,
+   "detected_as_any_issue": 183
+  },
+  "keepassxc/delete_placeholder": {
+   "applied": 300,
+   "detected_as_error": 290,
+   "detected_as_any_issue": 297
+  },
+  "keepassxc/duplicate_placeholder": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/lookalike_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/missing_plural_form": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  }
+ },
+ "date": "2026-12-15T23:22:00Z",
+ "export_gate": {
+  "stale": {
+   "dataset": "firefox-ios",
+   "edited": 100,
+   "export_ready": false,
+   "flagged_edited": 100,
+   "flagged_other": 0,
+   "issues_listed": 107,
+   "locale": "de",
+   "release": "2026-12-14"
+  },
+  "unapproved": {
+   "by_rule": {
+    "markup_differs": 1,
+    "markup_unbalanced": 1,
+    "missing_translation": 1,
+    "newlines": 1,
+    "unapproved": 1,
+    "whitespace": 34
+   },
+   "dataset": "keepassxc",
+   "export_ready": false,
+   "flagged_unapproved": 1,
+   "locale": "de",
+   "release": "2.8.0",
+   "unfinished_in_file": 1
+  }
+ },
+ "go": "go1.27.4",
+ "missed_firefox-ios": {
+  "lookalike_placeholder": [
+   {
+    "dataset": "firefox-ios",
+    "locale": "cs",
+    "context": "Shared/en-US.lproj/Today.strings",
+    "key": "Shared/en-US.lproj/Today.strings\u001fShared/en-US.lproj/Today.strings\u001fid\u001fTodayWidget.MoreTabsLabel",
+    "source": "+%d More…",
+    "forms": [
+     "a 1% dalších…"
+    ],
+    "issue": {
+     "rule": "lookalike_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ]
+ },
+ "missed_inline_by_tag_firefox-ios": {},
+ "missed_inline_by_tag_keepassxc": {
+  "\u003c/html\u003e": 69,
+  "\u003c/p\u003e": 61
+ },
+ "missed_keepassxc": {
+  "broken_inline_formatting": [
+   {
+    "dataset": "keepassxc",
+    "locale": "es",
+    "context": "SettingsWidgetFdoSecrets",
+    "key": "\u001fSettingsWidgetFdoSecrets\u001fsrc\u001f\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003eIf enabled, any attempt to read a password must be confirmed. Otherwise, clients can read passwords without confirmation when the database is unlocked.\u003c/p\u003e\u003cp\u003eThis option only covers the access to the password of an entry. Clients can always enumerate the items of exposed databases and query their attributes.\u003c/p\u003e\u003c/body\u003e\u003c/html\u003e\u001f",
+    "source": "\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003eIf enabled, any attempt to read a password must be confirmed. Otherwise, clients can read passwords without confirmation when the database is unlocked.\u003c/p\u003e\u003cp\u003eThis option only covers the access to the password of an entry. Clients can always enumerate the items of exposed databases and query their attributes.\u003c/p\u003e\u003c/body\u003e\u003c/html\u003e",
+    "forms": [
+     "\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003eSi está habilitado, debe confirmarse cualquier intento de leer una contraseña. De lo contrario, los clientes pueden leer contraseñas sin confirmación cuando la base de datos está desbloqueada.\u003c/p\u003e\u003cp\u003eEsta opción solo cubre el acceso a la contraseña de un apunte. Los clientes siempre pueden enumerar los elementos de las bases de datos expuestos y consultar sus atributos.\u003c/p\u003e\u003c/body\u003e"
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "el",
+    "context": "AccessControlDialog",
+    "key": "\u001fAccessControlDialog\u001fsrc\u001f\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003e\u003cspan style=\" font-weight:600;\"\u003e%1 \u003c/span\u003eis requesting access to the following entries:\u003c/p\u003e\u003c/body\u003e\u003c/html\u003e\u001f",
+    "source": "\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003e\u003cspan style=\" font-weight:600;\"\u003e%1 \u003c/span\u003eis requesting access to the following entries:\u003c/p\u003e\u003c/body\u003e\u003c/html\u003e",
+    "forms": [
+     "\u003chtml\u003e\u003chead/\u003e\u003cbody\u003e\u003cp\u003e\u003cspan style=\" font-weight:600;\"\u003eΤο %1 \u003c/span\u003eζητά πρόσβαση στις ακόλουθες καταχωρήσεις:\u003c/p\u003e\u003c/body\u003e"
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "ko",
+    "context": "AutoTypeSelectDialog",
+    "key": "\u001fAutoTypeSelectDialog\u001fsrc\u001f\u003cp\u003eThe following shortcuts are available:\u003cbr/\u003e\nCtrl+F - Focus search\u003cbr/\u003e\nCtrl+1 - Type username\u003cbr/\u003e\nCtrl+2 - Type password\u003cbr/\u003e\nCtrl+3 - Type TOTP\u003cbr/\u003e\nCtrl+4 - Type URL\u003cbr/\u003e\nCtrl+5 - Use Virtual Keyboard (Windows Only)\u003cbr/\u003e\nCtrl+Shift+1 - Copy username\u003cbr/\u003e\nCtrl+Shift+2 - Copy password\u003cbr/\u003e\nCtrl+Shift+3 - Copy TOTP\u003cbr/\u003e\nCtrl+Shift+4 - Copy URL\u003cbr/\u003e\n\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eThe following shortcuts are available:\u003cbr/\u003e\nCtrl+F - Focus search\u003cbr/\u003e\nCtrl+1 - Type username\u003cbr/\u003e\nCtrl+2 - Type password\u003cbr/\u003e\nCtrl+3 - Type TOTP\u003cbr/\u003e\nCtrl+4 - Type URL\u003cbr/\u003e\nCtrl+5 - Use Virtual Keyboard (Windows Only)\u003cbr/\u003e\nCtrl+Shift+1 - Copy username\u003cbr/\u003e\nCtrl+Shift+2 - Copy password\u003cbr/\u003e\nCtrl+Shift+3 - Copy TOTP\u003cbr/\u003e\nCtrl+Shift+4 - Copy URL\u003cbr/\u003e\n\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003e다음 단축키를 사용할 수 있습니다:\u003cbr/\u003e\nCtrl+F - 집중 검색\u003cbr/\u003e\nCtrl+1 - 사용자 이름 입력\u003cbr/\u003e\nCtrl+2 - 비밀번호 입력\u003cbr/\u003e\nCtrl+3 - TOPT 유형\u003cbr/\u003e\nCtrl+4 - URL 입력\u003cbr/\u003e\nCtrl+5 - 가상 키보드 사용 (Windows용)\u003cbr/\u003e\nCtrl+Shift+1 - 사용자 이름 복사\u003cbr/\u003e\nCtrl+Shift+2 - 비밀번호 복사\u003cbr/\u003e\nCtrl+Shift+3 - TOTP 복사\u003cbr/\u003e\nCtrl+Shift+4 - URL 복사\u003cbr/\u003e\n"
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "sq",
+    "context": "DatabaseOpenWidget",
+    "key": "\u001fDatabaseOpenWidget\u001fsrc\u001f\u003cp\u003eIn addition to a password, you can use a secret file to enhance the security of your database. This file can be generated in your database's security settings.\u003c/p\u003e\u003cp\u003eThis is \u003cstrong\u003enot\u003c/strong\u003e your *.kdbx database file!\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eIn addition to a password, you can use a secret file to enhance the security of your database. This file can be generated in your database's security settings.\u003c/p\u003e\u003cp\u003eThis is \u003cstrong\u003enot\u003c/strong\u003e your *.kdbx database file!\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eTej një fjalëkalimi, mund të përdorni një kartelë të fshehtë për të thelluar sigurinë e bazës suaj të të dhënave. Kjo kartelë mund të prodhohet që nga rregullimet e sigurisë së bazës suaj të të dhënave.\u003c/p\u003e\u003cp\u003eKjo \u003cstrong\u003enuk\u003c/strong\u003e është kartela juaj *.kdbx e bazës së të dhënave!"
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "zh_TW",
+    "context": "YubiKeyEditWidget",
+    "key": "\u001fYubiKeyEditWidget\u001fsrc\u001f\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003e若您擁有 \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e 或 \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e，可以用它獲得額外保護。\u003c/p\u003e\u003cp\u003e實體金鑰要求將其中一個槽位以 \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003e挑戰應答\u003c/a\u003e編程。"
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ],
+  "delete_placeholder": [
+   {
+    "dataset": "keepassxc",
+    "locale": "fi",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001fPassword is used %1 time(s)\u001f",
+    "source": "Password is used %1 time(s)",
+    "forms": [
+     "Salasanaa on käytetty  kertaa",
+     "Salasanaa on käytetty %1 kertaa"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "el",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001f%1 day(s)\u001f",
+    "source": "%1 day(s)",
+    "forms": [
+     " ημέρα",
+     "%1 ημέρες"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "nl",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001f%1 minute(s)\u001f",
+    "source": "%1 minute(s)",
+    "forms": [
+     " minuut",
+     "%1 minuten"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "nl",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001fPassword for '%1' has been leaked %2 time(s)!\u001f",
+    "source": "Password for '%1' has been leaked %2 time(s)!",
+    "forms": [
+     "Wachtwoord voor '' is %2 keer gelekt!",
+     "Wachtwoorden voor '%1' zijn %2 keer gelekt!"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "sq",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001f%1 hour(s)\u001f",
+    "source": "%1 hour(s)",
+    "forms": [
+     " orë",
+     "%1 orë"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ],
+  "duplicate_placeholder": [
+   {
+    "dataset": "keepassxc",
+    "locale": "fr_CA",
+    "context": "RemoteHandler",
+    "key": "\u001fRemoteHandler\u001fsrc\u001fFailed to upload merged database. Command `%1` exited with status code: %2\u001f",
+    "source": "Failed to upload merged database. Command `%1` exited with status code: %2",
+    "forms": [
+     "Échec de téléversement de la base de données fusionnée. La commande `%1` s’est fermé avec le code d’état : %2 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "pt_PT",
+    "context": "FdoSecretsPlugin",
+    "key": "\u001fFdoSecretsPlugin\u001fsrc\u001f\u003cb\u003eFdo Secret Service:\u003c/b\u003e %1\u001f",
+    "source": "\u003cb\u003eFdo Secret Service:\u003c/b\u003e %1",
+    "forms": [
+     "\u003cb\u003eFdo Secret Service:\u003c/b\u003e %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "fr_CA",
+    "context": "EditGroupWidgetKeeShare",
+    "key": "\u001fEditGroupWidgetKeeShare\u001fsrc\u001f%1 is already being imported by this database.\u001f",
+    "source": "%1 is already being imported by this database.",
+    "forms": [
+     "%1 est déjà importé par cette base de données. %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "ja",
+    "context": "EditEntryWidget",
+    "key": "\u001fEditEntryWidget\u001fsrc\u001fAn error occurred while validating the custom Auto-Type sequence:\n%1\nWould you like to correct it?\u001f",
+    "source": "An error occurred while validating the custom Auto-Type sequence:\n%1\nWould you like to correct it?",
+    "forms": [
+     "カスタム自動入力シーケンスの検証中にエラーが発生しました:\n%1\n修正しますか？ %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "et",
+    "context": "OpData01",
+    "key": "\u001fOpData01\u001fsrc\u001fUnable to read all IV bytes, wanted 16 but got %1\u001f",
+    "source": "Unable to read all IV bytes, wanted 16 but got %1",
+    "forms": [
+     "IV kõiki baite pole võimalik lugeda: oodati 16, aga saadi %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ]
+ },
+ "natural_firefox-ios": {
+  "clean_units": 23903,
+  "errors_by_rule": {},
+  "locales_with_errors": 0,
+  "release": "2026-12-14",
+  "units": 23964
+ },
+ "natural_keepassxc": {
+  "clean_units": 95537,
+  "errors_by_rule": {
+   "markup_unbalanced": 4,
+   "placeholder_extra": 13,
+   "placeholder_missing": 78,
+   "plural_count_missing": 29,
+   "plural_forms": 42
+  },
+  "locales_with_errors": 23,
+  "release": "2.8.0",
+  "units": 97633
+ },
+ "seed": 20261215,
+ "validation_us_per_unit": 1.6670641545432865
+}

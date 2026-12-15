@@ -38,8 +38,12 @@ func HTMLTags(s string) []Tag {
 	return out
 }
 
-// HTMLBalanced reports whether every non-void tag is closed in order.
-// Unclosed <p> and <li> are accepted, as HTML allows.
+// optionalEnd are elements whose end tag HTML lets you omit.
+var optionalEnd = map[string]bool{"p": true, "li": true, "html": true, "head": true, "body": true, "dt": true, "dd": true,
+	"tr": true, "td": true, "th": true, "thead": true, "tbody": true, "tfoot": true, "colgroup": true, "caption": false}
+
+// HTMLBalanced reports whether every non-void tag is closed in order. End
+// tags HTML allows to omit (</p>, </li>, </body>, ...) may be missing.
 func HTMLBalanced(tags []Tag) bool {
 	var stack []string
 	for _, t := range tags {
@@ -50,7 +54,7 @@ func HTMLBalanced(tags []Tag) bool {
 			stack = append(stack, t.Name)
 			continue
 		}
-		for len(stack) > 0 && stack[len(stack)-1] != t.Name && (stack[len(stack)-1] == "p" || stack[len(stack)-1] == "li") {
+		for len(stack) > 0 && stack[len(stack)-1] != t.Name && optionalEnd[stack[len(stack)-1]] {
 			stack = stack[:len(stack)-1]
 		}
 		if len(stack) == 0 || stack[len(stack)-1] != t.Name {
@@ -59,7 +63,7 @@ func HTMLBalanced(tags []Tag) bool {
 		stack = stack[:len(stack)-1]
 	}
 	for _, n := range stack {
-		if n != "p" && n != "li" {
+		if !optionalEnd[n] {
 			return false
 		}
 	}

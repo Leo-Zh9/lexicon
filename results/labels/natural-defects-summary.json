@@ -1,0 +1,43 @@
+{
+ "findings": 168,
+ "labels": {
+  "real": 163,
+  "harmless": 3,
+  "false_pos": 2
+ },
+ "precision_structural": 0.9881,
+ "precision_visible": 0.9702,
+ "real_strings": 107,
+ "real_locales": 22,
+ "real_by_rule": {
+  "plural_count_missing": 29,
+  "placeholder_missing": 77,
+  "markup_unbalanced": 4,
+  "placeholder_extra": 11,
+  "plural_forms": 42
+ },
+ "real_by_locale": {
+  "ar": 50,
+  "de": 1,
+  "es": 3,
+  "fi": 4,
+  "fr": 1,
+  "fr_CA": 1,
+  "gl": 1,
+  "he": 4,
+  "hu": 3,
+  "id": 1,
+  "kab": 1,
+  "km": 46,
+  "lt": 3,
+  "my": 8,
+  "nb": 1,
+  "pt_BR": 1,
+  "pt_PT": 2,
+  "ru": 8,
+  "sk": 4,
+  "sl": 5,
+  "th": 13,
+  "tr": 2
+ }
+}

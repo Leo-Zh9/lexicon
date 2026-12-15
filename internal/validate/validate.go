@@ -115,7 +115,7 @@ func Check(in Input) []Issue {
 			continue
 		}
 		countOptional := in.Numerus && i < len(rule.CountOptional) && rule.CountOptional[i]
-		checkPlaceholders(style, src, f, i, countOptional, in.Numerus, add)
+		checkPlaceholders(style, src, in.Source, f, i, countOptional, in.Numerus, add)
 		checkMarkup(in, srcTags, f, i, add)
 		checkText(in, f, i, add)
 	}
@@ -162,8 +162,27 @@ type addFn func(rule string, sev Severity, form int, format string, args ...any)
 // the percent (right-to-left typing), or a dollar sign.
 var lookalike = regexp.MustCompile(`[٪﹪％]L?[0-9]+|[0-9]+[%٪]|\$[0-9]+|% [0-9]+`)
 
-func checkPlaceholders(style string, src []l10n.Placeholder, text string, form int, countOptional, numerus bool, add addFn) {
+func percentLiteral(source string, n int) bool {
+	return regexp.MustCompile(fmt.Sprintf(`(^|[^%%0-9])%d ?%%`, n)).MatchString(source)
+}
+
+func checkPlaceholders(style string, src []l10n.Placeholder, source, text string, form int, countOptional, numerus bool, add addFn) {
 	dst := l10n.Placeholders(style, text)
+	// Some languages write the percent sign before the number ("%10" for
+	// "10%" in Turkish). A %N whose number the source writes as a literal
+	// percentage, and that is not a source argument, is that.
+	srcArgs := map[int]bool{}
+	for _, p := range src {
+		srcArgs[p.Arg] = true
+	}
+	kept := dst[:0:0]
+	for _, p := range dst {
+		if style == l10n.PlaceholdersQt && p.Conv == "" && !srcArgs[p.Arg] && percentLiteral(source, p.Arg) {
+			continue
+		}
+		kept = append(kept, p)
+	}
+	dst = kept
 	looks := lookalike.FindAllString(text, -1)
 	count := func(ps []l10n.Placeholder) (map[string]int, map[int]string) {
 		m := map[string]int{}
@@ -199,7 +218,9 @@ func checkPlaceholders(style string, src []l10n.Placeholder, text string, form i
 		switch d := dm[k]; {
 		case d == 0 && k == "%n" && countOptional:
 		case d == 0 && k == "%n" && numerus:
-			add(RulePluralCountRef, Warning, form, "plural form %d does not show the count (%%n)", form)
+			// The form covers more than one number, so without %n the
+			// reader cannot tell which; Qt Linguist reports this too.
+			add(RulePluralCountRef, Error, form, "plural form %d covers more than one number but does not show the count (%%n)", form)
 		case d == 0 && countOptional && len(looks) == 0:
 			// A form that covers one number ("once", "twice") may spell
 			// the count out; the missing argument may be that count.

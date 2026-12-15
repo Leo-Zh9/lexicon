@@ -35,7 +35,8 @@ func TestRules(t *testing.T) {
 		{"locale", Input{Format: l10n.FormatTS, Locale: "Deutsch!", Source: "a", Forms: []string{"a"}}, RuleLocale, Error},
 		{"too few plural forms", Input{Format: l10n.FormatTS, Locale: "ru", Source: "%n file(s)", Numerus: true, Forms: []string{"%n файл", "%n файла"}}, RulePluralForms, Error},
 		{"extra plural forms", Input{Format: l10n.FormatTS, Locale: "fr", Source: "%n file(s)", Numerus: true, Forms: []string{"%n fichier", "%n de fichiers", "%n fichiers"}}, RulePluralExtra, Review},
-		{"plural without count", Input{Format: l10n.FormatTS, Locale: "fr", Source: "%n file(s)", Numerus: true, Forms: []string{"un fichier", "%n fichiers"}}, RulePluralCountRef, Warning},
+		{"plural without count", Input{Format: l10n.FormatTS, Locale: "fr", Source: "%n file(s)", Numerus: true, Forms: []string{"un fichier", "%n fichiers"}}, RulePluralCountRef, Error},
+		{"one-form language without count", Input{Format: l10n.FormatTS, Locale: "ja", Source: "%n file(s)", Numerus: true, Forms: []string{"ファイル"}}, RulePluralCountRef, Error},
 		{"printf type", Input{Format: l10n.FormatXLIFF, Locale: "de", Source: "%1$@ in %2$d min", Forms: []string{"%1$d in %2$d Min."}}, RulePlaceholderType, Error},
 		{"printf order without positions", Input{Format: l10n.FormatXLIFF, Locale: "de", Source: "%@ has %d", Forms: []string{"%d hat %@"}}, RulePlaceholderType, Error},
 		{"inline tags", Input{Format: l10n.FormatXLIFF, Locale: "de", Source: `A <x id="1"/>`, Forms: []string{"A"}}, RuleInlineTags, Error},
@@ -57,6 +58,8 @@ func TestValid(t *testing.T) {
 		{Format: l10n.FormatXLIFF, Locale: "de", Source: "%@ of %@", Forms: []string{"%2$@ von %1$@"}},
 		{Format: l10n.FormatXLIFF, Locale: "de", Source: `Go <g id="1">now</g>`, Forms: []string{`<g id="1">Jetzt</g> los`}},
 		{Format: l10n.FormatTS, Locale: "de", Source: "<empty URL>", Forms: []string{"<leere URL>"}},
+		{Format: l10n.FormatTS, Locale: "tr", Source: "More than 10% are reused.", Forms: []string{"%10 oranında fazlası."}},
+		{Format: l10n.FormatTS, Locale: "ro", Source: "<html><body><p>A</p></body></html>", Forms: []string{"<html><body><p>B"}},
 	}
 	for _, in := range ok {
 		if is := Check(in); len(is) > 0 {

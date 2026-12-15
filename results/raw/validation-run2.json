@@ -1,0 +1,391 @@
+{
+ "benign": {
+  "firefox-ios/other_locale_translation": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "firefox-ios/reorder_placeholders": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "keepassxc/other_locale_translation": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  },
+  "keepassxc/reorder_placeholders": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 0
+  }
+ },
+ "corruptions": {
+  "firefox-ios/add_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/broken_xml": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/delete_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/duplicate_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "firefox-ios/lookalike_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/add_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/broken_inline_formatting": {
+   "applied": 300,
+   "detected_as_error": 235,
+   "detected_as_any_issue": 243
+  },
+  "keepassxc/delete_placeholder": {
+   "applied": 300,
+   "detected_as_error": 292,
+   "detected_as_any_issue": 296
+  },
+  "keepassxc/duplicate_placeholder": {
+   "applied": 300,
+   "detected_as_error": 0,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/lookalike_placeholder": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  },
+  "keepassxc/missing_plural_form": {
+   "applied": 300,
+   "detected_as_error": 300,
+   "detected_as_any_issue": 300
+  }
+ },
+ "date": "2026-12-15T23:20:38Z",
+ "export_gate": {
+  "stale": {
+   "dataset": "firefox-ios",
+   "edited": 100,
+   "export_ready": false,
+   "flagged_edited": 100,
+   "flagged_other": 0,
+   "issues_listed": 107,
+   "locale": "de",
+   "release": "2026-12-14"
+  },
+  "unapproved": {
+   "by_rule": {
+    "markup_differs": 1,
+    "markup_unbalanced": 1,
+    "missing_translation": 1,
+    "newlines": 1,
+    "unapproved": 1,
+    "whitespace": 34
+   },
+   "dataset": "keepassxc",
+   "export_ready": false,
+   "flagged_unapproved": 1,
+   "locale": "de",
+   "release": "2.8.0",
+   "unfinished_in_file": 1
+  }
+ },
+ "go": "go1.27.4",
+ "missed_firefox-ios": {},
+ "missed_inline_by_tag_firefox-ios": {},
+ "missed_inline_by_tag_keepassxc": {
+  "\u003c/p\u003e": 65
+ },
+ "missed_keepassxc": {
+  "broken_inline_formatting": [
+   {
+    "dataset": "keepassxc",
+    "locale": "uk",
+    "context": "YubiKeyEditWidget",
+    "key": "\u001fYubiKeyEditWidget\u001fsrc\u001f\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eЯкщо у вас є \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e або \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, ви можете використовувати його для додаткової безпеки.\u003c/p\u003e\u003cp\u003eДля ключа потрібно, щоб один із його слотів був запрограмований на \u003ca href=\"https://KeePassXC.org/docs/#faq-yubikey-howto\"\u003eвиклик-відповідь\u003c/a\u003e."
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "da",
+    "context": "PasswordEditWidget",
+    "key": "\u001fPasswordEditWidget\u001fsrc\u001f\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eEn adgangskode er den primære metode til at sikre din database.\u003c/p\u003e\u003cp\u003eGode adgangskoder er lange og unikke. KeePassXC kan generere en for dig."
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "sk",
+    "context": "PasswordEditWidget",
+    "key": "\u001fPasswordEditWidget\u001fsrc\u001f\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eHeslo je primárna metóda na zabezpečenie svojej databázy.\u003c/p\u003e\u003cp\u003eDobré heslá sú dlhé a jedinečné. KeePassXC Vám môže nejaké vygenerovať."
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "fr",
+    "context": "YubiKeyEditWidget",
+    "key": "\u001fYubiKeyEditWidget\u001fsrc\u001f\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eIf you own a \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e or \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, you can use it for additional security.\u003c/p\u003e\u003cp\u003eThe key requires one of its slots to be programmed with \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003eChallenge-Response\u003c/a\u003e.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eSi vous possédez une \u003ca href=\"https://www.yubico.com/\"\u003eYubiKey\u003c/a\u003e ou \u003ca href=\"https://onlykey.io\"\u003eOnlyKey\u003c/a\u003e, vous pouvez l’utiliser pour renforcer la sécurité.\u003c/p\u003e\u003cp\u003eL’un des emplacements de la clé doit être programmé avec une \u003ca href=\"https://keepassxc.org/docs/#faq-yubikey-howto\"\u003equestion-réponse\u003c/a\u003e."
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "it",
+    "context": "PasswordEditWidget",
+    "key": "\u001fPasswordEditWidget\u001fsrc\u001f\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e\u001f",
+    "source": "\u003cp\u003eA password is the primary method for securing your database.\u003c/p\u003e\u003cp\u003eGood passwords are long and unique. KeePassXC can generate one for you.\u003c/p\u003e",
+    "forms": [
+     "\u003cp\u003eUna password è il metodo principale per mantenere sicuro il database.\u003c/p\u003e\u003cp\u003eUna buona password dev'essere lunga ed unica. KeePassXC può generarne una per voi."
+    ],
+    "issue": {
+     "rule": "broken_inline_formatting",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ],
+  "delete_placeholder": [
+   {
+    "dataset": "keepassxc",
+    "locale": "et",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001fPassword for '%1' has been leaked %2 time(s)!\u001f",
+    "source": "Password for '%1' has been leaked %2 time(s)!",
+    "forms": [
+     "Kirje \"\" parool on lekkinud %2 kord!",
+     "Kirje \"%1\" parool on lekkinud %2 korda!"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "nl",
+    "context": "CsvImportWidget",
+    "key": "\u001fCsvImportWidget\u001fsrc\u001f[%n more message(s) skipped]\u001f",
+    "source": "[%n more message(s) skipped]",
+    "forms": [
+     "[ meer bericht(en) overgeslagen]",
+     "[%n bericht(en) overgeslagen]"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "el",
+    "context": "DatabaseSettingsWidgetBrowser",
+    "key": "\u001fDatabaseSettingsWidgetBrowser\u001fsrc\u001fSuccessfully removed %n encryption key(s) from KeePassXC settings.\u001f",
+    "source": "Successfully removed %n encryption key(s) from KeePassXC settings.",
+    "forms": [
+     "Καταργήθηκε με επιτυχία  κλειδί κρυπτογράφησης από τις ρυθμίσεις KeePassXC.",
+     "Καταργήθηκαν επιτυχώς %n κλειδιά κρυπτογράφησης από τις ρυθμίσεις KeePassXC."
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "kab",
+    "context": "CsvParserModel",
+    "key": "\u001fCsvParserModel\u001fsrc\u001f%n row(s)\u001fCSV row count",
+    "source": "%n row(s)",
+    "forms": [
+     " n izirig",
+     "%n n izirigen"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "si",
+    "context": "EntryAttachmentsWidget",
+    "key": "\u001fEntryAttachmentsWidget\u001fsrc\u001fAre you sure you want to remove %n attachment(s)?\u001f",
+    "source": "Are you sure you want to remove %n attachment(s)?",
+    "forms": [
+     "ඔබට ඇමුණුම්(ය)  ක් ඉවත් කිරීමට අවශ්‍ය බව විශ්වාසද?",
+     "ඔබට ඇමුණුම්(ය) %n ක් ඉවත් කිරීමට අවශ්‍ය බව විශ්වාසද?"
+    ],
+    "issue": {
+     "rule": "delete_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ],
+  "duplicate_placeholder": [
+   {
+    "dataset": "keepassxc",
+    "locale": "pt_PT",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001fUnable to save database to file: %1\u001f",
+    "source": "Unable to save database to file: %1",
+    "forms": [
+     "Não foi possível guardar a base de dados no ficheiro: %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "ko",
+    "context": "OpenSSHKey",
+    "key": "\u001fOpenSSHKey\u001fsrc\u001fUnknown cipher: %1\u001f",
+    "source": "Unknown cipher: %1",
+    "forms": [
+     "알 수 없는 암호화: %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "sk",
+    "context": "QObject",
+    "key": "\u001fQObject\u001fsrc\u001fInvalid word count %1\u001f",
+    "source": "Invalid word count %1",
+    "forms": [
+     "Neplatný počet slov %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "he",
+    "context": "Kdbx3Reader",
+    "key": "\u001fKdbx3Reader\u001fsrc\u001fUnable to issue challenge-response: %1\u001f",
+    "source": "Unable to issue challenge-response: %1",
+    "forms": [
+     "לא ניתן להנפיק אתגר־מענה: %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   },
+   {
+    "dataset": "keepassxc",
+    "locale": "it",
+    "context": "EntryAttachmentsWidget",
+    "key": "\u001fEntryAttachmentsWidget\u001fsrc\u001fSaving updated attachment failed.\nError: %1\u001f",
+    "source": "Saving updated attachment failed.\nError: %1",
+    "forms": [
+     "Salvataggio allegato aggiornato non riuscito.\nErrore: %1 %1"
+    ],
+    "issue": {
+     "rule": "duplicate_placeholder",
+     "severity": "",
+     "form": 0,
+     "message": ""
+    }
+   }
+  ]
+ },
+ "natural_firefox-ios": {
+  "clean_units": 23903,
+  "errors_by_rule": {},
+  "locales_with_errors": 0,
+  "release": "2026-12-14",
+  "units": 23964
+ },
+ "natural_keepassxc": {
+  "clean_units": 95535,
+  "errors_by_rule": {
+   "markup_unbalanced": 5,
+   "placeholder_extra": 14,
+   "placeholder_missing": 78,
+   "plural_count_missing": 29,
+   "plural_forms": 42
+  },
+  "locales_with_errors": 24,
+  "release": "2.8.0",
+  "units": 97633
+ },
+ "seed": 20261215,
+ "validation_us_per_unit": 1.6276223919998025
+}

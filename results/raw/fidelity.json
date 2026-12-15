@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-15T22:49:26Z",
+ "go": "go1.27.4",
+ "parser_firefox-ios": {
+  "files": 52,
+  "rejected_by_code": {},
+  "units": 104316,
+  "files_structurally_identical": 52,
+  "files_byte_identical": 52,
+  "byte_difference_kinds": {},
+  "unit_field_differences": {}
+ },
+ "parser_keepassxc": {
+  "files": 343,
+  "rejected_by_code": {},
+  "units": 795343,
+  "files_structurally_identical": 343,
+  "files_byte_identical": 8,
+  "byte_difference_kinds": {
+   "apostrophe escaping": 78,
+   "other": 257
+  },
+  "unit_field_differences": {}
+ },
+ "system": [
+  {
+   "dataset": "keepassxc",
+   "release": "2.8.0",
+   "files": 45,
+   "units_compared": 109909,
+   "units_equal": 109909,
+   "unit_field_differences": {},
+   "obsolete_units_left_out": 0,
+   "units_not_in_source_left_out": 948,
+   "unfinished_units": 12276,
+   "files_with_equal_header": 45,
+   "files_byte_identical": 0,
+   "second_export_identical": true
+  },
+  {
+   "dataset": "firefox-ios",
+   "release": "2026-12-14",
+   "files": 12,
+   "units_compared": 25716,
+   "units_equal": 25716,
+   "unit_field_differences": {},
+   "obsolete_units_left_out": 0,
+   "units_not_in_source_left_out": 0,
+   "unfinished_units": 0,
+   "files_with_equal_header": 12,
+   "files_byte_identical": 0,
+   "second_export_identical": true
+  }
+ ]
+}
