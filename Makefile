@@ -2,7 +2,7 @@ GO ?= $(shell command -v go 2>/dev/null || echo $(HOME)/sdk/go/bin/go)
 COMPOSE ?= docker compose
 TEST_MYSQL ?= root:lexicon-root@tcp(127.0.0.1:3306)/
 
-.PHONY: build test test-integration up down logs datasets load fixtures-check
+.PHONY: build test test-integration up down logs datasets load fixtures-check docker-trim
 
 build:
 	$(GO) build -o bin/ ./cmd/...
@@ -34,3 +34,10 @@ load: build
 fixtures-check: build
 	./bin/lexicon roundtrip fixtures/ts/*.ts fixtures/xliff/*.xliff
 	./bin/lexicon validate fixtures/ts/demo_de.ts fixtures/xliff/demo_de.xliff
+
+# Drop build cache and unused images, then return freed blocks of the Colima
+# VM disk to macOS.
+docker-trim:
+	docker builder prune -af
+	docker image prune -f
+	-colima ssh -- sudo fstrim -a

@@ -71,6 +71,8 @@ pipeline {
   post {
     always {
       sh 'kill $(cat api.pid 2>/dev/null) 2>/dev/null || true; $CI_DB down -v || true'
+      // Images built for the check are not kept; disk on a laptop VM is tight.
+      sh 'docker image rm -f lexicon-api:ci lexicon-worker:ci || true; docker builder prune -af || true'
       archiveArtifacts artifacts: 'reports/**', allowEmptyArchive: true
     }
   }

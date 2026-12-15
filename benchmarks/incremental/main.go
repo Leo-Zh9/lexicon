@@ -129,34 +129,40 @@ func main() {
 				must(err)
 			}
 		}
-		dbs := map[string]string{}
-		for _, strategy := range []string{store.StrategyIncremental, store.StrategyFull} {
-			for t := 1; t <= *trials; t++ {
-				name := fmt.Sprintf("bench_%s_%d", strategy, t)
-				clone(ctx, admin, setup, name)
-				st := open(*root+name, quiet)
-				p, err := st.Project(ctx, m.Dataset)
-				must(err)
-				r2, err := st.CreateRelease(ctx, p.ID, b.Name, false)
-				must(err)
+		// Timed trials run in a transaction that is rolled back, so every
+		// trial and both strategies start from the same database.
+		st = open(*root+setup, quiet)
+		p, err = st.Project(ctx, m.Dataset)
+		must(err)
+		r2, err := st.CreateRelease(ctx, p.ID, b.Name, false)
+		must(err)
+		for t := 1; t <= *trials; t++ {
+			for _, strategy := range []string{store.StrategyIncremental, store.StrategyFull} {
 				runtime.GC()
-				rep, err := st.Import(ctx, p, r2, srcB, store.ImportOptions{Resource: m.Resource, Locale: m.SourceLocale, Role: "source", Strategy: strategy, Schedule: true})
+				rep, err := st.Import(ctx, p, r2, srcB, store.ImportOptions{Resource: m.Resource, Locale: m.SourceLocale, Role: "source", Strategy: strategy, Schedule: true, DryRun: true})
 				must(err)
 				res.Trials = append(res.Trials, trial{Strategy: strategy, Trial: t, DurationMs: rep.DurationMs, HeapPeak: rep.HeapPeakBytes, Writes: rep.Writes, WritesTot: rep.WritesTotal, Schedule: rep.Schedule})
 				res.Strings = rep.Units - rep.Obsolete
 				res.Changes = map[string]int{"added": rep.Added, "modified": rep.Modified, "modified_by_similarity": rep.ModifiedBySimilarity, "unchanged": rep.Unchanged, "removed": rep.Removed}
-				if t == 1 && strategy == store.StrategyIncremental {
-					var n int
-					st.DB.QueryRow(`SELECT COUNT(*) FROM translation_jobs j JOIN release_strings rs ON rs.release_id = ? AND rs.identity_id = j.identity_id WHERE rs.change_kind = 'unchanged'`, r2.ID).Scan(&n)
-					res.MissingCarriedOver = n
-				}
-				st.DB.Close()
-				if t == 1 {
-					dbs[strategy] = name
-				} else {
-					admin.Exec("DROP DATABASE " + name)
-				}
 			}
+		}
+		st.DB.Close()
+		// Committed once per strategy for the equivalence check.
+		clone(ctx, admin, setup, "bench_full")
+		dbs := map[string]string{store.StrategyIncremental: setup, store.StrategyFull: "bench_full"}
+		for strategy, name := range dbs {
+			st := open(*root+name, quiet)
+			p, _ := st.Project(ctx, m.Dataset)
+			r2, _ := st.Release(ctx, p.ID, b.Name)
+			rep, err := st.Import(ctx, p, r2, srcB, store.ImportOptions{Resource: m.Resource, Locale: m.SourceLocale, Role: "source", Strategy: strategy, Schedule: true})
+			must(err)
+			if strategy == store.StrategyIncremental {
+				var n int
+				st.DB.QueryRow(`SELECT COUNT(*) FROM translation_jobs j JOIN release_strings rs ON rs.release_id = ? AND rs.identity_id = j.identity_id WHERE rs.change_kind = 'unchanged'`, r2.ID).Scan(&n)
+				res.MissingCarriedOver = n
+				_ = rep
+			}
+			st.DB.Close()
 		}
 		// Upstream translations of N+1 into both, then compare drafts.
 		drafts := map[string]map[string]string{}
@@ -178,7 +184,9 @@ func main() {
 				drafts[strategy][f.Locale] = rep.Artifact.SHA256
 			}
 			st.DB.Close()
-			admin.Exec("DROP DATABASE " + name)
+			if name != setup {
+				admin.Exec("DROP DATABASE " + name)
+			}
 		}
 		res.DraftsIdentical = len(drafts[store.StrategyFull]) > 0
 		for loc, sum := range drafts[store.StrategyIncremental] {

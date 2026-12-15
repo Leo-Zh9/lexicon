@@ -14,7 +14,10 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest==9.2.0"]
+dev = [
+    "pymysql==1.1.2",
+    "pytest==9.2.0",
+]
 
 [tool.uv]
 package = false
