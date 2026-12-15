@@ -1,0 +1,23 @@
+# docker compose -f ci/jenkins/docker-compose.yml up -d --build
+# Jenkins at http://127.0.0.1:8081, user admin, password from
+# JENKINS_ADMIN_PASSWORD. The repository is mounted read-only and checked
+# out from file:///repo, so the job builds the local main branch.
+name: lexicon-jenkins
+services:
+  jenkins:
+    build: .
+    # Root so the pipeline can use the host Docker socket. Local use only.
+    user: root
+    environment:
+      JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:?set JENKINS_ADMIN_PASSWORD}
+    ports: ["127.0.0.1:8081:8080"]
+    volumes:
+      - jenkins-home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ../..:/repo:ro
+    networks: [ci]
+networks:
+  ci:
+    name: lexicon-ci
+volumes:
+  jenkins-home:

@@ -1,0 +1,32 @@
+# Databases for CI runs. No host ports and no bind mounts: the pipeline
+# reaches them over the lexicon-ci network that the Jenkins container joins.
+name: lexicon-ci-db
+services:
+  mysql:
+    image: mysql:8.4.13
+    environment:
+      MYSQL_DATABASE: lexicon
+      MYSQL_USER: lexicon
+      MYSQL_PASSWORD: lexicon
+      MYSQL_ROOT_PASSWORD: lexicon-root
+    command: ["--innodb-ft-enable-stopword=OFF"]
+    networks: {ci: {aliases: [ci-mysql]}}
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ulexicon", "-plexicon"]
+      interval: 3s
+      retries: 60
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg17
+    environment:
+      POSTGRES_DB: lexicon_tm
+      POSTGRES_USER: lexicon
+      POSTGRES_PASSWORD: lexicon
+    networks: {ci: {aliases: [ci-postgres]}}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "lexicon", "-d", "lexicon_tm"]
+      interval: 3s
+      retries: 60
+networks:
+  ci:
+    name: lexicon-ci
+    external: true
