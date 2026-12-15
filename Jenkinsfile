@@ -48,15 +48,15 @@ pipeline {
         bash 'go test -tags integration -count=1 ./... 2>&1 | tee reports/go-integration.txt'
         bash '''
           # Keep Jenkins from killing the API when this step ends.
-          JENKINS_NODE_COOKIE=dontKillMe WEB_DIR=web LISTEN_ADDR=127.0.0.1:8080 ./bin/api serve > reports/api.log 2>&1 &
+          JENKINS_NODE_COOKIE=dontKillMe WEB_DIR=web LISTEN_ADDR=127.0.0.1:18080 ./bin/api serve > reports/api.log 2>&1 &
           echo $! > api.pid
-          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8080/readyz && break; sleep 1; done
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:18080/readyz && break; sleep 1; done
         '''
-        bash 'cd worker && LEXICON_IT=1 API_URL=http://127.0.0.1:8080 POSTGRES_DSN=postgresql://lexicon:lexicon@ci-postgres:5432/lexicon_tm uv run pytest -q tests/test_integration.py 2>&1 | tee ../reports/py-integration.txt'
+        bash 'cd worker && LEXICON_IT=1 API_URL=http://127.0.0.1:18080 POSTGRES_DSN=postgresql://lexicon:lexicon@ci-postgres:5432/lexicon_tm uv run pytest -q tests/test_integration.py 2>&1 | tee ../reports/py-integration.txt'
       }
     }
     stage('Determinism') {
-      steps { bash 'ci/determinism.sh | tee reports/determinism.txt' }
+      steps { bash 'API=http://127.0.0.1:18080 ci/determinism.sh | tee reports/determinism.txt' }
     }
     stage('Validation report') {
       steps {
