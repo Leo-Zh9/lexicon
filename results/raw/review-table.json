@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-15T23:43:14.523Z",
+ "chrome": "Chrome/158.0.8127.108",
+ "node": "v24.21.0",
+ "cpu": "Apple M5",
+ "cpus": 10,
+ "memoryGB": 24,
+ "workload": {
+  "project": "keepassxc-e",
+  "release": "2.8.0",
+  "locale": ""
+ },
+ "runs": {
+  "naive": [
+   {
+    "firstDrawMs": 803.4000000953674,
+    "responseBytes": 39879232,
+    "serverDbMs": 118.86,
+    "jsHeapBytes": 113089676,
+    "domNodes": 703,
+    "searchMs": 33,
+    "sortMs": 109.5,
+    "rowsAfterSearch": 23627
+   },
+   {
+    "firstDrawMs": 801.9000000953674,
+    "responseBytes": 39879232,
+    "serverDbMs": 128.5,
+    "jsHeapBytes": 113072124,
+    "domNodes": 703,
+    "searchMs": 31.799999952316284,
+    "sortMs": 106.39999985694885,
+    "rowsAfterSearch": 23627
+   },
+   {
+    "firstDrawMs": 827.5999999046326,
+    "responseBytes": 39879232,
+    "serverDbMs": 120.79,
+    "jsHeapBytes": 113072328,
+    "domNodes": 703,
+    "searchMs": 33,
+    "sortMs": 107.89999985694885,
+    "rowsAfterSearch": 23627
+   },
+   {
+    "firstDrawMs": 871,
+    "responseBytes": 39879232,
+    "serverDbMs": 113.58,
+    "jsHeapBytes": 113074100,
+    "domNodes": 703,
+    "searchMs": 33.10000014305115,
+    "sortMs": 108.29999995231628,
+    "rowsAfterSearch": 23627
+   },
+   {
+    "firstDrawMs": 813.2999999523163,
+    "responseBytes": 39879232,
+    "serverDbMs": 111.93,
+    "jsHeapBytes": 113072948,
+    "domNodes": 703,
+    "searchMs": 33.200000047683716,
+    "sortMs": 108.29999995231628,
+    "rowsAfterSearch": 23627
+   }
+  ],
+  "server": [
+   {
+    "firstDrawMs": 56.200000047683716,
+    "responseBytes": 48042,
+    "serverDbMs": 6.63,
+    "jsHeapBytes": 2199052,
+    "domNodes": 1423,
+    "searchMs": 506.5,
+    "sortMs": 383.5,
+    "rowsAfterSearch": 13323
+   },
+   {
+    "firstDrawMs": 57.299999952316284,
+    "responseBytes": 48042,
+    "serverDbMs": 6.24,
+    "jsHeapBytes": 2199196,
+    "domNodes": 1423,
+    "searchMs": 398.30000019073486,
+    "sortMs": 381,
+    "rowsAfterSearch": 13323
+   },
+   {
+    "firstDrawMs": 56.39999985694885,
+    "responseBytes": 48042,
+    "serverDbMs": 6.34,
+    "jsHeapBytes": 2199004,
+    "domNodes": 1423,
+    "searchMs": 390.5,
+    "sortMs": 394,
+    "rowsAfterSearch": 13323
+   },
+   {
+    "firstDrawMs": 56,
+    "responseBytes": 48042,
+    "serverDbMs": 5.67,
+    "jsHeapBytes": 2198520,
+    "domNodes": 1423,
+    "searchMs": 383,
+    "sortMs": 379.40000009536743,
+    "rowsAfterSearch": 13323
+   },
+   {
+    "firstDrawMs": 55.299999952316284,
+    "responseBytes": 48040,
+    "serverDbMs": 6.37,
+    "jsHeapBytes": 2199028,
+    "domNodes": 1423,
+    "searchMs": 386.2999999523163,
+    "sortMs": 390.59999990463257,
+    "rowsAfterSearch": 13323
+   }
+  ]
+ },
+ "median": {
+  "naive": {
+   "firstDrawMs": 813.2999999523163,
+   "responseBytes": 39879232,
+   "serverDbMs": 118.86,
+   "jsHeapBytes": 113072948,
+   "domNodes": 703,
+   "searchMs": 33,
+   "sortMs": 108.29999995231628,
+   "rowsAfterSearch": 23627
+  },
+  "server": {
+   "firstDrawMs": 56.200000047683716,
+   "responseBytes": 48042,
+   "serverDbMs": 6.34,
+   "jsHeapBytes": 2199028,
+   "domNodes": 1423,
+   "searchMs": 390.5,
+   "sortMs": 383.5,
+   "rowsAfterSearch": 13323
+  }
+ }
+}
