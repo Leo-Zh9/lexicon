@@ -246,6 +246,88 @@ func (s *Store) approve(ctx context.Context, tx *sql.Tx, trID, rev int64, locale
 	return nil
 }
 
+type approval struct{ id, rev int64 }
+
+// approveBulk is approve for many translations of one locale at once, as an
+// import needs: the same effects in a handful of statements per batch.
+func (s *Store) approveBulk(ctx context.Context, tx *sql.Tx, items []approval, locale string, releaseID int64, reviewer string, w writes) error {
+	decision := "approve"
+	if strings.HasPrefix(reviewer, "import:") {
+		decision = "import"
+	}
+	return batches(len(items), 500, func(lo, hi int) error {
+		batch := items[lo:hi]
+		keys := make([]any, len(batch))
+		for i, a := range batch {
+			keys[i] = fmt.Sprintf("%d:%s", a.rev, locale)
+		}
+		current := map[int64]int64{}
+		rows, err := tx.QueryContext(ctx, `SELECT id, source_revision_id FROM translation_revisions WHERE approved_key IN (`+inList(len(keys))+`) FOR UPDATE`, keys...)
+		if err != nil {
+			return err
+		}
+		for rows.Next() {
+			var id, rev int64
+			rows.Scan(&id, &rev)
+			current[rev] = id
+		}
+		rows.Close()
+		var supersede, approve, revs []any
+		for _, a := range batch {
+			if old, ok := current[a.rev]; ok {
+				if old == a.id {
+					continue
+				}
+				supersede = append(supersede, old)
+			}
+			approve = append(approve, a.id)
+			revs = append(revs, a.rev)
+		}
+		if len(supersede) > 0 {
+			res, err := tx.ExecContext(ctx, `UPDATE translation_revisions SET status = 'superseded', decided_at = NOW(6) WHERE id IN (`+inList(len(supersede))+`)`, supersede...)
+			if err != nil {
+				return err
+			}
+			w.add("translation_revisions", res)
+			res, err = tx.ExecContext(ctx, `INSERT INTO tm_outbox (translation_revision_id, event) SELECT id, 'superseded' FROM translation_revisions WHERE id IN (`+inList(len(supersede))+`) ORDER BY id`, supersede...)
+			if err != nil {
+				return err
+			}
+			w.add("tm_outbox", res)
+		}
+		if len(approve) == 0 {
+			return nil
+		}
+		res, err := tx.ExecContext(ctx, `UPDATE translation_revisions SET status = 'approved', decided_at = NOW(6) WHERE id IN (`+inList(len(approve))+`)`, approve...)
+		if err != nil {
+			return err
+		}
+		w.add("translation_revisions", res)
+		var rel any
+		if releaseID != 0 {
+			rel = releaseID
+		}
+		res, err = tx.ExecContext(ctx, `INSERT INTO review_decisions (translation_revision_id, release_id, decision, reviewer) SELECT id, ?, ?, ? FROM translation_revisions WHERE id IN (`+inList(len(approve))+`) ORDER BY id`,
+			append([]any{rel, decision, reviewer}, approve...)...)
+		if err != nil {
+			return err
+		}
+		w.add("review_decisions", res)
+		res, err = tx.ExecContext(ctx, `INSERT INTO tm_outbox (translation_revision_id, event) SELECT id, 'approved' FROM translation_revisions WHERE id IN (`+inList(len(approve))+`) ORDER BY id`, approve...)
+		if err != nil {
+			return err
+		}
+		w.add("tm_outbox", res)
+		res, err = tx.ExecContext(ctx, `UPDATE translation_jobs SET status = 'cancelled', finished_at = NOW(6), lease_token = NULL
+			WHERE locale = ? AND status IN ('pending','leased') AND source_revision_id IN (`+inList(len(revs))+`)`, append([]any{locale}, revs...)...)
+		if err != nil {
+			return err
+		}
+		w.add("translation_jobs", res)
+		return nil
+	})
+}
+
 // Schedule queues translation jobs for a release's strings that need work.
 func (s *Store) Schedule(ctx context.Context, p *Project, r *Release, strategy string) (*ScheduleReport, error) {
 	tx, err := s.DB.BeginTx(ctx, nil)

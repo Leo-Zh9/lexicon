@@ -31,6 +31,9 @@ type ImportOptions struct {
 	Strategy string
 	Schedule bool
 	Reviewer string
+	// DryRun does all the work and rolls it back. Used by the incremental
+	// benchmark to repeat a trial on an identical database.
+	DryRun bool
 }
 
 type ImportReport struct {
@@ -215,6 +218,11 @@ func (s *Store) Import(ctx context.Context, p *Project, r *Release, data []byte,
 		return nil, err
 	}
 	w.add("release_files", res)
+	if opt.DryRun {
+		rep.DurationMs = float64(time.Since(start).Microseconds()) / 1000
+		rep.HeapPeakBytes = heap.Stop()
+		return rep, tx.Rollback()
+	}
 	if err := tx.Commit(); err != nil {
 		return nil, err
 	}
@@ -697,51 +705,67 @@ func (s *Store) importTranslations(ctx context.Context, tx *sql.Tx, p *Project, 
 	tmEligible := !r.Holdout
 	reviewer := "import:" + rep.SHA256[:12]
 	var toInsert []incoming
+	var approvals []approval
 	for _, it := range in {
 		h := fmt.Sprintf("%x", formsHash(it.forms))
 		if id, ok := existing[[2]string{fmt.Sprint(it.rs.revision), h}]; ok {
 			rep.AlreadyPresent++
 			if it.approved && approvedNow[it.rs.revision] != id {
-				if err := s.approve(ctx, tx, id, it.rs.revision, opt.Locale, r.ID, reviewer, w); err != nil {
-					return err
-				}
-				approvedNow[it.rs.revision] = id
-				rep.Approved++
+				approvals = append(approvals, approval{id, it.rs.revision})
 			}
 			continue
 		}
 		toInsert = append(toInsert, it)
+		if !it.approved {
+			rep.Candidates++
+		}
 	}
-	// New translations go in as candidates; approvals are then applied one
-	// by one so an earlier approval is superseded and recorded in the outbox.
+	// New translations go in as candidates first, then approvals are applied
+	// in bulk, so an earlier approval is superseded and both changes reach
+	// the outbox.
 	err = batches(len(toInsert), 300, func(lo, hi int) error {
-		args := make([]any, 0, (hi-lo)*11)
+		args := make([]any, 0, (hi-lo)*12)
+		revs := make([]any, 0, hi-lo)
 		for _, it := range toInsert[lo:hi] {
 			args = append(args, it.rs.identity, it.rs.revision, opt.Locale, mustJSON(it.forms), formsHash(it.forms), "imported", "candidate",
 				tmEligible, mustJSON(it.meta), mustJSON(nonNil(it.issues)), validate.Status(it.issues), reviewer)
+			revs = append(revs, it.rs.revision)
 		}
 		res, err := tx.ExecContext(ctx, `INSERT INTO translation_revisions (identity_id, source_revision_id, locale, forms, content_hash, origin, status, tm_eligible, meta, validation, validation_status, created_by) VALUES `+placeholders(hi-lo, 12), args...)
 		w.add("translation_revisions", res)
-		return err
+		if err != nil {
+			return err
+		}
+		ids := map[[2]string]int64{}
+		rows, err := tx.QueryContext(ctx, `SELECT id, source_revision_id, HEX(content_hash) FROM translation_revisions WHERE locale = ? AND source_revision_id IN (`+inList(len(revs))+`)`,
+			append([]any{opt.Locale}, revs...)...)
+		if err != nil {
+			return err
+		}
+		for rows.Next() {
+			var id, rev int64
+			var h string
+			if err := rows.Scan(&id, &rev, &h); err != nil {
+				rows.Close()
+				return err
+			}
+			ids[[2]string{fmt.Sprint(rev), strings.ToLower(h)}] = id
+		}
+		rows.Close()
+		for _, it := range toInsert[lo:hi] {
+			if it.approved {
+				approvals = append(approvals, approval{ids[[2]string{fmt.Sprint(it.rs.revision), fmt.Sprintf("%x", formsHash(it.forms))}], it.rs.revision})
+			}
+		}
+		return nil
 	})
 	if err != nil {
 		return err
 	}
-	for _, it := range toInsert {
-		if !it.approved {
-			rep.Candidates++
-			continue
-		}
-		var id int64
-		if err := tx.QueryRowContext(ctx, `SELECT id FROM translation_revisions WHERE source_revision_id = ? AND locale = ? AND content_hash = ?`, it.rs.revision, opt.Locale, formsHash(it.forms)).Scan(&id); err != nil {
-			return err
-		}
-		if err := s.approve(ctx, tx, id, it.rs.revision, opt.Locale, r.ID, reviewer, w); err != nil {
-			return err
-		}
-		approvedNow[it.rs.revision] = id
-		rep.Approved++
+	if err := s.approveBulk(ctx, tx, approvals, opt.Locale, r.ID, reviewer, w); err != nil {
+		return err
 	}
+	rep.Approved = len(approvals)
 	if len(revIDs) > 0 {
 		if err := s.recomputeRevisions(ctx, tx, opt.Locale, int64s(revIDs), w); err != nil {
 			return err
