@@ -1,0 +1,14 @@
+{
+  "pending_before": 291,
+  "leased_when_worker_a_was_killed": 8,
+  "mock_fail_rate": 0.3,
+  "lease_seconds": 6,
+  "seconds_to_drain": 57,
+  "jobs_by_status": {"done": 291},
+  "attempts_by_outcome": {"done": 291, "transient": 73, "lease_lost": 8, "invalid_response": 48},
+  "jobs_finished_by_worker_b_after_a_held_them": 8,
+  "max_attempts_used": 5,
+  "jobs_with_more_than_one_candidate": 0,
+  "done_jobs_without_candidate": 0,
+  "machine_translations_approved": 0
+}

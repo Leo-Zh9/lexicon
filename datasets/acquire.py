@@ -79,7 +79,7 @@ def acquire(name: str, src: dict, verify: bool) -> dict:
             role = "source" if path == src["source_path"] else "translation"
             if role == "translation" and loc in src.get("exclude_locales", []):
                 continue
-            dest = CACHE / name / rel["name"] / Path(path).name
+            dest = CACHE / name / rel["name"] / path
             if dest.exists() and not verify:
                 data = dest.read_bytes()
             else:
@@ -92,6 +92,9 @@ def acquire(name: str, src: dict, verify: bool) -> dict:
                  "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
             e.update(unit_counts(data, src["format"]))
             entries.append(e)
+        hashes = [e["sha256"] for e in entries]
+        if len(set(hashes)) != len(hashes):
+            sys.exit(f"{name} {rel['name']}: two files with identical content; check the cache layout")
         manifest["releases"].append({"name": rel["name"], "commit": commit, "files": entries})
         print(f"{name} {rel['name']}: {len(entries)} files", file=sys.stderr)
     return manifest
