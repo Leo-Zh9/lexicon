@@ -11,6 +11,7 @@ import (
 	"log/slog"
 	"net/http"
 	"strconv"
+	"strings"
 	"time"
 
 	"github.com/gin-gonic/gin"
@@ -242,7 +243,12 @@ func (s *Server) importFile(c *gin.Context) {
 	}
 	var data []byte
 	var err error
-	if fh, ferr := c.FormFile("file"); ferr == nil {
+	if strings.HasPrefix(c.ContentType(), "multipart/") {
+		fh, ferr := c.FormFile("file")
+		if ferr != nil {
+			fail(c, fmt.Errorf("%w: multipart upload needs a \"file\" field", store.ErrInvalid))
+			return
+		}
 		if fh.Size > l10n.MaxFileBytes {
 			fail(c, fmt.Errorf("%w: file exceeds %d bytes", store.ErrInvalid, l10n.MaxFileBytes))
 			return
