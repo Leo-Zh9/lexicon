@@ -3,6 +3,7 @@ package api
 import (
 	"fmt"
 	"strconv"
+	"time"
 
 	"github.com/gin-gonic/gin"
 
@@ -31,6 +32,7 @@ func (s *Server) review(c *gin.Context) {
 		fail(c, err)
 		return
 	}
+	c.Header("Server-Timing", fmt.Sprintf("db;dur=%.2f", page.QueryMs))
 	draw, _ := strconv.Atoi(c.Query("draw"))
 	c.JSON(200, gin.H{"draw": draw, "recordsTotal": page.Total, "recordsFiltered": page.Filtered, "data": page.Rows, "query_ms": page.QueryMs})
 }
@@ -41,11 +43,13 @@ func (s *Server) reviewAll(c *gin.Context) {
 	if !ok {
 		return
 	}
+	start := time.Now()
 	rows, err := s.Store.ReviewAll(c.Request.Context(), r.ID, c.Query("locale"))
 	if err != nil {
 		fail(c, err)
 		return
 	}
+	c.Header("Server-Timing", fmt.Sprintf("db;dur=%.2f", float64(time.Since(start).Microseconds())/1000))
 	c.JSON(200, gin.H{"data": rows})
 }
 

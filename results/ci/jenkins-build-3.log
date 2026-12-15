@@ -1,0 +1,199 @@
+Started by user admin
+Checking out git file:///repo into /var/jenkins_home/workspace/lexicon@script/0d234d3c1117b0ba9ef156b0a3f01c02b9db508b91a4036cfd915cfbf5b50906 to read Jenkinsfile
+The recommended git tool is: NONE
+No credentials specified
+ > git rev-parse --resolve-git-dir /var/jenkins_home/workspace/lexicon@script/0d234d3c1117b0ba9ef156b0a3f01c02b9db508b91a4036cfd915cfbf5b50906/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url file:///repo # timeout=10
+Fetching upstream changes from file:///repo
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- file:///repo +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 91776dfeb29ca3b38eeb3c23dfab23ee5e5c4c40 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 91776dfeb29ca3b38eeb3c23dfab23ee5e5c4c40 # timeout=10
+Commit message: "read raw uploads when the request is not multipart"
+ > git rev-list --no-walk d4c53a71583af87956e1f5a79d021b971f06bbed # timeout=10
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/lexicon
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+The recommended git tool is: NONE
+No credentials specified
+ > git rev-parse --resolve-git-dir /var/jenkins_home/workspace/lexicon/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url file:///repo # timeout=10
+Fetching upstream changes from file:///repo
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- file:///repo +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 91776dfeb29ca3b38eeb3c23dfab23ee5e5c4c40 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 91776dfeb29ca3b38eeb3c23dfab23ee5e5c4c40 # timeout=10
+Commit message: "read raw uploads when the request is not multipart"
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] timestamps
+[Pipeline] {
+[Pipeline] timeout
+[2026-12-15T22:57:30.291Z] Timeout set to expire in 30 min
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Build)
+[Pipeline] sh
+[2026-12-15T22:57:30.603Z] go version go1.27.5 linux/arm64
+[Pipeline] sh
+[2026-12-15T22:57:33.565Z] DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+[2026-12-15T22:57:33.565Z]             Install the buildx component to build images with BuildKit:
+[2026-12-15T22:57:33.565Z]             https://docs.docker.com/go/buildx/
+[2026-12-15T22:57:33.565Z] 
+[2026-12-15T22:58:54.860Z] sha256:3142d0465510f50d4e6cd175ad883210d274e2364ccc51a37b9e8dacffb9e10e
+[2026-12-15T22:58:54.860Z] DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+[2026-12-15T22:58:54.860Z]             Install the buildx component to build images with BuildKit:
+[2026-12-15T22:58:54.860Z]             https://docs.docker.com/go/buildx/
+[2026-12-15T22:58:54.860Z] 
+[2026-12-15T22:59:12.865Z] sha256:e6a6414da78d71bb8abc15b60fdce90000941dfe5070e48f7e89e84eda26d363
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Unit tests)
+[Pipeline] parallel
+[Pipeline] { (Branch: Go)
+[Pipeline] { (Branch: Python)
+[Pipeline] stage
+[Pipeline] { (Go)
+[Pipeline] stage
+[Pipeline] { (Python)
+[Pipeline] sh
+[Pipeline] sh
+[2026-12-15T22:59:13.315Z] Checked 43 packages in 4ms
+[2026-12-15T22:59:13.868Z] s....                                                                    [100%]
+[2026-12-15T22:59:13.868Z] 4 passed, 1 skipped in 0.21s
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/cmd/api	[no test files]
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/cmd/lexicon	[no test files]
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/internal/api	[no test files]
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/internal/db	[no test files]
+[2026-12-15T22:59:13.964Z] ok  	github.com/Leo-Zh9/lexicon/internal/l10n	(cached)
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/internal/metrics	[no test files]
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/internal/store	[no test files]
+[2026-12-15T22:59:13.964Z] ok  	github.com/Leo-Zh9/lexicon/internal/validate	(cached)
+[2026-12-15T22:59:13.964Z] ?   	github.com/Leo-Zh9/lexicon/migrations	[no test files]
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // parallel
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Fixtures)
+[Pipeline] sh
+[2026-12-15T22:59:14.344Z] fixtures/ts/demo_de.ts: units=7 structural=true bytes_identical=true diffs=0
+[2026-12-15T22:59:14.344Z] fixtures/ts/demo_de_v2.ts: units=6 structural=true bytes_identical=true diffs=0
+[2026-12-15T22:59:14.344Z] fixtures/ts/demo_en.ts: units=6 structural=true bytes_identical=true diffs=0
+[2026-12-15T22:59:14.344Z] fixtures/ts/demo_en_v2.ts: units=6 structural=true bytes_identical=true diffs=0
+[2026-12-15T22:59:14.344Z] fixtures/xliff/demo_de.xliff: units=4 structural=true bytes_identical=true diffs=0
+[Pipeline] sh
+[2026-12-15T22:59:14.616Z] fixtures/invalid/duplicate.ts: duplicate_unit: units 0 and 1 share context "A" and key
+[2026-12-15T22:59:14.616Z] fixtures/invalid/entity.ts: dtd_rejected at line 2: document type declarations are not accepted: <!DOCTYPE TS [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
+[2026-12-15T22:59:14.616Z] fixtures/invalid/group.xliff: unsupported_structure at line 2: <group> in <body> is not supported
+[2026-12-15T22:59:14.616Z] fixtures/invalid/lengthvariant.ts: unsupported_structure at line 3: length variants are not supported
+[2026-12-15T22:59:14.616Z] fixtures/invalid/xliff2.xliff: unsupported_structure at line 2: XLIFF version "2.0"; only 1.2 is supported
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Databases)
+[Pipeline] sh
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-postgres-1 Creating 
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-mysql-1 Creating 
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-mysql-1 Created 
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-postgres-1 Created 
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-postgres-1 Starting 
+[2026-12-15T22:59:14.939Z]  Container lexicon-ci-db-mysql-1 Starting 
+[2026-12-15T22:59:15.190Z]  Container lexicon-ci-db-mysql-1 Started 
+[2026-12-15T22:59:15.190Z]  Container lexicon-ci-db-postgres-1 Started 
+[2026-12-15T22:59:15.190Z]  Container lexicon-ci-db-postgres-1 Waiting 
+[2026-12-15T22:59:15.190Z]  Container lexicon-ci-db-mysql-1 Waiting 
+[2026-12-15T22:59:19.325Z]  Container lexicon-ci-db-postgres-1 Healthy 
+[2026-12-15T22:59:29.260Z]  Container lexicon-ci-db-mysql-1 Healthy 
+[Pipeline] sh
+[2026-12-15T22:59:29.536Z] {"time":"2026-12-15T22:59:29.515901635Z","level":"INFO","msg":"mysql migrated","applied":["001_registry.sql"]}
+[2026-12-15T22:59:29.787Z] {"time":"2026-12-15T22:59:29.565154459Z","level":"INFO","msg":"postgres migrated","applied":["001_tm.sql"]}
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Integration)
+[Pipeline] sh
+[2026-12-15T22:59:30.382Z] ?   	github.com/Leo-Zh9/lexicon/cmd/api	[no test files]
+[2026-12-15T22:59:30.383Z] ?   	github.com/Leo-Zh9/lexicon/cmd/lexicon	[no test files]
+[2026-12-15T22:59:30.383Z] ?   	github.com/Leo-Zh9/lexicon/internal/api	[no test files]
+[2026-12-15T22:59:30.383Z] ?   	github.com/Leo-Zh9/lexicon/internal/db	[no test files]
+[2026-12-15T22:59:30.383Z] ok  	github.com/Leo-Zh9/lexicon/internal/l10n	0.008s
+[2026-12-15T22:59:30.383Z] ?   	github.com/Leo-Zh9/lexicon/internal/metrics	[no test files]
+[2026-12-15T22:59:32.868Z] ok  	github.com/Leo-Zh9/lexicon/internal/store	2.189s
+[2026-12-15T22:59:32.868Z] ok  	github.com/Leo-Zh9/lexicon/internal/validate	0.002s
+[2026-12-15T22:59:32.868Z] ?   	github.com/Leo-Zh9/lexicon/migrations	[no test files]
+[Pipeline] sh
+[2026-12-15T22:59:33.132Z] {"mysql":"ok","status":"ready"}
+[Pipeline] sh
+[2026-12-15T22:59:33.698Z] .                                                                        [100%]
+[2026-12-15T22:59:33.698Z] 1 passed in 0.22s
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Determinism)
+[Pipeline] sh
+[2026-12-15T22:59:33.992Z] re-import writes=0, draft sha256=5bfbac6cf2330bfaadda3004141e23a20582cca035f8760d4c817e437a1eb41d (twice), release export blocked with 1 errors
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Validation report)
+[Pipeline] sh
+[2026-12-15T22:59:34.283Z] fixtures/ts/demo_de.ts: 7 units
+[2026-12-15T22:59:34.283Z] fixtures/ts/demo_de_v2.ts: 6 units
+[2026-12-15T22:59:34.283Z] fixtures/ts/demo_en.ts: 6 units
+[2026-12-15T22:59:34.283Z] fixtures/ts/demo_en_v2.ts: 6 units
+[2026-12-15T22:59:34.283Z] fixtures/xliff/demo_de.xliff: 4 units
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] sh
+[2026-12-15T22:59:34.570Z] + cat api.pid
+[2026-12-15T22:59:34.570Z] + kill 9706
+[2026-12-15T22:59:34.570Z] + docker compose -f ci/compose.ci.yml down -v
+[2026-12-15T22:59:34.570Z]  Container lexicon-ci-db-postgres-1 Stopping 
+[2026-12-15T22:59:34.570Z]  Container lexicon-ci-db-mysql-1 Stopping 
+[2026-12-15T22:59:34.570Z]  Container lexicon-ci-db-postgres-1 Stopped 
+[2026-12-15T22:59:34.570Z]  Container lexicon-ci-db-postgres-1 Removing 
+[2026-12-15T22:59:34.570Z]  Container lexicon-ci-db-postgres-1 Removed 
+[2026-12-15T22:59:35.915Z]  Container lexicon-ci-db-mysql-1 Stopped 
+[2026-12-15T22:59:35.915Z]  Container lexicon-ci-db-mysql-1 Removing 
+[2026-12-15T22:59:35.915Z]  Container lexicon-ci-db-mysql-1 Removed 
+[Pipeline] archiveArtifacts
+[2026-12-15T22:59:35.927Z] Archiving artifacts
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timeout
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

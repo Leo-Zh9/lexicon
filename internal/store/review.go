@@ -65,8 +65,13 @@ func (s *Store) Review(ctx context.Context, q ReviewQuery) (*ReviewPage, error) 
 	if q.Length <= 0 || q.Length > 500 {
 		q.Length = 50
 	}
-	where := []string{"wi.release_id = ?", "wi.locale = ?"}
-	args := []any{q.ReleaseID, q.Locale}
+	where := []string{"wi.release_id = ?"}
+	args := []any{q.ReleaseID}
+	if q.Locale != "" {
+		where = append(where, "wi.locale = ?")
+		args = append(args, q.Locale)
+	}
+	base := len(where)
 	page := &ReviewPage{Rows: []ReviewRow{}}
 	if err := s.DB.QueryRowContext(ctx, `SELECT COUNT(*) FROM work_items wi WHERE `+strings.Join(where, " AND "), args...).Scan(&page.Total); err != nil {
 		return nil, err
@@ -96,7 +101,7 @@ func (s *Store) Review(ctx context.Context, q ReviewQuery) (*ReviewPage, error) 
 	}
 	w := strings.Join(where, " AND ")
 	page.Filtered = page.Total
-	if len(where) > 2 {
+	if len(where) > base {
 		if err := s.DB.QueryRowContext(ctx, `SELECT COUNT(*) FROM work_items wi WHERE `+w, args...).Scan(&page.Filtered); err != nil {
 			return nil, err
 		}
@@ -113,6 +118,7 @@ func (s *Store) Review(ctx context.Context, q ReviewQuery) (*ReviewPage, error) 
 	if col != "wi.ordinal" {
 		order += ", wi.ordinal"
 	}
+	order += ", wi.locale"
 	rows, err := s.DB.QueryContext(ctx, `SELECT `+reviewCols+` FROM work_items wi WHERE `+w+` ORDER BY `+order+` LIMIT ? OFFSET ?`,
 		append(args, q.Length, q.Start)...)
 	if err != nil {
@@ -130,10 +136,16 @@ func (s *Store) Review(ctx context.Context, q ReviewQuery) (*ReviewPage, error) 
 	return page, rows.Err()
 }
 
-// ReviewAll returns every row of a release and locale. It exists only as the
-// baseline for the review-table benchmark.
+// ReviewAll returns every row of a release, optionally one locale. It exists
+// only as the baseline for the review-table benchmark.
 func (s *Store) ReviewAll(ctx context.Context, releaseID int64, locale string) ([]ReviewRow, error) {
-	rows, err := s.DB.QueryContext(ctx, `SELECT `+reviewCols+` FROM work_items wi WHERE wi.release_id = ? AND wi.locale = ? ORDER BY wi.ordinal`, releaseID, locale)
+	q := `SELECT ` + reviewCols + ` FROM work_items wi WHERE wi.release_id = ?`
+	args := []any{releaseID}
+	if locale != "" {
+		q += ` AND wi.locale = ?`
+		args = append(args, locale)
+	}
+	rows, err := s.DB.QueryContext(ctx, q+` ORDER BY wi.ordinal, wi.locale`, args...)
 	if err != nil {
 		return nil, err
 	}
