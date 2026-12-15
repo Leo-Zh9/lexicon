@@ -32,7 +32,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 - **Files:** `internal/validate/validate.go`, `internal/l10n/placeholder.go`, `internal/l10n/plural.go` (Qt's numerus rules), `internal/l10n/markup.go`, `internal/store/export.go`.
 - **Commits:** `7d6fc26`, `01ae269`, `1466455`.
 - **Measurement:** experiment D: every approved translation in KeePassXC 2.8.0 (97,633 units) and Firefox iOS 2026-12-14 (23,964); all 168 error findings read and labelled by hand; up to 300 labelled corruptions and 300 benign edits per case; export gate checked against a synthetic release with 100 edited source strings.
-- **Result:** 107 distinct shipped KeePassXC strings in 22 locales with user-visible defects (163 real findings of 168, precision 97.0%); 0 on Firefox iOS. Corruptions, frozen rules: added, lookalike and missing-plural cases 300/300, deleted placeholders 284/300 (KeePassXC) and 300/300 (Firefox), 0 of 1,200 benign edits flagged. Export gate: 100 of 100 stale strings flagged, none else. 1.6–2.1 µs per unit.
+- **Result:** user-visible defects in 107 shipped KeePassXC translations (81 distinct messages, 22 locales) (163 real findings of 168, precision 97.0%); 0 on Firefox iOS. Corruptions, frozen rules: added, lookalike and missing-plural cases 300/300, deleted placeholders 284/300 (KeePassXC) and 300/300 (Firefox), 0 of 1,200 benign edits flagged. Export gate: 100 of 100 stale strings flagged, none else. 1.6–2.1 µs per unit.
 - **Limitations:** structure only, not meaning; duplicated Qt placeholders are warnings by design; two rule changes and one false-positive fix came from this experiment and are reported as separate runs; labels are mine and the effects were not watched in the running KeePassXC app.
 - **Reproduce:** `go run ./benchmarks/validation`, then `python3 benchmarks/validation/labels.py`.
 
@@ -40,7 +40,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 - **Files:** `internal/store/jobs.go`, `worker/lexicon_worker/translate.py`, `benchmarks/recovery/run.sh`. **Commits:** `a898ddc`, `c0109dd`, `70e1def`.
 - **Mechanism:** `SELECT … FOR UPDATE SKIP LOCKED` claims, expiring leases with per-claim tokens, attempt history, exponential backoff with jitter, idempotent completion keyed on the job, refusal of results after lease expiry or source supersession.
-- **Measurement:** worker killed with SIGKILL holding 8 leases under a 30% injected failure rate: 291/291 jobs done, 8/8 orphaned jobs finished by the second worker, 0 duplicate candidates, 0 machine translations approved. Integration tests cover late results, duplicate completions and superseded revisions.
+- **Measurement:** worker killed with SIGKILL holding 8 leases under a 30% injected failure rate: 291/291 jobs done, 8/8 orphaned jobs finished by the second worker, no job completed twice, 0 machine translations approved. Integration tests cover late results, duplicate completions and superseded revisions.
 - **Reproduce:** `benchmarks/recovery/run.sh` (with pending jobs loaded).
 
 ## 5. Review table at release scale
@@ -58,7 +58,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 ## 7. CI
 
-- Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; build #3 passed every stage (log in `results/ci/jenkins-build-3.log`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Reproduce: [docs/ci.md](ci.md).
+- Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; build #3 passed every stage on commit `91776df` (log in `results/ci/jenkins-build-3.log`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Later commits were checked with the same tests run locally; a second Jenkins run on the final commit could not start because the shared Docker VM was out of disk. Reproduce: [docs/ci.md](ci.md).
 
 ## Not done
 
@@ -66,6 +66,6 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 ## Three strongest accomplishments
 
-1. **A localization registry that treats releases as versions.** Strings have stable identities separate from content-hashed revisions; imports are transactional and idempotent; scheduling reuses approved translations of unchanged revisions; a durable MySQL job queue with leases feeds an LLM worker whose output never ships without review. On 7 KeePassXC releases it requested 84% fewer translations than reprocessing each release, with identical exported output.
+1. **A localization registry that treats releases as versions.** Strings have stable identities separate from content-hashed revisions; imports are transactional and idempotent; scheduling reuses approved translations of unchanged revisions; a durable MySQL job queue with leases feeds an LLM worker whose output never ships without review. On 7 KeePassXC releases it requested 84% fewer translations than reprocessing each release, with byte-identical draft exports.
 2. **Retrieval-augmented translation with an index that cannot drift from the source of truth.** Approvals flow through a transactional outbox into pgvector; replays converge, revoked or held-out translations never reach a prompt, retrieved examples are rechecked against MySQL. Evaluated on held-out releases with method-independent labels: hybrid retrieval +4.6 points Recall@5 over trigram search on KeePassXC (95% CI 1.9–7.4), no gain on Firefox iOS.
-3. **Deterministic validation and a release export gate.** Qt and printf placeholder semantics, Qt plural rules per locale, inline markup; exports refused with a report. It found 107 strings with user-visible defects in KeePassXC 2.8.0's shipped translations across 22 locales at 97% precision, and on injected corruptions caught every added placeholder, lookalike placeholder and missing plural form (deleted placeholders: 284 of 300 in Qt files, 300 of 300 in XLIFF), with no false alarms on 1,200 benign edits.
+3. **Deterministic validation and a release export gate.** Qt and printf placeholder semantics, Qt plural rules per locale, inline markup; exports refused with a report. It found user-visible defects in 107 of KeePassXC 2.8.0's shipped translations (81 distinct messages, 22 locales) at 97% precision, with one rule tightened after the first run (139 findings with the frozen rules), and on injected corruptions caught every added placeholder, lookalike placeholder and missing plural form (deleted placeholders: 284 of 300 in Qt files, 300 of 300 in XLIFF), with no false alarms on 1,200 benign edits.

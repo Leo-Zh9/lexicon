@@ -48,9 +48,9 @@ A translation file adds translations only for strings in the release. Finished T
 
 `SELECT … FOR UPDATE SKIP LOCKED` claims pending jobs whose backoff has passed and leased jobs whose lease expired. Each claim gets a new random token and an attempt row. A result is stored only if the token is still the current one, the lease has not expired, the job's source revision is still the latest release's, and no approved translation appeared meanwhile. Otherwise the API answers 409 and the worker drops its result.
 
-Failures are classified by the worker: transient (rate limits, 5xx, timeouts) and invalid model responses are retried with exponential backoff and jitter (2 s doubling, capped at 10 minutes, five attempts); permanent errors fail the job at once. A completion retried after a lost response returns the same stored translation, and a unique `job_id` on `translation_revisions` keeps one candidate per job. The model call itself can still happen twice after an ambiguous failure: xAI's documentation describes no idempotency key, so the second call is paid for and its result dropped.
+Failures are classified by the worker: transient (rate limits, 5xx, timeouts) and invalid model responses are retried with exponential backoff and jitter (2 s doubling, capped at 10 minutes, five attempts); permanent errors fail the job at once. A completion retried after a lost response returns the translation already stored for that attempt, and a second completion of a job that is already done is refused, so each job stores at most one candidate per time it is queued. A pair that still needs work after its job failed, was cancelled, or produced a candidate the reviewer rejected is queued again the next time the release is scheduled. The model call itself can still happen twice after an ambiguous failure: xAI's documentation describes no idempotency key, so the second call is paid for and its result dropped.
 
-Machine candidates are never approved automatically. A person approves them in the review UI, one by one or in bulk; candidates with blocking validation errors cannot be approved.
+Machine candidates are never approved automatically. A reviewer's own edit cancels any pending or running job for that string, so a late model result cannot replace it. A person approves them in the review UI, one by one or in bulk; candidates with blocking validation errors cannot be approved.
 
 ## Translation memory
 
@@ -77,6 +77,10 @@ Reordering positional placeholders is allowed. A plural form that covers exactly
 ## Export
 
 `GET /api/projects/:p/releases/:r/export?resource=&locale=&mode=release|draft`. Release mode builds the file only when every string has an approved translation of its current revision and no blocking issue; otherwise it returns 422 with the report. Draft mode always builds, marking the rest unfinished. The same state always produces the same bytes. Every export is stored with its SHA-256 and a manifest (release, counts, source file hash, hash of the approved translation ids). Obsolete messages are not part of release exports.
+
+## Access
+
+There is no login: the API and UI are meant for a trusted network. State-changing requests that carry a browser `Origin` from another site are refused, so a page open in the reviewer's browser cannot post approvals. Worker endpoints need a shared token.
 
 ## Observability
 

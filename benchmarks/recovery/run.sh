@@ -50,7 +50,9 @@ cat > "$OUT" <<JSON
   "attempts_by_outcome": $(q "SELECT JSON_OBJECTAGG(outcome, n) FROM (SELECT outcome, COUNT(*) n FROM job_attempts GROUP BY outcome) t"),
   "jobs_finished_by_worker_b_after_a_held_them": $(q "SELECT COUNT(DISTINCT a.job_id) FROM job_attempts a JOIN job_attempts b ON b.job_id = a.job_id AND b.attempt > a.attempt WHERE a.worker = 'worker-a' AND a.outcome = 'lease_lost' AND b.worker = 'worker-b' AND b.outcome IN ('done','validation_failed')"),
   "max_attempts_used": $(q "SELECT MAX(attempts) FROM translation_jobs"),
+  "jobs_completed_more_than_once": $(q "SELECT COUNT(*) FROM (SELECT job_id FROM job_attempts WHERE outcome IN ('done','validation_failed') GROUP BY job_id HAVING COUNT(*) > 1) t"),
   "jobs_with_more_than_one_candidate": $(q "SELECT COUNT(*) FROM (SELECT job_id FROM translation_revisions WHERE job_id IS NOT NULL GROUP BY job_id HAVING COUNT(*) > 1) t"),
+  "late_results_refused": $(q "SELECT COUNT(*) FROM job_attempts WHERE outcome = 'lease_lost' AND error <> 'lease expired'"),
   "done_jobs_without_candidate": $(q "SELECT COUNT(*) FROM translation_jobs j WHERE j.status='done' AND NOT EXISTS (SELECT 1 FROM translation_revisions t WHERE t.id = j.result_revision_id)"),
   "machine_translations_approved": $(q "SELECT COUNT(*) FROM translation_revisions WHERE origin='llm' AND status='approved'")
 }

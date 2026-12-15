@@ -17,7 +17,7 @@ For each pair of consecutive releases, release N's source and every translation 
 | 2.7.12 → 2.8.0 | 2,502 | 162 / 12 / 33 | 107,586 | 107,586 | 19,402 | 11,920 | 306,661 → 218,477 | 7,236 → 5,564 |
 | **all 7** | | | 675,882 | 675,882 | **108,830** | 81,545 | 1,939,300 → 1,372,248 | |
 
-- 567,052 of 675,882 model requests avoided (83.9%) by reusing approved translations of unchanged source revisions.
+- 567,052 of 675,882 model requests avoided (83.9%) by reusing approved translations of unchanged source revisions (28 of those pairs already had a candidate awaiting review rather than an approved translation).
 - 81,545 of the remaining requests are strings that release N had not translated either (KeePassXC locales range from 20% to 100% complete); 27,285 come from added or modified source strings.
 - Rows written fall 29%, not 84%: both strategies write the release's membership and review rows for every string and locale, and those dominate.
 - Import time falls little. Most of an import is diffing and writing those review rows, which both strategies do; the measurement ran on a laptop shared with other workloads (load average 8–10).

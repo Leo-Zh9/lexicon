@@ -18,7 +18,7 @@ I read all 168 run-2 findings and labelled each (`labels/natural-defects-keepass
 
 | label | findings |
 |---|---|
-| real, visible to users | 163 (107 distinct strings, 22 locales) |
+| real, visible to users | 163 (107 translations: 81 distinct messages in 22 locales) |
 | real, displays correctly | 3 |
 | false positive | 2 |
 

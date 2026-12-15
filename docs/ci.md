@@ -42,4 +42,5 @@ The databases and built images are removed after every build.
 
 - Jenkins runs as root in its container so the pipeline can use the host's Docker socket. Fine on a laptop; not a setup for a shared server.
 - Jenkins listens on 8080 inside its own container, so the API under test runs on 18080 there.
-- The first passing run is kept in `results/ci/jenkins-build-3.log`.
+- The first passing run, on commit `91776df`, is kept in `results/ci/jenkins-build-3.log`. Commits after it were checked with the same Go and Python test suites run locally, not through Jenkins: Jenkins takes its node offline when the Docker VM has under about 1 GB free, which happened on this laptop.
+- The build makes the API and worker images and pulls MySQL, pgvector, Go and Python images: allow about 4 GB of free Docker disk.
