@@ -1,1 +1,101 @@
-<!doctype html><title>review</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review · lexicon</title>
+<link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="/static/vendor/dataTables.bootstrap5.min.css">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<nav class="navbar navbar-expand bg-body-tertiary border-bottom px-3">
+  <a class="navbar-brand fw-semibold" href="/">lexicon</a>
+  <div class="navbar-nav">
+    <a class="nav-link" id="nav-dashboard" href="/">Dashboard</a>
+    <a class="nav-link active" href="/review">Review</a>
+  </div>
+  <span class="ms-auto small text-body-secondary" id="keys-hint">j/k move · x select · e edit · a approve · r reject · Ctrl+Enter save</span>
+</nav>
+
+<main class="container-fluid py-3">
+  <form class="row g-2 align-items-end mb-3" id="filters">
+    <div class="col-auto"><label class="form-label small mb-0" for="f-project">Project</label><select class="form-select form-select-sm" id="f-project" name="project"></select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-release">Release</label><select class="form-select form-select-sm" id="f-release" name="release"></select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-locale">Locale</label><select class="form-select form-select-sm" id="f-locale" name="locale"></select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-status">Status</label>
+      <select class="form-select form-select-sm" id="f-status" name="status">
+        <option value="">any</option><option>candidate</option><option>approved</option><option>stale</option><option>missing</option><option>rejected</option>
+      </select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-validation">Validation</label>
+      <select class="form-select form-select-sm" id="f-validation" name="validation">
+        <option value="">any</option><option>error</option><option>review</option><option>warning</option><option>ok</option><option>none</option>
+      </select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-change">Change</label>
+      <select class="form-select form-select-sm" id="f-change" name="change">
+        <option value="">any</option><option>added</option><option>modified</option><option>unchanged</option>
+      </select></div>
+    <div class="col-auto ms-auto">
+      <button type="button" class="btn btn-sm btn-success" id="bulk-approve" disabled>Approve selected</button>
+      <button type="button" class="btn btn-sm btn-outline-danger" id="bulk-reject" disabled>Reject selected</button>
+    </div>
+  </form>
+  <div id="bulk-result" class="small mb-2"></div>
+
+  <div class="row g-3">
+    <div class="col-xl-8">
+      <table id="review" class="table table-sm table-hover align-top w-100">
+        <thead><tr>
+          <th><input type="checkbox" class="form-check-input" id="select-page" aria-label="Select page"></th>
+          <th>Identifier</th><th>Context</th><th>Source</th><th>Translation</th><th>Locale</th>
+          <th>Status</th><th>Validation</th><th>Rev</th><th>Updated</th>
+        </tr></thead>
+      </table>
+    </div>
+    <div class="col-xl-4">
+      <div id="detail" class="card sticky-top detail-card">
+        <div class="card-body text-body-secondary small">Select a row to review it.</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<template id="detail-tpl">
+  <div class="card-header d-flex align-items-center gap-2">
+    <span class="fw-semibold text-truncate" data-f="title"></span>
+    <span class="ms-auto" data-f="status"></span>
+  </div>
+  <div class="card-body small">
+    <div class="mb-2"><div class="label">Source <span class="text-body-secondary" data-f="rev"></span></div><div class="mono pre" data-f="source"></div></div>
+    <div class="mb-2" data-f="previous-box" hidden>
+      <div class="label">Changed since revision <span data-f="prev-rev"></span></div>
+      <div class="mono pre diff" data-f="diff"></div>
+      <div class="label mt-1">Previous approved translation</div>
+      <div class="mono pre" data-f="prev-tr"></div>
+    </div>
+    <div class="mb-2" data-f="meta"></div>
+    <div class="mb-2">
+      <div class="label">Translation</div>
+      <div data-f="editors"></div>
+      <div class="d-flex gap-2 mt-2">
+        <button class="btn btn-sm btn-primary" data-act="save">Save</button>
+        <button class="btn btn-sm btn-success" data-act="approve">Approve</button>
+        <button class="btn btn-sm btn-outline-danger" data-act="reject">Reject</button>
+        <button class="btn btn-sm btn-outline-secondary ms-auto" data-act="revoke" hidden>Revoke approval</button>
+      </div>
+      <div class="mt-2" data-f="msg"></div>
+    </div>
+    <div class="mb-2"><div class="label">Validation</div><ul class="list-unstyled mb-0" data-f="issues"></ul></div>
+    <div class="mb-2"><div class="label">Candidates</div><div data-f="candidates"></div></div>
+    <div class="mb-2"><div class="label">Retrieved examples</div><div data-f="examples"></div></div>
+  </div>
+</template>
+
+<script src="/static/vendor/jquery.min.js"></script>
+<script src="/static/vendor/bootstrap.bundle.min.js"></script>
+<script src="/static/vendor/dataTables.min.js"></script>
+<script src="/static/vendor/dataTables.bootstrap5.min.js"></script>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/review.js"></script>
+</body>
+</html>

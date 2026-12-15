@@ -1,1 +1,49 @@
-<!doctype html><title>lexicon</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · lexicon</title>
+<link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<nav class="navbar navbar-expand bg-body-tertiary border-bottom px-3">
+  <a class="navbar-brand fw-semibold" href="/">lexicon</a>
+  <div class="navbar-nav">
+    <a class="nav-link active" href="/">Dashboard</a>
+    <a class="nav-link" id="nav-review" href="/review">Review</a>
+  </div>
+</nav>
+<main class="container-fluid py-3">
+  <form class="row g-2 align-items-end mb-3">
+    <div class="col-auto"><label class="form-label small mb-0" for="f-project">Project</label><select class="form-select form-select-sm" id="f-project"></select></div>
+    <div class="col-auto"><label class="form-label small mb-0" for="f-release">Release</label><select class="form-select form-select-sm" id="f-release"></select></div>
+    <div class="col-auto small text-body-secondary" id="updated"></div>
+  </form>
+  <div class="row g-3 mb-3" id="tiles"></div>
+  <div class="row g-3">
+    <div class="col-xl-9">
+      <table class="table table-sm align-middle" id="locales">
+        <thead><tr>
+          <th>Locale</th><th class="text-end">Strings</th><th style="width:22%">Completion</th><th class="text-end">Pending review</th>
+          <th class="text-end">Stale</th><th class="text-end">Missing</th><th class="text-end">Validation errors</th>
+          <th class="text-end">Reused</th><th>Export</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="col-xl-3">
+      <h2 class="h6">Release changes</h2>
+      <dl class="row small" id="changes"></dl>
+      <h2 class="h6">Worker attempts</h2>
+      <dl class="row small" id="attempts"></dl>
+      <h2 class="h6">Imports</h2>
+      <ul class="list-unstyled small" id="imports"></ul>
+    </div>
+  </div>
+</main>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/dashboard.js"></script>
+</body>
+</html>

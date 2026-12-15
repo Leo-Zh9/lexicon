@@ -8,7 +8,7 @@ services:
       MYSQL_USER: lexicon
       MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lexicon}
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-lexicon-root}
-    command: ["--innodb-buffer-pool-size=512M", "--max-connections=200"]
+    command: ["--innodb-buffer-pool-size=512M", "--max-connections=200", "--innodb-ft-enable-stopword=OFF"]
     ports: ["127.0.0.1:${MYSQL_PORT:-3306}:3306"]
     volumes: [mysql-data:/var/lib/mysql]
     healthcheck:
