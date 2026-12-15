@@ -1,0 +1,8 @@
+{
+  "name": "lexicon-review-benchmark",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "26.2.0"
+  }
+}

@@ -46,7 +46,7 @@
       {data: 'source_revision_id', render: text},
       {data: 'updated_at', render: (d, t) => t === 'display' ? text.display(lx.ago(d)) : d},
     ],
-    columnDefs: [{targets: [5, 8], visible: window.innerWidth > 1400}],
+    columnDefs: [{targets: [8], visible: window.innerWidth > 1400}],
     rowCallback(tr, row) {
       tr.querySelector('.row-sel').checked = selected.has(row.identity_id);
       tr.tabIndex = -1;
@@ -54,7 +54,9 @@
   });
   // lx.badge builds elements with textContent, so its outerHTML is escaped.
 
+  window.__table = table;
   table.on('draw', () => {
+    if (!window.__firstDraw && table.rows().count()) window.__firstDraw = performance.now();
     const info = table.page.info();
     lx.setParams({start: info.start || '', len: info.length === 25 ? '' : info.length, q: table.search() || ''});
     document.getElementById('select-page').checked = false;

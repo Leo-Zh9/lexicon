@@ -32,7 +32,9 @@
       ['Validation errors', errors, 'on shown translations'],
       ['Queue', s.queue.pending + s.queue.leased, `${s.queue.pending} pending · ${s.queue.leased} leased · oldest ${Math.round(s.queue.oldest_pending_seconds)}s`],
       ['Worker failures', s.queue.failed, `${s.queue.superseded} superseded · ${s.queue.cancelled} cancelled`],
-      ['LLM usage', s.llm.requests, `${s.llm.input_tokens} in / ${s.llm.output_tokens} out tokens`],
+      ['Model requests', s.llm.requests, Object.keys(s.llm.by_model).length
+        ? Object.entries(s.llm.by_model).map(([m, n]) => `${m}: ${n}`).join(' · ') + ` · ${s.llm.input_tokens} in / ${s.llm.output_tokens} out tokens`
+        : 'none yet'],
     ];
     document.getElementById('tiles').replaceChildren(...tiles.map(([label, value, sub]) => {
       const col = lx.el('div', 'col-6 col-md-3 col-xxl');

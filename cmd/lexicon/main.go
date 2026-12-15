@@ -25,6 +25,15 @@ func main() {
 		os.Exit(validateFiles(os.Args[2:]))
 	case "load":
 		os.Exit(load(os.Args[2:]))
+	case "check":
+		os.Exit(check())
+	case "plural":
+		if len(os.Args) != 3 {
+			usage()
+		}
+		r, _ := l10n.PluralRuleFor(os.Args[2])
+		b, _ := json.Marshal(r.Forms)
+		fmt.Println(string(b))
 	default:
 		usage()
 	}
@@ -34,7 +43,9 @@ func usage() {
 	fmt.Fprintln(os.Stderr, `usage:
   lexicon roundtrip FILE...         parse, write, compare structure and bytes
   lexicon validate [-json] FILE...  check translations in files
-  lexicon load [flags]              import dataset releases through the API`)
+  lexicon load [flags]              import dataset releases through the API
+  lexicon check < lines.jsonl       validate JSON lines {format, locale, source, numerus, forms}
+  lexicon plural LOCALE             Qt plural form names for a locale`)
 	os.Exit(2)
 }
 

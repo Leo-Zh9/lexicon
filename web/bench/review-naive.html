@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review (naive baseline) · lexicon</title>
+<link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="/static/vendor/dataTables.bootstrap5.min.css">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<!-- Benchmark baseline only: loads every row of the release into the
+     browser and lets DataTables filter, sort and page client-side. -->
+<main class="container-fluid py-3">
+  <table id="review" class="table table-sm align-top w-100">
+    <thead><tr><th>Identifier</th><th>Context</th><th>Source</th><th>Translation</th><th>Locale</th><th>Status</th><th>Validation</th><th>Rev</th><th>Updated</th></tr></thead>
+  </table>
+</main>
+<script src="/static/vendor/jquery.min.js"></script>
+<script src="/static/vendor/dataTables.min.js"></script>
+<script src="/static/vendor/dataTables.bootstrap5.min.js"></script>
+<script>
+const p = new URLSearchParams(location.search);
+const text = DataTable.render.text();
+const table = new DataTable('#review', {
+  pageLength: 25,
+  ajax: {url: `/api/projects/${encodeURIComponent(p.get('project'))}/releases/${encodeURIComponent(p.get('release'))}/review/all?locale=${encodeURIComponent(p.get('locale') || '')}`, dataSrc: 'data'},
+  columns: [
+    {data: 'ordinal', render: (d, t, row) => t === 'display' ? text.display(row.unit_id || '#' + row.ordinal) : d},
+    {data: 'context', render: text}, {data: 'source', render: text}, {data: 'target', defaultContent: '', render: text},
+    {data: 'locale', render: text}, {data: 'status', render: text}, {data: 'validation', render: text},
+    {data: 'source_revision_id', render: text}, {data: 'updated_at', render: text},
+  ],
+});
+window.__table = table;
+table.on('draw', () => { if (!window.__firstDraw && table.rows().count()) window.__firstDraw = performance.now(); });
+</script>
+</body>
+</html>

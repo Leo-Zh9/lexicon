@@ -60,30 +60,57 @@ class MockProvider:
 
 
 class OpenAICompatibleProvider:
-    """Chat Completions with a strict JSON schema response format. Works with
-    xAI (https://api.x.ai/v1) and other OpenAI-compatible endpoints."""
+    """Structured JSON output from an OpenAI-compatible API.
+
+    style "responses": POST /responses with text.format = json_schema, the
+    form xAI documents for structured outputs (docs.grok.com, guides,
+    structured-outputs, read 2026-12-15).
+    style "chat": POST /chat/completions with response_format = json_schema,
+    for endpoints that support it."""
 
     name = "openai_compatible"
 
-    def __init__(self, base_url: str, api_key: str, model: str, timeout: float, temperature: float):
+    def __init__(self, base_url: str, api_key: str, model: str, timeout: float, temperature: float, style: str = "responses"):
         if not api_key:
             raise PermanentError("LLM_API_KEY is not set")
-        self.model = model
-        self.temperature = temperature
+        if style not in ("responses", "chat"):
+            raise PermanentError(f"unknown LLM_API_STYLE {style!r}")
+        self.model, self.temperature, self.style = model, temperature, style
         self.c = httpx.Client(base_url=base_url.rstrip("/"), timeout=timeout,
                               headers={"Authorization": f"Bearer {api_key}"})
 
-    def complete(self, messages: list[dict], job: dict) -> Completion:
-        body = {
-            "model": self.model,
-            "messages": messages,
-            "temperature": self.temperature,
-            "response_format": {"type": "json_schema",
-                                "json_schema": {"name": "translation", "strict": True, "schema": OUTPUT_SCHEMA}},
+    def request(self, messages: list[dict]) -> tuple[str, dict]:
+        if self.style == "responses":
+            return "/responses", {
+                "model": self.model, "input": messages, "temperature": self.temperature,
+                "text": {"format": {"type": "json_schema", "name": "translation", "strict": True, "schema": OUTPUT_SCHEMA}},
+            }
+        return "/chat/completions", {
+            "model": self.model, "messages": messages, "temperature": self.temperature,
+            "response_format": {"type": "json_schema", "json_schema": {"name": "translation", "strict": True, "schema": OUTPUT_SCHEMA}},
         }
+
+    def parse(self, data: dict) -> tuple[str, int, int]:
+        usage = data.get("usage") or {}
+        if self.style == "responses":
+            text = data.get("output_text") or ""
+            if not text:
+                for item in data.get("output") or []:
+                    for part in item.get("content") or []:
+                        if part.get("type") in ("output_text", "text"):
+                            text += part.get("text", "")
+            return text, int(usage.get("input_tokens", 0)), int(usage.get("output_tokens", 0))
+        try:
+            text = data["choices"][0]["message"]["content"] or ""
+        except (KeyError, IndexError, TypeError):
+            text = ""
+        return text, int(usage.get("prompt_tokens", 0)), int(usage.get("completion_tokens", 0))
+
+    def complete(self, messages: list[dict], job: dict) -> Completion:
+        path, body = self.request(messages)
         start = time.monotonic()
         try:
-            r = self.c.post("/chat/completions", json=body)
+            r = self.c.post(path, json=body)
         except (httpx.TimeoutException, httpx.TransportError) as e:
             raise TransientError(f"{type(e).__name__}: {e}") from e
         latency = int((time.monotonic() - start) * 1000)
@@ -92,18 +119,13 @@ class OpenAICompatibleProvider:
         if r.status_code >= 400:
             raise PermanentError(f"HTTP {r.status_code}: {r.text[:200]}")
         data = r.json()
-        usage = data.get("usage") or {}
-        try:
-            text = data["choices"][0]["message"]["content"] or ""
-        except (KeyError, IndexError) as e:
-            text = ""
-        return Completion(text, int(usage.get("prompt_tokens", 0)), int(usage.get("completion_tokens", 0)),
-                          latency, data.get("model", self.model))
+        text, tin, tout = self.parse(data)
+        return Completion(text, tin, tout, latency, data.get("model", self.model))
 
 
 def make_provider(cfg):
     if cfg.llm_provider == "mock":
         return MockProvider(fail_rate=cfg.mock_fail_rate, latency_ms=cfg.mock_latency_ms)
     if cfg.llm_provider == "openai_compatible":
-        return OpenAICompatibleProvider(cfg.llm_base_url, cfg.llm_api_key, cfg.llm_model, cfg.llm_timeout, cfg.llm_temperature)
+        return OpenAICompatibleProvider(cfg.llm_base_url, cfg.llm_api_key, cfg.llm_model, cfg.llm_timeout, cfg.llm_temperature, cfg.llm_api_style)
     raise PermanentError(f"unknown LLM_PROVIDER {cfg.llm_provider!r}")

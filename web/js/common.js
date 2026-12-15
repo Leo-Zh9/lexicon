@@ -62,16 +62,29 @@ const lx = {
     const rel = releases.find(x => x.name === p.get('release')) || releases[releases.length - 1];
     lx.fillSelect(relSel, releases.map(x => ({value: x.name})), rel && rel.name);
     if (locSel) {
-      const locs = proj.locales.length ? proj.locales : [''];
-      const loc = locs.includes(p.get('locale')) ? p.get('locale') : locs[0];
-      lx.fillSelect(locSel, locs.map(x => ({value: x})), loc);
+      // An empty locale means every locale of the release.
+      const locs = proj.locales;
+      const want = p.get('locale');
+      const loc = want === '' || locs.includes(want) ? want : (locs[0] || '');
+      lx.fillSelect(locSel, [{value: '', label: 'all'}, ...locs.map(x => ({value: x}))], loc);
     }
     const state = () => ({project: projSel.value, release: relSel.value, locale: locSel ? locSel.value : ''});
     projSel.onchange = () => { lx.setParams({project: projSel.value, release: '', locale: ''}); location.reload(); };
     relSel.onchange = () => { lx.setParams({release: relSel.value}); onChange(state()); };
-    if (locSel) locSel.onchange = () => { lx.setParams({locale: locSel.value}); onChange(state()); };
-    lx.setParams(state());
-    return {...state(), project: proj, releases};
+    if (locSel) locSel.onchange = () => {
+      const q = lx.params();
+      q.set('locale', locSel.value);
+      history.replaceState(null, '', location.pathname + '?' + q);
+      onChange(state());
+    };
+    const st = state();
+    lx.setParams({project: st.project, release: st.release});
+    if (locSel) {
+      const q = lx.params();
+      q.set('locale', st.locale);
+      history.replaceState(null, '', location.pathname + '?' + q);
+    }
+    return {...st, project: proj, releases};
   },
 
   ago(iso) {

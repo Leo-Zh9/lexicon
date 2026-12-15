@@ -19,6 +19,7 @@ class Config:
     llm_provider: str = field(default_factory=lambda: _env("LLM_PROVIDER", "mock"))
     llm_base_url: str = field(default_factory=lambda: _env("LLM_BASE_URL", "https://api.x.ai/v1"))
     llm_model: str = field(default_factory=lambda: _env("LLM_MODEL", "grok-4.5"))
+    llm_api_style: str = field(default_factory=lambda: _env("LLM_API_STYLE", "responses"))
     llm_api_key: str = field(default_factory=lambda: _env("LLM_API_KEY"), repr=False)
     llm_timeout: float = field(default_factory=lambda: float(_env("LLM_TIMEOUT_SECONDS", "60")))
     llm_temperature: float = field(default_factory=lambda: float(_env("LLM_TEMPERATURE", "0")))

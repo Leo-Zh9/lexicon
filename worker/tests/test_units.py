@@ -64,3 +64,17 @@ def test_hash_embedder():
     assert np.allclose(np.linalg.norm(v, axis=1), 1.0)
     assert float(v[0] @ v[1]) == pytest.approx(1.0)
     assert float(v[0] @ v[2]) < 0.5
+
+
+def test_openai_compatible_request_and_parse():
+    from lexicon_worker.providers import OpenAICompatibleProvider
+    r = OpenAICompatibleProvider("https://api.x.ai/v1", "k", "grok-4.5", 5, 0, "responses")
+    path, body = r.request([{"role": "user", "content": "x"}])
+    assert path == "/responses" and body["text"]["format"]["type"] == "json_schema"
+    text, tin, tout = r.parse({"output": [{"type": "message", "content": [{"type": "output_text", "text": "{\"a\": 1}"}]}],
+                               "usage": {"input_tokens": 10, "output_tokens": 3}})
+    assert (text, tin, tout) == ('{"a": 1}', 10, 3)
+    c = OpenAICompatibleProvider("https://api.x.ai/v1", "k", "grok-4.5", 5, 0, "chat")
+    path, body = c.request([{"role": "user", "content": "x"}])
+    assert path == "/chat/completions" and body["response_format"]["type"] == "json_schema"
+    assert c.parse({"choices": [{"message": {"content": "y"}}], "usage": {"prompt_tokens": 2, "completion_tokens": 1}}) == ("y", 2, 1)

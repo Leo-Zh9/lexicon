@@ -8,3 +8,4 @@ __pycache__/
 .DS_Store
 worker/.pytest_cache/
 ci-build-*.log
+node_modules/
