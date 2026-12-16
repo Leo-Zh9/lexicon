@@ -1,0 +1,279 @@
+{
+ "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+ "all": {
+  "strings": 300,
+  "source_only": {
+   "chrf": 68.52,
+   "answered": 300,
+   "structural_pass": 0.997,
+   "placeholder_preserved": 0.997,
+   "term_consistency": [
+    0.753,
+    239
+   ]
+  },
+  "context": {
+   "chrf": 69.14,
+   "answered": 299,
+   "structural_pass": 0.993,
+   "placeholder_preserved": 0.993,
+   "term_consistency": [
+    0.891,
+    238
+   ]
+  },
+  "rag": {
+   "chrf": 72.28,
+   "answered": 300,
+   "structural_pass": 0.99,
+   "placeholder_preserved": 0.99,
+   "term_consistency": [
+    0.933,
+    239
+   ]
+  },
+  "context - source_only": {
+   "chrf": [
+    0.625,
+    -1.864,
+    3.065
+   ],
+   "structural_pass": [
+    -0.003,
+    -0.01,
+    0.0
+   ]
+  },
+  "rag - context": {
+   "chrf": [
+    3.142,
+    0.557,
+    5.771
+   ],
+   "structural_pass": [
+    -0.003,
+    -0.017,
+    0.007
+   ]
+  },
+  "rag - source_only": {
+   "chrf": [
+    3.767,
+    0.548,
+    6.982
+   ],
+   "structural_pass": [
+    -0.007,
+    -0.017,
+    0.0
+   ]
+  }
+ },
+ "de": {
+  "strings": 100,
+  "source_only": {
+   "chrf": 73.38,
+   "answered": 100,
+   "structural_pass": 1.0,
+   "placeholder_preserved": 1.0,
+   "term_consistency": [
+    0.588,
+    68
+   ]
+  },
+  "context": {
+   "chrf": 73.89,
+   "answered": 99,
+   "structural_pass": 0.99,
+   "placeholder_preserved": 0.99,
+   "term_consistency": [
+    0.791,
+    67
+   ]
+  },
+  "rag": {
+   "chrf": 78.93,
+   "answered": 100,
+   "structural_pass": 1.0,
+   "placeholder_preserved": 1.0,
+   "term_consistency": [
+    0.912,
+    68
+   ]
+  },
+  "context - source_only": {
+   "chrf": [
+    0.513,
+    -3.662,
+    4.836
+   ],
+   "structural_pass": [
+    -0.01,
+    -0.03,
+    0.0
+   ]
+  },
+  "rag - context": {
+   "chrf": [
+    5.033,
+    0.089,
+    10.225
+   ],
+   "structural_pass": [
+    0.01,
+    0.0,
+    0.03
+   ]
+  },
+  "rag - source_only": {
+   "chrf": [
+    5.547,
+    0.786,
+    10.661
+   ],
+   "structural_pass": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "fr": {
+  "strings": 100,
+  "source_only": {
+   "chrf": 67.85,
+   "answered": 100,
+   "structural_pass": 0.99,
+   "placeholder_preserved": 0.99,
+   "term_consistency": [
+    0.725,
+    51
+   ]
+  },
+  "context": {
+   "chrf": 68.76,
+   "answered": 100,
+   "structural_pass": 0.99,
+   "placeholder_preserved": 0.99,
+   "term_consistency": [
+    0.863,
+    51
+   ]
+  },
+  "rag": {
+   "chrf": 72.04,
+   "answered": 100,
+   "structural_pass": 0.98,
+   "placeholder_preserved": 0.98,
+   "term_consistency": [
+    0.882,
+    51
+   ]
+  },
+  "context - source_only": {
+   "chrf": [
+    0.918,
+    -2.73,
+    4.618
+   ],
+   "structural_pass": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rag - context": {
+   "chrf": [
+    3.277,
+    -0.68,
+    6.978
+   ],
+   "structural_pass": [
+    -0.01,
+    -0.03,
+    0.0
+   ]
+  },
+  "rag - source_only": {
+   "chrf": [
+    4.195,
+    -0.913,
+    9.145
+   ],
+   "structural_pass": [
+    -0.01,
+    -0.03,
+    0.0
+   ]
+  }
+ },
+ "ja": {
+  "strings": 100,
+  "source_only": {
+   "chrf": 64.32,
+   "answered": 100,
+   "structural_pass": 1.0,
+   "placeholder_preserved": 1.0,
+   "term_consistency": [
+    0.858,
+    120
+   ]
+  },
+  "context": {
+   "chrf": 64.77,
+   "answered": 100,
+   "structural_pass": 1.0,
+   "placeholder_preserved": 1.0,
+   "term_consistency": [
+    0.958,
+    120
+   ]
+  },
+  "rag": {
+   "chrf": 65.88,
+   "answered": 100,
+   "structural_pass": 0.99,
+   "placeholder_preserved": 0.99,
+   "term_consistency": [
+    0.967,
+    120
+   ]
+  },
+  "context - source_only": {
+   "chrf": [
+    0.445,
+    -4.296,
+    5.312
+   ],
+   "structural_pass": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rag - context": {
+   "chrf": [
+    1.115,
+    -3.839,
+    5.726
+   ],
+   "structural_pass": [
+    -0.01,
+    -0.03,
+    0.0
+   ]
+  },
+  "rag - source_only": {
+   "chrf": [
+    1.56,
+    -5.179,
+    7.999
+   ],
+   "structural_pass": [
+    -0.01,
+    -0.03,
+    0.0
+   ]
+  }
+ }
+}

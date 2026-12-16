@@ -50,12 +50,11 @@ All numbers come from runs on two open-source projects' shipped translations: Ke
 |---|---|
 | Incremental releases ([A](results/incremental.md)) | Across 7 KeePassXC release pairs, version-aware scheduling queued 108,830 translation requests where full reprocessing queued 675,882: 84% fewer model calls, with byte-identical draft exports once the same translations arrived. Firefox iOS: 91% fewer. |
 | Translation memory ([B](results/retrieval.md)) | On KeePassXC strings not seen in earlier releases, hybrid retrieval (trigram + embedding, reciprocal rank fusion) found a useful approved example in the top 5 for 85% of answerable strings, +4.6 points over trigram search alone (95% CI +1.9 to +7.4). On Firefox iOS no method beat trigram search. |
+| Translation with retrieved examples ([C](results/translation.md)) | With a free local model (Qwen3-4B, 4-bit, llama.cpp), adding five retrieved examples to the prompt moved translations of 300 new KeePassXC strings closer to what its translators shipped: +3.1 chrF over the same prompt without them (95% CI +0.6 to +5.8), clearest for German (+5.0). Context and glossary alone made no measurable difference. A 4B model is weak; the comparison between prompts is the result, not the absolute score. |
 | Validation ([D](results/validation.md)) | In KeePassXC 2.8.0's shipped files the validator found user-visible defects in 107 translations (81 distinct messages, 22 locales): placeholders written as `٪1`, `1%` or `$1` that Qt never fills, dropped values, missing plural forms, broken rich text. Of its 168 findings, 163 were real when read by hand (97% precision); these use a rule tightened after this experiment's first run, which found 139 with the frozen rules. On labelled corruptions, with the rules as frozen, it caught every added placeholder, lookalike placeholder and missing plural form (300 of 300 each), and flagged none of 1,200 benign edits. |
 | Review table ([E](results/review-table.md)) | One release with 112,590 rows across 45 locales: server-side DataTables drew the first page in 56 ms with a 48 KB response, against 813 ms and 39.9 MB for loading every row into the browser. Each search then costs a database round trip (0.4 s over all locales). |
 | Export fidelity ([F](results/fidelity.md)) | All 395 dataset files round-trip with every unit field intact; the 60 written by `lupdate` and Xcode are byte-identical, the 335 written by Transifex differ only in apostrophe escaping. 135,625 units exported through the registry matched the originals field for field. |
 | Job queue ([recovery](results/recovery.md)) | 291 jobs, 30% injected failures, one worker killed with SIGKILL while holding 8 leases: a second worker picked up all 8 once the leases expired, all 291 jobs finished, no job completed twice, nothing was approved without a reviewer. |
-
-Translation quality with and without retrieved examples (experiment C) is built and checked with a mock provider but has not been run on a real model; it needs a paid API budget (about $1.50 for 900 requests to `grok-4.5`).
 
 ## How it works
 
@@ -98,7 +97,7 @@ make load                              # every KeePassXC release through the API
 make test && make test-integration     # unit tests; integration tests against the compose MySQL
 ```
 
-Each `results/*.md` file names the command that produced it. To use a real model, set `LLM_PROVIDER=openai_compatible`, `LLM_MODEL=grok-4.5` and `LLM_API_KEY` in `.env`. CI: [docs/ci.md](docs/ci.md).
+Each `results/*.md` file names the command that produced it. To use a real model for free, serve one locally (`llama-server -m <model>.gguf --port 8085 --jinja`) and set `LLM_PROVIDER=openai_compatible`, `LLM_BASE_URL=http://127.0.0.1:8085/v1`, `LLM_API_STYLE=chat` and `LLM_MODEL` in `.env`; a hosted API works the same way with its own URL and `LLM_API_KEY`. CI: [docs/ci.md](docs/ci.md).
 
 ## Layout
 

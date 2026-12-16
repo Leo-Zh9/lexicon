@@ -1,1 +1,5 @@
 300 strings, glossary sizes {de: 61, fr: 59, ja: 117}
+900 requests, estimated 431673 input and 108000 output tokens, about $1.51 at $2.0/$6.0 per million
+source_only {'requests': 300, 'answered': 300, 'chrf_mean': 68.52, 'placeholder_preserved': 0.9967, 'structural_pass': 0.9967, 'term_consistency': 0.7531, 'term_occurrences': 239, 'input_tokens': 76429, 'output_tokens': 10877, 'latency_ms_p50': 1364.0}
+context {'requests': 300, 'answered': 299, 'chrf_mean': 69.37, 'placeholder_preserved': 0.9967, 'structural_pass': 0.9967, 'term_consistency': 0.8908, 'term_occurrences': 238, 'input_tokens': 85331, 'output_tokens': 11111, 'latency_ms_p50': 1190}
+rag {'requests': 300, 'answered': 300, 'chrf_mean': 72.28, 'placeholder_preserved': 0.99, 'structural_pass': 0.99, 'term_consistency': 0.9331, 'term_occurrences': 239, 'input_tokens': 154150, 'output_tokens': 12624, 'latency_ms_p50': 1378.5}

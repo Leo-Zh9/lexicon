@@ -80,7 +80,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 ## Not done
 
-- Experiment C (translation quality by prompt mode) has a harness, a frozen sample and a mock dry run, but no model run: it needs a paid API budget. No claim about translation quality is made anywhere in this repository.
+- Experiment C ran on a free local model only (Qwen3-4B-Instruct-2507, 4-bit, llama.cpp), because the project has no budget for paid APIs. It shows that retrieved examples move a weak model's translations closer to the shipped ones (+3.1 chrF, 95% CI +0.6 to +5.8; [translation.md](../results/translation.md)). It says nothing about how a frontier model would do, and no translation was read by a native speaker.
 
 ## Three strongest accomplishments
 
