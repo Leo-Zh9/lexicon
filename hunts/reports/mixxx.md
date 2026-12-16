@@ -1,9 +1,9 @@
 <!-- draft for mixxxdj/mixxx, template: bug.yaml; fix path: Transifex -->
-**Title:** 107 translations in 2.5.6 show placeholders Qt can't fill (27 languages)
+**Title:** 104 translations in 2.5.6 show placeholders Qt can't fill (26 languages)
 
 ### Describe the bug
 
-In the translation files shipped with 2.5.6, 107 translated strings in 27 languages don't show what the English shows: 60 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 24 are plural forms that leave out or mistype the count; 23 have a placeholder the code never fills, so users see `%1` or `%n` as text.
+In the translation files shipped with 2.5.6, 104 translated strings in 26 languages don't show what the English shows: 60 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 24 are plural forms that leave out or mistype the count; 20 have a placeholder the code never fills, so users see `%1` or `%n` as text.
 
 ### What users see
 
@@ -33,25 +33,24 @@ In the translation files shipped with 2.5.6, 107 translated strings in 27 langua
 | es_ES | 3 | [L2757](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_ES.ts#L2757), [L4412](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_ES.ts#L4412), [L9557](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_ES.ts#L9557) |
 | es_MX | 3 | [L2757](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_MX.ts#L2757), [L4412](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_MX.ts#L4412), [L9557](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es_MX.ts#L9557) |
 | it | 3 | [L13523](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_it.ts#L13523), [L13548](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_it.ts#L13548), [L14929](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_it.ts#L14929) |
-| pl | 3 | [L1908](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L1908), [L4689](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L4689), [L4694](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L4694) |
 | da | 2 | [L11299](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_da.ts#L11299), [L15991](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_da.ts#L15991) |
 | es | 2 | [L4430](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es.ts#L4430), [L9575](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_es.ts#L9575) |
 | hu | 2 | [L1250](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_hu.ts#L1250), [L1255](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_hu.ts#L1255) |
 | sl | 2 | [L9549](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_sl.ts#L9549), [L16230](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_sl.ts#L16230) |
-| cs | 1 | [L16343](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_cs.ts#L16343) |
 | de | 1 | [L83](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_de.ts#L83) |
 | fr | 1 | [L16221](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_fr.ts#L16221) |
 | gl | 1 | [L12083](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_gl.ts#L12083) |
 | hi_IN | 1 | [L16078](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_hi_IN.ts#L16078) |
 | lt | 1 | [L483](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_lt.ts#L483) |
+| pl | 1 | [L1908](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L1908) |
 | sr | 1 | [L15245](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_sr.ts#L15245) |
 | vi | 1 | [L11784](https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_vi.ts#L11784) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 60 placeholder missing or mistyped; 24 plural form without the count; 23 placeholder the code never fills.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 60 placeholder missing or mistyped; 24 plural form without the count; 20 placeholder the code never fills.
 
 ### How I checked
 
-I compiled each shipped .ts file at 2.5.6 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 107 are still the same on `main` as of 9110e86d.
+I compiled each shipped .ts file at 2.5.6 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 104 are still the same on `main` as of 9110e86d.
 
 ### Fix
 

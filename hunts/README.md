@@ -9,7 +9,7 @@ The validator run over the translation files that open-source Qt applications sh
 5. `live.py` downloads the source at the tag and runs Qt's `lupdate` over it to check that the code still uses each message (`live.json`). A message lupdate does not find counts as live if its text is in the code (lupdate misses `qApp->translate` and some namespaced classes); only messages found nowhere are dead.
 6. `drafts.py` writes one draft report per project (`reports/`), with only findings that Qt shows as visible, that the code still uses, that are still on the default branch, and whose English source is not empty. `issue_*.py` turn a draft into the project's issue form.
 
-Before a report is filed, its examples are also checked by hand against the code at the tag: the string is reachable in normal use, and the language is shipped and selectable (in the app or through the OS language).
+Before a report is filed, its examples are also checked by hand against the code at the tag: the string is reachable in normal use (including which branch of the code runs, such as singular versus plural prompts or a Qt version check), the language is shipped and selectable (in the app or through the OS language), and, where a project commits compiled `.qm` files, the shipped `.qm` says the same. Findings ruled out this way are listed with the reason in `excluded.json`. The project's AI policy is read before anything is drafted.
 
 Filed reports and their status: `../README.md#bugs-found`. Results: `../results/hunt.md`.
 

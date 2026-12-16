@@ -133,9 +133,40 @@ def qbittorrent():
     return "qbittorrent", title, L
 
 
+def mixxx():
+    rows, by = load("mixxx")
+    head = RECHECK["mixxx"]["head"][:9]
+    kinds = defaultdict(int)
+    for r in rows:
+        kinds[r["problem"]] += 1
+    top = ", ".join(f"{l} {len(v)}" for l, v in sorted(by.items(), key=lambda kv: -len(kv[1]))[:5])
+    title = f"{len(rows)} translated strings in {len(by)} languages show \"% 1\", \"1%\" or \"%n\" instead of deck numbers, names and counts"
+    picks = [example(rows, "da", "Deck %1"), example(rows, "fa", "Album"), example(rows, "he", "Microphone %1"),
+             example(rows, "ru", "Setting color of %n track(s)"), example(rows, "it", "Jump forward by 1 beat.")]
+    L = [
+        "### Bug Description", "",
+        f"In the 2.5.6 translations, {len(rows)} strings in {len(by)} languages ({top}, …) show a placeholder as typed or lose the number:", "",
+        f"- {kinds['placeholder missing or mistyped']} have `% 1`, `1%` or a hard-coded `1` where the code passes a value. Qt only fills `%` followed by a number, so these stay on screen as typed.",
+        f"- {kinds['placeholder the code never fills']} add `%1` or `%n` to a string the code translates without a value, so the marker itself is shown (Persian library headers, Italian beat-jump tooltips).",
+        f"- {kinds['plural form without the count']} plural forms drop the count. In Russian, every \"… of %n track(s)\" progress message says \"one track\" for 21, 31, … tracks.", "",
+        *table(picks), "",
+        "Steps to reproduce:", "",
+        "1. Preferences → Interface → Locale: Danish, then restart Mixxx.",
+        "2. Right-click one track in the library and open Load to → Deck: every deck entry reads \"Pladespiller 1\".",
+        "3. With Locale: Persian, the library's Album and Artist column headers read \"کل %n آلبوم\" and \"کل %n هنرمند\".", "",
+        "Every string listed is still used by the 2.5.6 code, every language here is in the Locale list, and the text matches the `.qm` files shipped in `res/translations`. "
+        "I compiled the `.ts` files with lrelease and looked the strings up through QTranslator, the way Mixxx loads them. The translations come from Transifex, so they need fixing there.", "",
+        *details(by, "2.5.6", "mixxx_"), "",
+        CREDIT, "",
+        "### Version", "", f"2.5.6 (the strings are unchanged on main at {head})", "",
+        "### OS", "", "All (the strings are in the shipped translation files)",
+    ]
+    return "mixxx", title, L
+
+
 FILED = {b["target"] for b in json.loads((ROOT.parent / "findings" / "bugs.json").read_text())}
 
-for target, title, L in (keepassxc(), qbittorrent()):
+for target, title, L in (keepassxc(), qbittorrent(), mixxx()):
     body = "\n".join(L) + "\n"
     if target in FILED:
         # reports/<target>.issue.md holds the text as filed; never overwrite it.

@@ -1,0 +1,7 @@
+{
+ "mixxx": {
+  "https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_cs.ts#L16343": "only compiled with Qt older than 5.15 (#if in wtrackmenu.cpp); 2.5.6 builds with Qt 6, so users never see it",
+  "https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L4689": "the translation is a Wikipedia URL instead of the codec name; wrong, but not a placeholder problem",
+  "https://github.com/mixxxdj/mixxx/blob/3ebac449e7e5fe2a0186596657696e87ce8b0e56/res/translations/mixxx_pl.ts#L4694": "the translation is a Wikipedia URL instead of the codec name; wrong, but not a placeholder problem"
+ }
+}

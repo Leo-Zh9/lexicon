@@ -122,12 +122,12 @@
   "repo": "mixxxdj/mixxx",
   "ref": "2.5.6",
   "platform": "Transifex",
-  "findings": 125,
-  "strings": 107,
-  "languages": 27,
+  "findings": 122,
+  "strings": 104,
+  "languages": 26,
   "kinds": {
    "placeholder_missing": 60,
-   "placeholder_extra": 23,
+   "placeholder_extra": 20,
    "plural_count_missing": 24
   }
  },

@@ -84,11 +84,13 @@ DESCRIBE = {
 
 
 def not_live(target):
-    """Findings whose message the code at the tag no longer uses, or that
-    live.py could not place (see live.py)."""
+    """Findings whose message the code at the tag no longer uses, that
+    live.py could not place, or that excluded.json rules out."""
     path = ROOT / "live.json"
     t = json.loads(path.read_text()).get(target, {}) if path.exists() else {}
-    return set(t.get("dead", [])) | set(t.get("unsure", []))
+    # Findings ruled out by reading the code by hand, with the reason.
+    hand = json.loads((ROOT / "excluded.json").read_text()).get(target, {}) if (ROOT / "excluded.json").exists() else {}
+    return set(t.get("dead", [])) | set(t.get("unsure", [])) | set(hand)
 
 
 def reportable(r, still, dead=frozenset()):

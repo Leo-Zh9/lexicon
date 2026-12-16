@@ -1,0 +1,1 @@
+104 translated strings in 26 languages show "% 1", "1%" or "%n" instead of deck numbers, names and counts

@@ -13,7 +13,7 @@ Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/
 | Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 518 | 545 | 338 | 34 | Transifex |
 | FreeCAD | 26.3 | 51 | 111,295 | 319 | 315 | 314 | 229 | 18 | Crowdin |
 | KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 159 | 159 | 102 | 19 | Transifex |
-| Mixxx | 2.5.6 | 78 | 104,294 | 141 | 133 | 125 | 107 | 27 | Transifex |
+| Mixxx | 2.5.6 | 78 | 104,294 | 141 | 133 | 125 | 104 | 26 | Transifex |
 | MuseScore | v4.7.8 | 141 | 417,684 | 124 | 111 | 111 | 59 | 23 | Transifex |
 | qBittorrent | release-5.3.1 | 60 | 124,872 | 114 | 107 | 86 | 73 | 25 | Transifex |
 | Shotcut | v26.11.15 | 42 | 133,643 | 110 | 100 | 100 | 75 | 17 | Transifex |
@@ -33,7 +33,7 @@ Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/
 | DuckStation | latest | 23 | 138,635 | 2 | 1 | 1 | 1 | 1 | repository |
 | LXQt runner | 2.5.0 | 58 | 1,191 | 1 | 1 | 1 | 1 | 1 | LXQt Weblate |
 | lxqt-config | 2.5.1 | 53 | 48 | 0 | 0 | 0 | 0 | 0 | Weblate |
-| **all (24 projects)** | | **1,154** | **2,920,845** | **5,624** | **5,277** | **5,158** | **3,820** | | |
+| **all (24 projects)** | | **1,154** | **2,920,845** | **5,624** | **5,277** | **5,158** | **3,817** | | |
 <!-- table:end -->
 
 - *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text. Rich-text findings count when `QTextDocument`, the engine Qt labels use, lays the translation out with at least a quarter more of it in bold than the English, or with the link text mostly gone. A translation that only lost its bold is recorded as minor and not reported.

@@ -19,7 +19,7 @@ I pointed the validator at the translation files 24 open-source Qt applications 
 | Nextcloud desktop client | v35.0.6 | 338 | 34 |
 | FreeCAD | 26.3 | 229 | 18 |
 | KeePassXC | 2.8.0 | 102 | 19 |
-| Mixxx | 2.5.6 | 107 | 27 |
+| Mixxx | 2.5.6 | 104 | 26 |
 | MuseScore | v4.7.8 | 59 | 23 |
 | qBittorrent | release-5.3.1 | 73 | 25 |
 | Shotcut | v26.11.15 | 75 | 17 |
