@@ -20,6 +20,8 @@ Steps to reproduce:
 2. Right-click one track in the library and open Load to → Deck: every deck entry reads "Pladespiller 1".
 3. With Locale: Persian, the library's Album and Artist column headers read "کل %n آلبوم" and "کل %n هنرمند".
 
+Reproduced in 2.5.6 from the Mixxx PPA (Ubuntu 24.04, arm64). Screenshots: the Load to → Deck menu in Danish, the library headers in Persian.
+
 Every string listed is still used by the 2.5.6 code, every language here is in the Locale list, and the text matches the `.qm` files shipped in `res/translations`. I compiled the `.ts` files with lrelease and looked the strings up through QTranslator, the way Mixxx loads them. The translations come from Transifex, so they need fixing there.
 
 <details><summary>All affected strings by language (line numbers in the translation files at 2.5.6)</summary>

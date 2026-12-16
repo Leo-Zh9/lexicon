@@ -77,9 +77,10 @@ def keepassxc():
         "Every string listed is still used by the 2.8.0 code, and every language here is in the language list.", "",
         "### Steps to Reproduce", "",
         "1. Settings → General → Basic Settings → Language: Khmer, then restart KeePassXC.",
-        "2. Open a database, select two entries and press Delete.",
-        '3. The confirmation reads "Do you really want to move 2 entry(s) to the recycle bin?" in English, though `keepassxc_km.ts` translates it. The TOTP dialog\'s "Expires in **n** second(s)" is English too.',
+        '2. Open any database. The status bar at the bottom right reads "4 Entry(s)" in English, though `keepassxc_km.ts` translates it (line 6149).',
+        '3. Select an entry with TOTP and open Entries → TOTP → Show TOTP (Ctrl+Shift+T). The title and Copy button are Khmer, but the countdown reads "Expires in 30 second(s)" in English (line 10433).',
         '4. With Language: Slovak, the same TOTP dialog reads "Uplynie v **% n** sekunda (s)" instead of the seconds left.', "",
+        "Reproduced in the official 2.8.0 AppImage (aarch64) on Linux; the translation files are the same on every platform. Screenshots: status bar and TOTP dialog in Khmer, TOTP dialog in Slovak.", "",
         "### Expected Versus Actual Behavior", "",
         "Expected: the translated text with the number or name filled in. Actual: English (Khmer), or the placeholder as typed (the other languages).", "",
         "### KeePassXC Debug Information", "",
@@ -123,7 +124,8 @@ def qbittorrent():
         "1. Tools → Options → Behavior → Language: Thai, then restart qBittorrent.",
         '2. Download a torrent with between 1 and 60 minutes left.',
         '3. The ETA column shows "% 1 นาที" instead of the minutes left (`misc.cpp`, `"%1m"`).',
-        '4. With Language: Finnish and "torrent added" notifications on, adding a torrent shows `\"% 1\" lisättiin.` instead of its name.', "",
+        '4. With Language: Finnish and Tools → Options → Advanced → "Display notifications for added torrents" on, adding a torrent shows the notification `\"% 1\" lisättiin.` instead of its name.', "",
+        "Reproduced in the official 5.3.1 AppImage (x86_64) on Linux. Screenshots: the ETA column in Thai, the notification in Finnish.", "",
         "### Additional context", "",
         *details(by, "release-5.3.1", "qbittorrent_"), "",
         CREDIT, "",
@@ -154,6 +156,7 @@ def mixxx():
         "1. Preferences → Interface → Locale: Danish, then restart Mixxx.",
         "2. Right-click one track in the library and open Load to → Deck: every deck entry reads \"Pladespiller 1\".",
         "3. With Locale: Persian, the library's Album and Artist column headers read \"کل %n آلبوم\" and \"کل %n هنرمند\".", "",
+        "Reproduced in 2.5.6 from the Mixxx PPA (Ubuntu 24.04, arm64). Screenshots: the Load to → Deck menu in Danish, the library headers in Persian.", "",
         "Every string listed is still used by the 2.5.6 code, every language here is in the Locale list, and the text matches the `.qm` files shipped in `res/translations`. "
         "I compiled the `.ts` files with lrelease and looked the strings up through QTranslator, the way Mixxx loads them. The translations come from Transifex, so they need fixing there.", "",
         *details(by, "2.5.6", "mixxx_"), "",
@@ -170,7 +173,8 @@ for target, title, L in (keepassxc(), qbittorrent(), mixxx()):
     body = "\n".join(L) + "\n"
     if target in FILED:
         # reports/<target>.issue.md holds the text as filed; never overwrite it.
-        (ROOT / "reports" / f"{target}.draft.md").write_text(f"{title}\n\n{body}")
+        # <target>.edit.md is the proposed corrected text.
+        (ROOT / "reports" / f"{target}.edit.md").write_text(f"{title}\n\n{body}")
         continue
     (ROOT / "reports" / f"{target}.issue.md").write_text(body)
     (ROOT / "reports" / f"{target}.title.txt").write_text(title + "\n")
