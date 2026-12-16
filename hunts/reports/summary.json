@@ -106,6 +106,20 @@
    "placeholder_extra": 1
   }
  },
+ "qgis": {
+  "repo": "qgis/QGIS",
+  "ref": "final-3_44_16",
+  "platform": "Transifex",
+  "findings": 3440,
+  "strings": 2612,
+  "languages": 35,
+  "kinds": {
+   "placeholder_missing": 2460,
+   "placeholder_extra": 54,
+   "markup_unbalanced": 28,
+   "plural_count_missing": 70
+  }
+ },
  "qtox": {
   "repo": "qTox/qTox",
   "ref": "v1.17.6",

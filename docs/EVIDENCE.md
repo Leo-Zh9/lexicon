@@ -60,15 +60,21 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 - Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; build #3 passed every stage on commit `91776df` (log in `results/ci/jenkins-build-3.log`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Later commits were checked with the same tests run locally; a second Jenkins run on the final commit could not start because the shared Docker VM was out of disk. Reproduce: [docs/ci.md](ci.md).
 
+- GitHub Actions (`.github/workflows/ci.yml`) runs vet, unit and integration tests against a MySQL service, fixture round trips, the WebAssembly build, the worker tests and a self-test of the translation-check action on every push; green on `633edbd`.
+
 ## 8. Bug hunt over shipped translations
 
 - **Capability:** the validator run over the `.ts` files open-source Qt applications ship in a release, each finding confirmed with Qt's own `lrelease` and `QTranslator`, rechecked on the default branch, and turned into one draft report per project for its translation platform.
 - **Files:** `hunts/` (`fetch.py`, `confirm/confirm.py`, `recheck.py`, `drafts.py`), `cmd/lexicon/hunt.go`, line tracking in `internal/l10n`.
-- **Result:** 10 projects, 600 files, 1,065,231 finished translations; 1,550 validator errors, 1,493 shown by Qt as visible to users (rich text laid out with `QTextDocument`), 1,449 still on the default branch, 1,043 distinct strings reported after excluding empty sources and harmless cases. Random sample of 60: 59 real. Four false-positive classes found during the hunt were fixed with tests before counting.
-- **Limitations:** 42 rich-text findings render close to the English and are not reported; QGIS was left out for disk; nothing has been filed, so maintainers have not confirmed any of it.
+- **Result:** 11 projects, 642 files, 2,257,860 finished translations; 5,224 validator errors, 5,024 shown by Qt as visible to users (rich text laid out with `QTextDocument`), 4,889 still on the default branch, 3,655 distinct strings reported after excluding empty sources and harmless cases. Random samples of 68: 67 real. Four false-positive classes found during the hunt were fixed with tests before counting.
+- **Limitations:** 42 rich-text findings render close to the English and are not reported; nothing has been filed, so maintainers have not confirmed any of it.
 - **Reproduce:** `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `drafts.py` as in `hunts/README.md`.
 
-## 9. In-browser checker
+## 9. Translation check for other projects' CI
+
+- `action.yml` and `lexicon validate -github`: annotates each broken translation on its line in a pull request, with a report-only mode for projects that already ship defects. Usage: [ci-check.md](ci-check.md). The CI self-test runs it on clean fixtures (passes) and on planted defects (fails as expected).
+
+## 10. In-browser checker
 
 - `cmd/wasm` compiles the same validator and a release diff (`internal/l10n/diff.go`) to WebAssembly; `site/` is a static page that checks a dropped file or diffs two releases without uploading anything, plus a gallery of the hunt with links to each line. Tested in Chrome at desktop and phone widths. Deployed by `.github/workflows/site.yml` once Pages is enabled.
 

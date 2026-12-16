@@ -31,6 +31,8 @@ PROJECTS = {
                 "fix": "Translations come from Transifex, so they need fixing there."},
     "freecad": {"name": "FreeCAD", "template": "1-FUNCTIONAL_PROBLEM_REPORT.yml", "platform": "Crowdin",
                 "fix": "Translations come from Crowdin, so they need fixing there; Crowdin's QA check for placeholders can flag them for translators."},
+    "qgis": {"name": "QGIS", "template": "10_bug_report.yml", "platform": "Transifex",
+             "fix": "Translations come from Transifex, so they need fixing there; most of them are in one language."},
     "qtox": {"name": "qTox", "template": "(none)", "platform": "Weblate",
              "fix": "Translations come from Weblate (.weblate); its `qt-format` check flags this kind of mismatch."},
 }

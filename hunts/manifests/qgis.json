@@ -1,0 +1,304 @@
+{
+ "target": "qgis",
+ "repo": "qgis/QGIS",
+ "ref": "final-3_44_16",
+ "dir": "i18n",
+ "source": "",
+ "commit": "5a646c3dd81c90c01833ea00419321b705ddb47a",
+ "files": [
+  {
+   "path": "i18n/qgis_ar.ts",
+   "bytes": 8093267,
+   "role": "translation",
+   "sha256": "89040ec1af1a727d40bfbd1a43aadcdd3a8cf2baf916ed3b31927a6b214759cb",
+   "cache": "cache/qgis/i18n/qgis_ar.ts"
+  },
+  {
+   "path": "i18n/qgis_az.ts",
+   "bytes": 7874918,
+   "role": "translation",
+   "sha256": "b025c8e4e9ad5b64578842c3c9cfd43cdbda928441fed9c3db4aebab2bdee22a",
+   "cache": "cache/qgis/i18n/qgis_az.ts"
+  },
+  {
+   "path": "i18n/qgis_bg.ts",
+   "bytes": 8191168,
+   "role": "translation",
+   "sha256": "51753f7ed56fa056220c68a909282654d799416bfa9618e0feb114a01843da70",
+   "cache": "cache/qgis/i18n/qgis_bg.ts"
+  },
+  {
+   "path": "i18n/qgis_bs.ts",
+   "bytes": 7910202,
+   "role": "translation",
+   "sha256": "c34683418a71bca362457e350b70c99c5ddca8d049bc15809df6a08a6a81bef4",
+   "cache": "cache/qgis/i18n/qgis_bs.ts"
+  },
+  {
+   "path": "i18n/qgis_ca.ts",
+   "bytes": 8023049,
+   "role": "translation",
+   "sha256": "145ec344753dc7672fe26180f202677cd1c515f6a9d57afc539156184d23d595",
+   "cache": "cache/qgis/i18n/qgis_ca.ts"
+  },
+  {
+   "path": "i18n/qgis_cs.ts",
+   "bytes": 8478077,
+   "role": "translation",
+   "sha256": "8c82acc6f4fd96947148753e1e5eed9ce70af2d0c15adb99f80455dcc04af28d",
+   "cache": "cache/qgis/i18n/qgis_cs.ts"
+  },
+  {
+   "path": "i18n/qgis_da.ts",
+   "bytes": 8292095,
+   "role": "translation",
+   "sha256": "58765387a4d99a37672ca1a67b5422c96af9203427770a0f86208f12feb4aa91",
+   "cache": "cache/qgis/i18n/qgis_da.ts"
+  },
+  {
+   "path": "i18n/qgis_de.ts",
+   "bytes": 8843178,
+   "role": "translation",
+   "sha256": "34c4ca6ced9ef5e23b199cda9970e45990ffea77f8efe7c553bed8cd7a0ae310",
+   "cache": "cache/qgis/i18n/qgis_de.ts"
+  },
+  {
+   "path": "i18n/qgis_en.ts",
+   "bytes": 7079683,
+   "role": "translation",
+   "sha256": "b4d0303782d2635cbf28b51f653d504f4b411d3e0bbb0fb268ed5ceac7fb0c4e",
+   "cache": "cache/qgis/i18n/qgis_en.ts"
+  },
+  {
+   "path": "i18n/qgis_en_US.ts",
+   "bytes": 8719985,
+   "role": "translation",
+   "sha256": "934d7675c39cfaafbe8c54abef099ee795e65ec961fe1d1305bb470712075aa5",
+   "cache": "cache/qgis/i18n/qgis_en_US.ts"
+  },
+  {
+   "path": "i18n/qgis_es.ts",
+   "bytes": 8488350,
+   "role": "translation",
+   "sha256": "bf771d9bd35fbb469cefbc7e69480f7fd552f32628524bc5061014db9dee3bc9",
+   "cache": "cache/qgis/i18n/qgis_es.ts"
+  },
+  {
+   "path": "i18n/qgis_et.ts",
+   "bytes": 8763001,
+   "role": "translation",
+   "sha256": "0f879e35e759c69efa81de92f3744a2899e8e7f213b2ba7454430d900d07976a",
+   "cache": "cache/qgis/i18n/qgis_et.ts"
+  },
+  {
+   "path": "i18n/qgis_eu.ts",
+   "bytes": 8896588,
+   "role": "translation",
+   "sha256": "14f0a0ccbf181c6dbaaddef7372041b20f8bbbbe237de48c05625c9f7fe350a3",
+   "cache": "cache/qgis/i18n/qgis_eu.ts"
+  },
+  {
+   "path": "i18n/qgis_fi.ts",
+   "bytes": 8203733,
+   "role": "translation",
+   "sha256": "55d788a691263a8159bb0d704b92df2c6d4e9fbbe9b56cb2e260afa9025001d9",
+   "cache": "cache/qgis/i18n/qgis_fi.ts"
+  },
+  {
+   "path": "i18n/qgis_fr.ts",
+   "bytes": 8934576,
+   "role": "translation",
+   "sha256": "49e7e63ddeb5191278b8ed867221b29fc5bf949e81673cc68fdecf666a031a48",
+   "cache": "cache/qgis/i18n/qgis_fr.ts"
+  },
+  {
+   "path": "i18n/qgis_gl.ts",
+   "bytes": 8430230,
+   "role": "translation",
+   "sha256": "0bb9fa2a9b79febe44fc254492ba476c33b06f4f7e7a849949663bdb57e6c7e8",
+   "cache": "cache/qgis/i18n/qgis_gl.ts"
+  },
+  {
+   "path": "i18n/qgis_hu.ts",
+   "bytes": 9027247,
+   "role": "translation",
+   "sha256": "8e2463ae4a53f5e4e78725ab22bf7402531d063cba548657dcc6a4ef001a52b1",
+   "cache": "cache/qgis/i18n/qgis_hu.ts"
+  },
+  {
+   "path": "i18n/qgis_is.ts",
+   "bytes": 8133454,
+   "role": "translation",
+   "sha256": "e225838ba9d9fbf333217017018b21fd3918a7a7394326e6ce979aaa570bac83",
+   "cache": "cache/qgis/i18n/qgis_is.ts"
+  },
+  {
+   "path": "i18n/qgis_it.ts",
+   "bytes": 8878124,
+   "role": "translation",
+   "sha256": "30072d41ca2b0502c4618d23609251a6b0aa54727ae526f9ce19f4092f23db1e",
+   "cache": "cache/qgis/i18n/qgis_it.ts"
+  },
+  {
+   "path": "i18n/qgis_ja.ts",
+   "bytes": 9037720,
+   "role": "translation",
+   "sha256": "c21f57428650a06b0c0a431fb32f6c778a6ba4e16c4a376744c86dc91dba4cb1",
+   "cache": "cache/qgis/i18n/qgis_ja.ts"
+  },
+  {
+   "path": "i18n/qgis_kk.ts",
+   "bytes": 9904767,
+   "role": "translation",
+   "sha256": "af49d2d2a06563ccf3383560cd5df185c2de8c24e6e43d7d1e8b28eb01a48d95",
+   "cache": "cache/qgis/i18n/qgis_kk.ts"
+  },
+  {
+   "path": "i18n/qgis_ko.ts",
+   "bytes": 8781147,
+   "role": "translation",
+   "sha256": "9d0e6928a678288d9926e5c79ec72c8e3f5b4064fed052990131386908dcdb46",
+   "cache": "cache/qgis/i18n/qgis_ko.ts"
+  },
+  {
+   "path": "i18n/qgis_lt.ts",
+   "bytes": 8920846,
+   "role": "translation",
+   "sha256": "57d0b16135635ea4898b439378280bd5c96ebc0df29fa33ef3a8c8c4774e4dd0",
+   "cache": "cache/qgis/i18n/qgis_lt.ts"
+  },
+  {
+   "path": "i18n/qgis_lv.ts",
+   "bytes": 7840162,
+   "role": "translation",
+   "sha256": "061f90553287a8fa286a73ecaf23544ca91201b617464faf3a1f99f36a27a3a0",
+   "cache": "cache/qgis/i18n/qgis_lv.ts"
+  },
+  {
+   "path": "i18n/qgis_mg.ts",
+   "bytes": 8942703,
+   "role": "translation",
+   "sha256": "de2be864885b1aee82206afc3f8d643148a92ee74809730b977eb6fefc82829c",
+   "cache": "cache/qgis/i18n/qgis_mg.ts"
+  },
+  {
+   "path": "i18n/qgis_nb.ts",
+   "bytes": 8727117,
+   "role": "translation",
+   "sha256": "c2a65eac6ed23011bdebfb4add3e51d3462b855942fa7775f8ec672e1c32f579",
+   "cache": "cache/qgis/i18n/qgis_nb.ts"
+  },
+  {
+   "path": "i18n/qgis_nl.ts",
+   "bytes": 8909201,
+   "role": "translation",
+   "sha256": "563431dd8f61f009d688c407ac92b5d8ed7f968c7ebabf663704126a7c6babd9",
+   "cache": "cache/qgis/i18n/qgis_nl.ts"
+  },
+  {
+   "path": "i18n/qgis_pl.ts",
+   "bytes": 8904877,
+   "role": "translation",
+   "sha256": "0a49d5ca899bf49c9658bd27eca3991c8d8324ca8913988676f9e1b24ab13574",
+   "cache": "cache/qgis/i18n/qgis_pl.ts"
+  },
+  {
+   "path": "i18n/qgis_pt_BR.ts",
+   "bytes": 8719061,
+   "role": "translation",
+   "sha256": "8a1892bdde3aa13511d5cc751d693c5d0f82548c69dda6fdc0664b3cb0b90599",
+   "cache": "cache/qgis/i18n/qgis_pt_BR.ts"
+  },
+  {
+   "path": "i18n/qgis_pt_PT.ts",
+   "bytes": 8438985,
+   "role": "translation",
+   "sha256": "1f7af25d3c555b50e1d514185e2e69e9602889732ccb3f1a4928ceb609033544",
+   "cache": "cache/qgis/i18n/qgis_pt_PT.ts"
+  },
+  {
+   "path": "i18n/qgis_ro.ts",
+   "bytes": 8995678,
+   "role": "translation",
+   "sha256": "b4b30d36a786b3b07a889d66deba6e68cb89972e7901a78fdc99516a00bc8dc1",
+   "cache": "cache/qgis/i18n/qgis_ro.ts"
+  },
+  {
+   "path": "i18n/qgis_ru.ts",
+   "bytes": 9885288,
+   "role": "translation",
+   "sha256": "42cca947332fd2f12715cc312412a5643f7226f628dc1bc586b4708ca9347e5c",
+   "cache": "cache/qgis/i18n/qgis_ru.ts"
+  },
+  {
+   "path": "i18n/qgis_sc.ts",
+   "bytes": 7852222,
+   "role": "translation",
+   "sha256": "77a2b3a2ca246dda4e5830d091141f57a7c7b033c7127ba6316ad77477a92010",
+   "cache": "cache/qgis/i18n/qgis_sc.ts"
+  },
+  {
+   "path": "i18n/qgis_sk.ts",
+   "bytes": 8590391,
+   "role": "translation",
+   "sha256": "e39a30c5f8a1607f203f527f73481963eeec694cc30cc3d91b88de4a074858be",
+   "cache": "cache/qgis/i18n/qgis_sk.ts"
+  },
+  {
+   "path": "i18n/qgis_sv.ts",
+   "bytes": 8799915,
+   "role": "translation",
+   "sha256": "793cce93746db7436a4b4e3ab41c0cbf16daa6e8536e6fa3eab3338cb8dce294",
+   "cache": "cache/qgis/i18n/qgis_sv.ts"
+  },
+  {
+   "path": "i18n/qgis_ta.ts",
+   "bytes": 11063860,
+   "role": "translation",
+   "sha256": "cf24c13d6bfd55862fbfcf94016191aec2e02a5d3766e3a682d1a53dd38bdcd8",
+   "cache": "cache/qgis/i18n/qgis_ta.ts"
+  },
+  {
+   "path": "i18n/qgis_tr.ts",
+   "bytes": 7910454,
+   "role": "translation",
+   "sha256": "027a8543b1409394938c4da33a92d32335e64187342ba206adc89b54a6c71375",
+   "cache": "cache/qgis/i18n/qgis_tr.ts"
+  },
+  {
+   "path": "i18n/qgis_uk.ts",
+   "bytes": 8563400,
+   "role": "translation",
+   "sha256": "86b85fc268bf2613006a804c9782c6fdebb81d72aca7d61b516a95f6a785197e",
+   "cache": "cache/qgis/i18n/qgis_uk.ts"
+  },
+  {
+   "path": "i18n/qgis_vi.ts",
+   "bytes": 8836136,
+   "role": "translation",
+   "sha256": "ac74688d5855c084d0e0927ba3b8a0dea0064ba2dc8b1901632db5502e1ffc90",
+   "cache": "cache/qgis/i18n/qgis_vi.ts"
+  },
+  {
+   "path": "i18n/qgis_zh-Hans.ts",
+   "bytes": 8562929,
+   "role": "translation",
+   "sha256": "c48269316b403720e1af2e612bdc979a5ea7811f420353feba9378fbe2358246",
+   "cache": "cache/qgis/i18n/qgis_zh-Hans.ts"
+  },
+  {
+   "path": "i18n/qgis_zh-Hant.ts",
+   "bytes": 8571621,
+   "role": "translation",
+   "sha256": "92cded45cca1971b7e9c31da45967ff96bac7407701858edd5c97a67040e34f4",
+   "cache": "cache/qgis/i18n/qgis_zh-Hant.ts"
+  },
+  {
+   "path": "i18n/qgis_zh_TW.ts",
+   "bytes": 8571210,
+   "role": "translation",
+   "sha256": "6aa034fda6b1d2a59ad81678c893e9f37d26233d7fa0e55fdf71a110802c0b25",
+   "cache": "cache/qgis/i18n/qgis_zh_TW.ts"
+  }
+ ]
+}

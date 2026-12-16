@@ -10,10 +10,11 @@ Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and m
 
 ## What it found in shipped translations
 
-I pointed the validator at the translation files ten open-source Qt applications ship in a release: 600 files, 1,065,231 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 1,043 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 60, 59 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
+I pointed the validator at the translation files eleven open-source Qt applications ship in a release: 642 files, 2,257,860 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 3,655 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 68, 67 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
 
 | project | release | strings | languages |
 |---|---|---|---|
+| QGIS | final-3_44_16 | 2,612 | 35 |
 | Nextcloud desktop | v35.0.6 | 371 | 36 |
 | FreeCAD | 26.3 | 251 | 19 |
 | KeePassXC | 2.8.0 | 103 | 20 |

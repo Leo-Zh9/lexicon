@@ -58,5 +58,11 @@
   "ref": "2.5.1",
   "dir": "panel/translations",
   "source": "lxqt-panel.ts"
+ },
+ "qgis": {
+  "repo": "qgis/QGIS",
+  "ref": "final-3_44_16",
+  "dir": "i18n",
+  "source": ""
  }
 }

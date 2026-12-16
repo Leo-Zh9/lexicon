@@ -124,6 +124,23 @@
   "repo": "qbittorrent/qBittorrent",
   "translated_units": 124872
  },
+ "qgis": {
+  "by_rule": {
+   "empty_form": 2,
+   "markup_unbalanced": 154,
+   "placeholder_extra": 266,
+   "placeholder_missing": 3027,
+   "plural_count_missing": 225
+  },
+  "commit": "5a646c3dd81c90c01833ea00419321b705ddb47a",
+  "errors": 3674,
+  "files_rejected": {},
+  "files_scanned": 42,
+  "files_skipped_too_large": 0,
+  "ref": "final-3_44_16",
+  "repo": "qgis/QGIS",
+  "translated_units": 1192629
+ },
  "qtox": {
   "by_rule": {
    "empty_form": 5,
