@@ -64,8 +64,8 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 - **Capability:** the validator run over the `.ts` files open-source Qt applications ship in a release, each finding confirmed with Qt's own `lrelease` and `QTranslator`, rechecked on the default branch, and turned into one draft report per project for its translation platform.
 - **Files:** `hunts/` (`fetch.py`, `confirm/confirm.py`, `recheck.py`, `drafts.py`), `cmd/lexicon/hunt.go`, line tracking in `internal/l10n`.
-- **Result:** 10 projects, 600 files, 1,065,231 finished translations; 1,550 validator errors, 1,465 shown by Qt as visible to users, 1,424 still on the default branch, 1,018 distinct strings reported after excluding empty sources and harmless cases. Random sample of 60: 59 real. Four false-positive classes found during the hunt were fixed with tests before counting.
-- **Limitations:** rich-text findings (70) were not confirmed and are not reported; QGIS was left out for disk; nothing has been filed, so maintainers have not confirmed any of it.
+- **Result:** 10 projects, 600 files, 1,065,231 finished translations; 1,550 validator errors, 1,493 shown by Qt as visible to users (rich text laid out with `QTextDocument`), 1,449 still on the default branch, 1,043 distinct strings reported after excluding empty sources and harmless cases. Random sample of 60: 59 real. Four false-positive classes found during the hunt were fixed with tests before counting.
+- **Limitations:** 42 rich-text findings render close to the English and are not reported; QGIS was left out for disk; nothing has been filed, so maintainers have not confirmed any of it.
 - **Reproduce:** `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `drafts.py` as in `hunts/README.md`.
 
 ## 9. In-browser checker

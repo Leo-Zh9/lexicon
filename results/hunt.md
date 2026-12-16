@@ -8,19 +8,19 @@ Ten Qt applications, every `.ts` file in a tagged release, pinned to the tag's c
 
 | project | release | files | finished translations | validator errors | shown by Qt | still on default branch | reported strings | languages | fix path |
 |---|---|---|---|---|---|---|---|---|---|
-| Nextcloud desktop | v35.0.6 | 63 | 73,527 | 555 | 543 | 543 | 368 | 36 | Transifex |
-| FreeCAD | 26.3 | 51 | 111,295 | 319 | 307 | 306 | 243 | 19 | Crowdin |
-| KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 159 | 159 | 102 | 19 | Transifex |
-| Shotcut | v26.11.15 | 42 | 133,643 | 110 | 100 | 100 | 75 | 17 | Transifex |
-| qBittorrent | release-5.3.1 | 60 | 124,872 | 114 | 101 | 80 | 67 | 24 | Transifex |
+| Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 546 | 546 | 371 | 36 | Transifex |
+| FreeCAD | 26.3 | 51 | 111,295 | 319 | 315 | 314 | 251 | 19 | Crowdin |
+| KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 160 | 160 | 103 | 20 | Transifex |
 | MuseScore | v4.7.8 | 141 | 417,684 | 124 | 111 | 111 | 66 | 25 | Transifex |
-| Mumble | v1.5.939 | 44 | 58,208 | 97 | 81 | 79 | 64 | 13 | Hosted Weblate |
+| qBittorrent | release-5.3.1 | 60 | 124,872 | 114 | 107 | 86 | 73 | 25 | Transifex |
+| Shotcut | v26.11.15 | 42 | 133,643 | 110 | 102 | 102 | 77 | 18 | Transifex |
+| Mumble | v1.5.939 | 44 | 58,208 | 97 | 89 | 84 | 69 | 13 | Hosted Weblate |
 | Flameshot | v15.0.0 | 49 | 16,842 | 34 | 34 | 34 | 25 | 6 | Hosted Weblate |
 | qTox | v1.17.6 | 44 | 22,326 | 28 | 28 | 11 | 7 | 4 | Weblate |
-| LXQt panel | 2.5.1 | 59 | 3,692 | 5 | 1 | 1 | 1 | 1 | Weblate |
-| **all** | | **600** | **1,065,231** | **1,550** | **1,465** | **1,424** | **1,018** | | |
+| lxqt-panel | 2.5.1 | 59 | 3,692 | 5 | 1 | 1 | 1 | 1 | Weblate |
+| **all** | | **600** | **1,065,231** | **1,550** | **1,493** | **1,449** | **1,043** | | |
 
-- *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text.
+- *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text. Rich-text findings count when `QTextDocument`, the engine Qt labels use, lays the translation out with at least a quarter more of it in bold than the English, with no bold where the English has some, or with the link text mostly gone.
 - *Still on default branch*: the same message has the same translation on the project's default branch today.
 - *Reported strings*: distinct translated strings (a plural message failing in several forms counts once), after dropping 17 findings whose English source is empty (code never looks those up) and 6 plural messages that use `%n` where the source has `%1` for the same count (displays correctly).
 
@@ -38,7 +38,7 @@ What users get, per Qt:
 ## How much of it is real
 
 - I read a random sample of 60 reported findings (6 per project, seed 20261215): 59 real, 1 a message with an empty English source, a class now excluded.
-- Qt itself did not show a problem for 85 findings, mostly rich-text tags (70): those may or may not render wrongly and are not reported.
+- Qt showed no problem for 57 findings, 42 of them rich-text tags that render close enough to the English (for example a missing `</strong>` at the very end of a string). Those are not reported.
 - False positives found during the hunt, each fixed in the validator with a test before the numbers above were taken:
   - `uz@Latn` rejected as a locale (562 findings on qBittorrent);
   - Turkish `%100` for "100%" read as a placeholder (18 on Shotcut);
@@ -46,7 +46,7 @@ What users get, per Qt:
   - plural translations that add `%n` where the English leaves the count out (14 on qTox).
 - An earlier KeePassXC-only run labelled every finding by hand (`validation.md`): 97% real.
 
-The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that Transifex has warned their translators about broken placeholders for a few years, yet 368 strings in 36 languages still ship with them; Mumble and Flameshot run on Weblate, whose Qt format check is opt-in per component.
+The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that Transifex has warned their translators about broken placeholders for a few years, yet 371 strings in 36 languages still ship with them; Mumble and Flameshot run on Weblate, whose Qt format check is opt-in per component.
 
 ## Drafts
 

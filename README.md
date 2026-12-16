@@ -10,17 +10,17 @@ Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and m
 
 ## What it found in shipped translations
 
-I pointed the validator at the translation files ten open-source Qt applications ship in a release: 600 files, 1,065,231 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does. 1,018 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 60, 59 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
+I pointed the validator at the translation files ten open-source Qt applications ship in a release: 600 files, 1,065,231 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 1,043 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 60, 59 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
 
 | project | release | strings | languages |
 |---|---|---|---|
-| Nextcloud desktop | v35.0.6 | 368 | 36 |
-| FreeCAD | 26.3 | 243 | 19 |
-| KeePassXC | 2.8.0 | 102 | 19 |
-| Shotcut | v26.11.15 | 75 | 17 |
-| qBittorrent | release-5.3.1 | 67 | 24 |
+| Nextcloud desktop | v35.0.6 | 371 | 36 |
+| FreeCAD | 26.3 | 251 | 19 |
+| KeePassXC | 2.8.0 | 103 | 20 |
+| Shotcut | v26.11.15 | 77 | 18 |
+| qBittorrent | release-5.3.1 | 73 | 25 |
 | MuseScore | v4.7.8 | 66 | 25 |
-| Mumble | v1.5.939 | 64 | 13 |
+| Mumble | v1.5.939 | 69 | 13 |
 | Flameshot | v15.0.0 | 25 | 6 |
 | qTox | v1.17.6 | 7 | 4 |
 | LXQt panel | 2.5.1 | 1 | 1 |
