@@ -1,5 +1,4 @@
 <!-- draft for keepassxreboot/keepassxc, template: bug_report.yml; fix path: Transifex -->
-<!-- AI policy: disclosure required for pull requests -->
 **Title:** 102 translations in 2.8.0 show placeholders Qt can't fill (19 languages)
 
 ### Describe the bug

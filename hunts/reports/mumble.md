@@ -1,5 +1,4 @@
 <!-- draft for mumble-voip/mumble, template: bug_report.yml; fix path: Hosted Weblate -->
-<!-- AI policy: disclosure required -->
 **Title:** 68 translations in v1.5.939 show placeholders Qt can't fill (13 languages)
 
 ### Describe the bug

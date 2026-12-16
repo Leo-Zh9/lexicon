@@ -1,5 +1,4 @@
 <!-- draft for hluk/CopyQ, template: bug_report.md; fix path: Hosted Weblate -->
-<!-- AI policy: none -->
 **Title:** 7 translations in v17.0.0 show placeholders Qt can't fill (7 languages)
 
 ### Describe the bug

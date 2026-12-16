@@ -1,5 +1,4 @@
 <!-- draft for PCSX2/pcsx2, template: app_bug_report.yaml; fix path: Crowdin -->
-<!-- AI policy: forbidden -->
 **Title:** 34 translations in v2.8.2 show placeholders Qt can't fill (15 languages)
 
 ### Describe the bug

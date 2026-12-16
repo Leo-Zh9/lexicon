@@ -5,6 +5,7 @@ live state on GitHub. Standard library only; needs GITHUB_TOKEN or GH_TOKEN
     python3 scripts/bugs.py
 
 Status, first match wins:
+  Closed by me          the reporter closed it
   Fixed                 closed as completed, a closing pull request merged,
                         or every cited string corrected on the default branch
   Closed, not planned   closed as not planned or duplicate
@@ -139,7 +140,10 @@ def status(bug):
     refs = [n["source"] for n in nodes if n["__typename"] == "CrossReferencedEvent" and n["source"].get("__typename") == "PullRequest"]
     up = upstream(bug)
     last = max((n["createdAt"] for n in nodes if outside(n)), default=None)
-    if issue["state"] == "CLOSED" and issue["stateReason"] in ("NOT_PLANNED", "DUPLICATE"):
+    closer = next((n.get("actor") or {} for n in reversed(nodes) if n["__typename"] == "ClosedEvent"), {})
+    if issue["state"] == "CLOSED" and closer.get("login") == REPORTER:
+        s = "Closed by me"
+    elif issue["state"] == "CLOSED" and issue["stateReason"] in ("NOT_PLANNED", "DUPLICATE"):
         s = "Closed, not planned"
     elif (issue["state"] == "CLOSED" and issue["stateReason"] == "COMPLETED") or any(p["merged"] for p in prs) or (up and up[0] == up[1]):
         s = "Fixed"

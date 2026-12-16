@@ -1,5 +1,4 @@
 <!-- draft for stenzek/duckstation, template: (none); fix path: repository -->
-<!-- AI policy: forbidden -->
 **Title:** 1 translations in latest show placeholders Qt can't fill (1 languages)
 
 ### Describe the bug

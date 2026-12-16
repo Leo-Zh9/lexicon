@@ -1,5 +1,4 @@
 <!-- draft for Mudlet/Mudlet, template: 01-bug-report.md; fix path: Crowdin -->
-<!-- AI policy: disclosure required -->
 **Title:** 14 translations in Mudlet-5.1.2 show placeholders Qt can't fill (6 languages)
 
 ### Describe the bug

@@ -19,7 +19,10 @@
     status('Ready. Files stay on this device.');
     if (files.main) run();
   });
+  // Some static hosts serve .wasm without application/wasm, which
+  // instantiateStreaming refuses; fall back to compiling the bytes.
   WebAssembly.instantiateStreaming(fetch('lexicon.wasm'), go.importObject)
+    .catch(() => fetch('lexicon.wasm').then(r => r.arrayBuffer()).then(b => WebAssembly.instantiate(b, go.importObject)))
     .then(r => go.run(r.instance))
     .catch(e => status('Could not load the checker: ' + e.message, true));
 
@@ -141,7 +144,7 @@
     $('projects-lead').textContent = `I ran these checks over the translation files ${g.projects.length} open-source Qt applications ship in a release: ` +
       `${tot('files').toLocaleString()} files, ${tot('translated').toLocaleString()} translated strings. ` +
       `Each finding below was then compiled with Qt ${g.qt}'s own lrelease and looked up through QTranslator, the way the app does, to see what users get. ` +
-      `${tot('reportable').toLocaleString()} translated strings show users a raw placeholder, lose a value or fall back to English, and were still the same on each project's main branch when checked. ` +
+      `${tot('reportable').toLocaleString()} translated strings show users a raw placeholder, lose a value or fall back to English, are still used by the released code, and were still the same on each project's main branch when checked. ` +
       `Links go to the line in the released file.`;
     $('project-list').replaceChildren(...g.projects.filter(p => p.reportable).map(project));
   }).catch(() => { $('projects-lead').textContent = 'Could not load the project results.'; });

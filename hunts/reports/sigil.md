@@ -1,5 +1,4 @@
 <!-- draft for Sigil-Ebook/Sigil, template: bug_report.yml; fix path: Transifex -->
-<!-- AI policy: none -->
 **Title:** 3 translations in 2.8.6 show placeholders Qt can't fill (3 languages)
 
 ### Describe the bug

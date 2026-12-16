@@ -1,5 +1,4 @@
 <!-- draft for mltframework/shotcut, template: bug_report.md; fix path: Transifex -->
-<!-- AI policy: none -->
 **Title:** 75 translations in v26.11.15 show placeholders Qt can't fill (17 languages)
 
 ### Describe the bug

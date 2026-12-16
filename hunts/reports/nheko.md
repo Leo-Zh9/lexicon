@@ -1,5 +1,4 @@
 <!-- draft for Nheko-Reborn/nheko, template: bug_report.yaml; fix path: Weblate (weblate.nheko.im) -->
-<!-- AI policy: none -->
 **Title:** 15 translations in v0.12.1 show placeholders Qt can't fill (11 languages)
 
 ### Describe the bug

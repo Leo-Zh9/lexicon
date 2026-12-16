@@ -67,18 +67,19 @@
   <section class="about">
     <h2>What it checks</h2>
     <ul>
-      <li><strong>Placeholders.</strong> Qt <code>%1</code>, <code>%L1</code>, <code>%n</code> and printf <code>%@</code>, <code>%1$d</code>: missing, extra, wrong type, and lookalikes Qt never fills (<code>% 1</code>, <code>1%</code>, <code>٪1</code>, <code>$1</code>). Reordering positional placeholders is fine.</li>
-      <li><strong>Plurals.</strong> The number of forms Qt uses for the language, and a count in every form that covers more than one number.</li>
-      <li><strong>Markup.</strong> Rich-text tags in Qt strings, XLIFF inline elements and well-formed XML.</li>
-      <li><strong>Release diff.</strong> Strings are matched by key; a Qt message whose text changed is matched to the old one by similarity in the same context.</li>
+      <li>Placeholders: Qt <code>%1</code>, <code>%L1</code>, <code>%n</code> and printf <code>%@</code>, <code>%1$d</code>: missing, extra, wrong type, and lookalikes Qt never fills (<code>% 1</code>, <code>1%</code>, <code>٪1</code>, <code>$1</code>). Reordering positional placeholders is fine.</li>
+      <li>Plurals: the number of forms Qt uses for the language, and a count in every form that covers more than one number.</li>
+      <li>Markup: rich-text tags in Qt strings, XLIFF inline elements and well-formed XML.</li>
+      <li>Release diff: strings are matched by key, and a Qt message whose text changed is matched to the old one by similarity in the same context.</li>
     </ul>
-    <p class="muted small">It checks structure, not meaning. Errors would show users broken text; review items need a person to decide.</p>
+    <p class="muted small">It checks structure only and can't tell whether a translation means the right thing. Errors are text users would see broken; review items need a person to decide.</p>
   </section>
 </main>
 
 <footer class="foot">
   <span>lexicon by Leo Zhang</span>
-  <a href="https://github.com/Leo-Zh9/lexicon">GitHub</a>
+  <a href="https://github.com/Leo-Zh9/lexicon#bugs-found">Bugs reported</a>
+  <a href="https://github.com/Leo-Zh9/lexicon">Source on GitHub</a>
 </footer>
 
 <script src="wasm_exec.js"></script>

@@ -1,5 +1,4 @@
 <!-- draft for FreeCAD/FreeCAD, template: 1-FUNCTIONAL_PROBLEM_REPORT.yml; fix path: Crowdin -->
-<!-- AI policy: forbidden -->
 **Title:** 229 translations in 26.3 show placeholders Qt can't fill (18 languages)
 
 ### Describe the bug
