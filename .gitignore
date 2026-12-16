@@ -15,3 +15,4 @@ hunts/confirm/.venv/
 site/lexicon.wasm
 site/wasm_exec.js
 .claude/
+hunts/reports/*.draft.md
