@@ -126,7 +126,7 @@ func (r *reader) xliffBody(d *Document, original string, prefixes map[string]str
 }
 
 func (r *reader) xliffUnit(se xml.StartElement, prefixes map[string]string) (Unit, error) {
-	var u Unit
+	u := Unit{Line: r.line()}
 	u.ID, _ = attrValue(se, "id")
 	if u.ID == "" {
 		return u, r.errf(ErrCodeUnsupported, "<trans-unit> without id")

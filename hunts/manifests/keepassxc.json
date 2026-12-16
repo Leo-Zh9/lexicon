@@ -1,0 +1,346 @@
+{
+ "target": "keepassxc",
+ "repo": "keepassxreboot/keepassxc",
+ "ref": "2.8.0",
+ "dir": "share/translations",
+ "source": "keepassxc_en.ts",
+ "commit": "1c2f23ef5914c0f442a00533def1689857afb5a7",
+ "files": [
+  {
+   "path": "share/translations/keepassxc_ar.ts",
+   "bytes": 440819,
+   "role": "translation",
+   "sha256": "067bf9b5684b923f2aad9b2c787d3684017ea096ae15a525133ccfc48ab5a1a0",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ar.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_be.ts",
+   "bytes": 444144,
+   "role": "translation",
+   "sha256": "04d49aa1887882e513a07bf5412619b2191d46f37dd27e7ae524a8e25718e69c",
+   "cache": "cache/keepassxc/share/translations/keepassxc_be.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_bg.ts",
+   "bytes": 483681,
+   "role": "translation",
+   "sha256": "1e2f9693d1e8f1ded2c802f8e758321f0467f5f1e0d7eaef48abe8da785fd0c3",
+   "cache": "cache/keepassxc/share/translations/keepassxc_bg.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_ca.ts",
+   "bytes": 298598,
+   "role": "translation",
+   "sha256": "f4e3db6843d6cfe1ba15ffca606a7b1cb176099361b0ea7a8ed57504c611e440",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ca.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_cs.ts",
+   "bytes": 413794,
+   "role": "translation",
+   "sha256": "5b5566a3784da8f2b80cb070d87e54304f6137eb095913b268dcea78d64ea6b5",
+   "cache": "cache/keepassxc/share/translations/keepassxc_cs.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_da.ts",
+   "bytes": 329445,
+   "role": "translation",
+   "sha256": "85e4e85fb6ce01a83a11d3d8b6248cad8337c3bf7ad7f1ab81d8d49fb18bddef",
+   "cache": "cache/keepassxc/share/translations/keepassxc_da.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_de.ts",
+   "bytes": 416693,
+   "role": "translation",
+   "sha256": "3ae0769894a0c22d8ee1063985f68fe351ab3dd2d55d7c386677fd379fff6de2",
+   "cache": "cache/keepassxc/share/translations/keepassxc_de.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_el.ts",
+   "bytes": 476570,
+   "role": "translation",
+   "sha256": "33678bb9ea705b7b73e8d7fcda5e74113218e8442ebf1faa77c9477164b487a3",
+   "cache": "cache/keepassxc/share/translations/keepassxc_el.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_en.ts",
+   "bytes": 368320,
+   "role": "source",
+   "sha256": "05643a5a1d2610d252af3c9072e45322314481368ee69262add46f598769be86",
+   "cache": "cache/keepassxc/share/translations/keepassxc_en.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_en_GB.ts",
+   "bytes": 397944,
+   "role": "translation",
+   "sha256": "4f9405a6a779c482283d0cd3601b49f2ef10f95fb19d1e29b2d5c3a585752a09",
+   "cache": "cache/keepassxc/share/translations/keepassxc_en_GB.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_en_US.ts",
+   "bytes": 398011,
+   "role": "translation",
+   "sha256": "79c7608aaa5d2bbd6022fbdf1cf8de1f8a437e141cf81a8a19c3021d45343d8c",
+   "cache": "cache/keepassxc/share/translations/keepassxc_en_US.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_es.ts",
+   "bytes": 419273,
+   "role": "translation",
+   "sha256": "b60be9ab9f13f0feb9b171a836fe0e1a2084e9fc492d84cf7d75062f29423e48",
+   "cache": "cache/keepassxc/share/translations/keepassxc_es.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_et.ts",
+   "bytes": 409671,
+   "role": "translation",
+   "sha256": "9143e6e023a175c71202b75d127a8402f18ee187a27d5bfd3a01b42b10249285",
+   "cache": "cache/keepassxc/share/translations/keepassxc_et.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_fi.ts",
+   "bytes": 409047,
+   "role": "translation",
+   "sha256": "f57cae2120d8f873c0335edf66fee4656e5c0168b1779019769c659669560fb7",
+   "cache": "cache/keepassxc/share/translations/keepassxc_fi.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_fil.ts",
+   "bytes": 394764,
+   "role": "translation",
+   "sha256": "ae1ff3da6ef0f6c8f3a45b4533ee73664d2ca81488b64c5cab32f3938f9afcb3",
+   "cache": "cache/keepassxc/share/translations/keepassxc_fil.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_fr.ts",
+   "bytes": 434144,
+   "role": "translation",
+   "sha256": "ec3fdcb5cf223ea96d4ff29d9e25c8338ff3044e302fb0af3a77e6d881bb9eb6",
+   "cache": "cache/keepassxc/share/translations/keepassxc_fr.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_fr_CA.ts",
+   "bytes": 434154,
+   "role": "translation",
+   "sha256": "695c94cecb38af6ffb7679e7f4416647a8acc91585802c8d1c55dc534f7fd7df",
+   "cache": "cache/keepassxc/share/translations/keepassxc_fr_CA.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_gl.ts",
+   "bytes": 415316,
+   "role": "translation",
+   "sha256": "7ff714655d9b381f9c3cdafe74c8cd13dc5a07b29c9a268e24307e6b63172bc2",
+   "cache": "cache/keepassxc/share/translations/keepassxc_gl.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_he.ts",
+   "bytes": 434665,
+   "role": "translation",
+   "sha256": "d0c00dd70a4532d3264d7af2afba0343c61d74f1734ca539369d849d783a53af",
+   "cache": "cache/keepassxc/share/translations/keepassxc_he.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_hr.ts",
+   "bytes": 300333,
+   "role": "translation",
+   "sha256": "1e337b8ceb53a5deb10eabdcb8a75e173ec7490525aa0a7feb7f47e7f00b942e",
+   "cache": "cache/keepassxc/share/translations/keepassxc_hr.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_hu.ts",
+   "bytes": 419353,
+   "role": "translation",
+   "sha256": "0a836b8a4d617af550f9be2d6991503276540063d2487c56caf3a9c7f7e7fb04",
+   "cache": "cache/keepassxc/share/translations/keepassxc_hu.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_id.ts",
+   "bytes": 395870,
+   "role": "translation",
+   "sha256": "e3299d2409142afe65b2f7308d7817f703074c8fc8767b5f0d4a43d7246e03ee",
+   "cache": "cache/keepassxc/share/translations/keepassxc_id.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_it.ts",
+   "bytes": 417532,
+   "role": "translation",
+   "sha256": "6d1ea3398a37ec03c0e380feb67472446d5c54d575ef0efc42e8a96aa3fac969",
+   "cache": "cache/keepassxc/share/translations/keepassxc_it.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_ja.ts",
+   "bytes": 430941,
+   "role": "translation",
+   "sha256": "5aad8daf230d050e6efef472a56b95345a8636fd7f39c695d63d8679c0796bb2",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ja.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_kab.ts",
+   "bytes": 382986,
+   "role": "translation",
+   "sha256": "cab1bb7ebbadc05e6c448f0e3331e0b77ff0ed40b84ed70f8be8461149068eff",
+   "cache": "cache/keepassxc/share/translations/keepassxc_kab.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_km.ts",
+   "bytes": 507849,
+   "role": "translation",
+   "sha256": "fdca0ac22ce6da87427d624b6bf0d5e0fcc5ae29d4a8b06548ea0a9960a4e7e0",
+   "cache": "cache/keepassxc/share/translations/keepassxc_km.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_ko.ts",
+   "bytes": 416975,
+   "role": "translation",
+   "sha256": "a3c9d714f397684b8dd6550e3fa1b716117474da533b0202df1d7054f2becb72",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ko.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_lt.ts",
+   "bytes": 401108,
+   "role": "translation",
+   "sha256": "c3cd1dbd33a028a681a5afc29a57cedd418256d639a7e33009427f0588898207",
+   "cache": "cache/keepassxc/share/translations/keepassxc_lt.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_my.ts",
+   "bytes": 528334,
+   "role": "translation",
+   "sha256": "b47d0148045b8356f01c26f41d459d439bb473b0cf2b1fcdd53f85032ef2d22c",
+   "cache": "cache/keepassxc/share/translations/keepassxc_my.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_nb.ts",
+   "bytes": 392531,
+   "role": "translation",
+   "sha256": "bdf3d0bdd6d3c153d321e6308160de742efd19cf3f6e0f7184e3586b15f39ae2",
+   "cache": "cache/keepassxc/share/translations/keepassxc_nb.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_nl.ts",
+   "bytes": 411380,
+   "role": "translation",
+   "sha256": "4dec4efd6a37d84c338b8b9095b67b91694ba79b37c7e223c05fdc0f23ba37a2",
+   "cache": "cache/keepassxc/share/translations/keepassxc_nl.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_pl.ts",
+   "bytes": 418758,
+   "role": "translation",
+   "sha256": "c06867809d105ea62bfe845ddc5b02183a7de7b69fef69a7431a78f175bfdf01",
+   "cache": "cache/keepassxc/share/translations/keepassxc_pl.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_pt_BR.ts",
+   "bytes": 420029,
+   "role": "translation",
+   "sha256": "d1484413acbd014bc72d3f64a7bfd948d0501ba7660c4ae2f18202ecbc2b49f4",
+   "cache": "cache/keepassxc/share/translations/keepassxc_pt_BR.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_pt_PT.ts",
+   "bytes": 419013,
+   "role": "translation",
+   "sha256": "af9bd3f78bc92a60c51c709c8f84ae96a3ffbb6e5b3a5d6c23d04a4ef926b53b",
+   "cache": "cache/keepassxc/share/translations/keepassxc_pt_PT.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_ro.ts",
+   "bytes": 385787,
+   "role": "translation",
+   "sha256": "e02b20b4bcd5e3a0f7f5b2739933744108d2e7dab9629304934169f89d1a1f2b",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ro.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_ru.ts",
+   "bytes": 482662,
+   "role": "translation",
+   "sha256": "76c798fca195195edefd44e853d4b463517e38db84e21aa3d049a7c20c608709",
+   "cache": "cache/keepassxc/share/translations/keepassxc_ru.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_si.ts",
+   "bytes": 476957,
+   "role": "translation",
+   "sha256": "780a6aa1b780bc4c2c12cf3afcf79d98cb79bd594b561aa63c08f5a52df34da5",
+   "cache": "cache/keepassxc/share/translations/keepassxc_si.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_sk.ts",
+   "bytes": 387838,
+   "role": "translation",
+   "sha256": "d7bf01d693bf8f94fab35127fd71ae3ef1020a8e004e1cf14a24724de17a4205",
+   "cache": "cache/keepassxc/share/translations/keepassxc_sk.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_sl.ts",
+   "bytes": 298469,
+   "role": "translation",
+   "sha256": "99d0988f6f72ba936db290640d5424f59ff03a0e9ed572f1a251a0753326fbbd",
+   "cache": "cache/keepassxc/share/translations/keepassxc_sl.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_sq.ts",
+   "bytes": 410312,
+   "role": "translation",
+   "sha256": "de048eb12ddfb0f821f2606e079fc5f8dd8a6a9dbb3da581800c6861d22376b4",
+   "cache": "cache/keepassxc/share/translations/keepassxc_sq.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_sr.ts",
+   "bytes": 400740,
+   "role": "translation",
+   "sha256": "c89b7fc9e5d153413233d42cb3261beeadc77c540d4bb4538c5ce8d03e5cde30",
+   "cache": "cache/keepassxc/share/translations/keepassxc_sr.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_sv.ts",
+   "bytes": 408870,
+   "role": "translation",
+   "sha256": "563eb45cb69fb0028aee158a083a24203cc3a7781c0cc8784f0ffa933d6a9754",
+   "cache": "cache/keepassxc/share/translations/keepassxc_sv.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_th.ts",
+   "bytes": 471697,
+   "role": "translation",
+   "sha256": "94be9575cb0d710b93d80bafe8cf3f7b0af397050a37abe747c0f71e0eeb4362",
+   "cache": "cache/keepassxc/share/translations/keepassxc_th.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_tr.ts",
+   "bytes": 416554,
+   "role": "translation",
+   "sha256": "d8a05d6c95d768d742d796229a8db8dc6ee365cfe1a4c1e6c116b31855706107",
+   "cache": "cache/keepassxc/share/translations/keepassxc_tr.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_uk.ts",
+   "bytes": 485978,
+   "role": "translation",
+   "sha256": "683c369909751fc73ccc43dd6f82d0ce5a350358c536a07dac54e5bc83425675",
+   "cache": "cache/keepassxc/share/translations/keepassxc_uk.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_vi.ts",
+   "bytes": 422322,
+   "role": "translation",
+   "sha256": "dcd3537f1077b2ccccdf6f1f92ef3e4e5439ffcb96c39d6ed734f01d52908664",
+   "cache": "cache/keepassxc/share/translations/keepassxc_vi.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_zh_CN.ts",
+   "bytes": 390478,
+   "role": "translation",
+   "sha256": "17f52a4d68bb47f402c0c3d8c5c42a5ec089d9547011ba761e4f50e919d7b55c",
+   "cache": "cache/keepassxc/share/translations/keepassxc_zh_CN.ts"
+  },
+  {
+   "path": "share/translations/keepassxc_zh_TW.ts",
+   "bytes": 390927,
+   "role": "translation",
+   "sha256": "b33e11e4339448fec2f6e2cc803ec1addd6c49421a25043c9929131e7ca64ceb",
+   "cache": "cache/keepassxc/share/translations/keepassxc_zh_TW.ts"
+  }
+ ]
+}

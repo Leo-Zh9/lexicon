@@ -1,0 +1,353 @@
+{
+ "target": "flameshot",
+ "repo": "flameshot-org/flameshot",
+ "ref": "v15.0.0",
+ "dir": "data/translations",
+ "source": "",
+ "commit": "f4f2e4e879f0e9b4cb7efb59f6b3f44ed05b1843",
+ "files": [
+  {
+   "path": "data/translations/Internationalization_ar.ts",
+   "bytes": 133778,
+   "role": "translation",
+   "sha256": "59d4f967ea571594aa8e116409e7c92b167000eab13202cf14d371f79811654d",
+   "cache": "cache/flameshot/data/translations/Internationalization_ar.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ars.ts",
+   "bytes": 142503,
+   "role": "translation",
+   "sha256": "61b125af0915c05930826bd9b0f58ff3b3856ce2f6f984dff3d03e2e99756c98",
+   "cache": "cache/flameshot/data/translations/Internationalization_ars.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_bg.ts",
+   "bytes": 160738,
+   "role": "translation",
+   "sha256": "f218350c0109042d0e4e054a6f8a32edd27af503ace86aba0f2fe54411f18346",
+   "cache": "cache/flameshot/data/translations/Internationalization_bg.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ca.ts",
+   "bytes": 148295,
+   "role": "translation",
+   "sha256": "1f27be4acf7b10a5ec7997eec9473e1e1c4f537699f6da5bda2ff8baab1a7224",
+   "cache": "cache/flameshot/data/translations/Internationalization_ca.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_cs.ts",
+   "bytes": 147558,
+   "role": "translation",
+   "sha256": "25c09b2685e32458930b4ed299397f6fcfb32427e38610a82b6d86f0a1480a62",
+   "cache": "cache/flameshot/data/translations/Internationalization_cs.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_da.ts",
+   "bytes": 139799,
+   "role": "translation",
+   "sha256": "bbd238863757584dccc2042388994e316d0ef3a41b0abff94e5e6a1297c09db0",
+   "cache": "cache/flameshot/data/translations/Internationalization_da.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_de_DE.ts",
+   "bytes": 149321,
+   "role": "translation",
+   "sha256": "abdb8a8a3a1060db6361c3c1f1af11ab9215bb4222ca14c70b88e2b2c11af037",
+   "cache": "cache/flameshot/data/translations/Internationalization_de_DE.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_el.ts",
+   "bytes": 158275,
+   "role": "translation",
+   "sha256": "4dc136779a790912fbda02d64387ce05cebcf132877813640fe4c0beb5950335",
+   "cache": "cache/flameshot/data/translations/Internationalization_el.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_en.ts",
+   "bytes": 112715,
+   "role": "translation",
+   "sha256": "9762a1bd92ee709bfa94b3e2bbceb15e10c0c593344430333f9c250e1f8153d5",
+   "cache": "cache/flameshot/data/translations/Internationalization_en.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_es.ts",
+   "bytes": 146053,
+   "role": "translation",
+   "sha256": "2d0fe22fe0c4fb357f186772a76b538c4fb5570b970acaa3329847fcb2b556f7",
+   "cache": "cache/flameshot/data/translations/Internationalization_es.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_et.ts",
+   "bytes": 144023,
+   "role": "translation",
+   "sha256": "599dec058e63101b2f55275246a64a1522313f549e9b18119f51e17912299d9a",
+   "cache": "cache/flameshot/data/translations/Internationalization_et.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_eu.ts",
+   "bytes": 150454,
+   "role": "translation",
+   "sha256": "d8f147e29c84f664dabe2a36a7878b372ff804b7cc366fe23b89a44099a7327f",
+   "cache": "cache/flameshot/data/translations/Internationalization_eu.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_fa.ts",
+   "bytes": 153825,
+   "role": "translation",
+   "sha256": "d420d09e0d74544ea54d8070a1636603253892da290b98a531012d54f5c12db8",
+   "cache": "cache/flameshot/data/translations/Internationalization_fa.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_fi.ts",
+   "bytes": 142519,
+   "role": "translation",
+   "sha256": "8b93d35f9a5b5fbcf9ca66e7bf75c12f375c8cd43d8071c4484538e34e346361",
+   "cache": "cache/flameshot/data/translations/Internationalization_fi.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_fr.ts",
+   "bytes": 152592,
+   "role": "translation",
+   "sha256": "64282e4b910c408b31da538e9032aed8160150fec2506d61057deba811086bc7",
+   "cache": "cache/flameshot/data/translations/Internationalization_fr.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ga.ts",
+   "bytes": 150215,
+   "role": "translation",
+   "sha256": "e57cb8c4ae77b7baede6bf09226fe93b86cf3494520da076b8340ba799a1569d",
+   "cache": "cache/flameshot/data/translations/Internationalization_ga.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_gl.ts",
+   "bytes": 142135,
+   "role": "translation",
+   "sha256": "7b94c5ef3e2a5055249925b0ac864dedbba786bc3b1054754a77d2c8fe76fdc2",
+   "cache": "cache/flameshot/data/translations/Internationalization_gl.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_grc.ts",
+   "bytes": 68137,
+   "role": "translation",
+   "sha256": "5e74ba3fb8989702cf8ad979c2d9ef9df27a069583ccffaf75b75312e4f23375",
+   "cache": "cache/flameshot/data/translations/Internationalization_grc.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_he.ts",
+   "bytes": 153711,
+   "role": "translation",
+   "sha256": "a51f73f786f49bd3f97ba8821732c1f57f978f522ce806b9a5d60637294a82d7",
+   "cache": "cache/flameshot/data/translations/Internationalization_he.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_hu.ts",
+   "bytes": 148855,
+   "role": "translation",
+   "sha256": "a6284477ecd87510ce807c6cef75fbd4b415c54b6232da51a8f05368ad100356",
+   "cache": "cache/flameshot/data/translations/Internationalization_hu.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_id.ts",
+   "bytes": 147263,
+   "role": "translation",
+   "sha256": "16df02819a53ed5d4313f8044a6f795853221c4a8f5a6457fc46e849adc6a372",
+   "cache": "cache/flameshot/data/translations/Internationalization_id.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_it_IT.ts",
+   "bytes": 145175,
+   "role": "translation",
+   "sha256": "34c339359392d261c6abc45c64e8a813bbec609488fc51bbdf38b829906607d3",
+   "cache": "cache/flameshot/data/translations/Internationalization_it_IT.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ja.ts",
+   "bytes": 149870,
+   "role": "translation",
+   "sha256": "26fa9341b5eb9e20c88fc6a681969ee77378ecf520bd50221abb8ba63cd7df7c",
+   "cache": "cache/flameshot/data/translations/Internationalization_ja.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ka.ts",
+   "bytes": 149194,
+   "role": "translation",
+   "sha256": "0e8b4f388617878945716239e4f9773825021cd1dad3d41e993344b94dd74029",
+   "cache": "cache/flameshot/data/translations/Internationalization_ka.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_km.ts",
+   "bytes": 156806,
+   "role": "translation",
+   "sha256": "a942997bdc95cdde2883c84592bd2a547c6c9d239837d5557586d82febc2ef85",
+   "cache": "cache/flameshot/data/translations/Internationalization_km.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ko.ts",
+   "bytes": 147967,
+   "role": "translation",
+   "sha256": "b5a8a8082d3ccc1432d32ba901031eece4c0f9012f6d157319df69c285e79be8",
+   "cache": "cache/flameshot/data/translations/Internationalization_ko.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_nb_NO.ts",
+   "bytes": 142207,
+   "role": "translation",
+   "sha256": "9fb58da5902415153bc2154267eab46c3ff0f2937f4302e8e3a144838fd97066",
+   "cache": "cache/flameshot/data/translations/Internationalization_nb_NO.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_nl.ts",
+   "bytes": 139663,
+   "role": "translation",
+   "sha256": "c38b4d3bc4f1491f17f9ab736efb4b26dd3dea07784768ade8af02980e4d64c5",
+   "cache": "cache/flameshot/data/translations/Internationalization_nl.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_nl_NL.ts",
+   "bytes": 147424,
+   "role": "translation",
+   "sha256": "7f9525df1ca1bc8c3288d0fc5fd4fb4488d1516ed25023b8323ac1a76598167a",
+   "cache": "cache/flameshot/data/translations/Internationalization_nl_NL.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_peo.ts",
+   "bytes": 141719,
+   "role": "translation",
+   "sha256": "faf99e1420e9ebdc752e50fb86beca4220e15930e8338dc03b11b7697f3833c9",
+   "cache": "cache/flameshot/data/translations/Internationalization_peo.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_pl.ts",
+   "bytes": 147813,
+   "role": "translation",
+   "sha256": "4f3dc13521ae765135a7d996df40b1d6492573e98abe3d50ae130eb958c35f14",
+   "cache": "cache/flameshot/data/translations/Internationalization_pl.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_pt.ts",
+   "bytes": 148185,
+   "role": "translation",
+   "sha256": "947c8b38c496807cdaca4d1edb7fb772ec5aa384241f7673e1f36f8602b9211c",
+   "cache": "cache/flameshot/data/translations/Internationalization_pt.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_pt_BR.ts",
+   "bytes": 151604,
+   "role": "translation",
+   "sha256": "4b771a330c13aecafd6905bb668345b07262b898f390362ff75ff601cfffaa9e",
+   "cache": "cache/flameshot/data/translations/Internationalization_pt_BR.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ro.ts",
+   "bytes": 134517,
+   "role": "translation",
+   "sha256": "79d528b3ea5a9dcc26ff37ab12ebea88fa2bb49ef9c74d615e812f933b1abf69",
+   "cache": "cache/flameshot/data/translations/Internationalization_ro.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ru.ts",
+   "bytes": 173743,
+   "role": "translation",
+   "sha256": "09e6ee22ccaa978631454033e74016fbe809b78bb2f9b80f61248214675aa419",
+   "cache": "cache/flameshot/data/translations/Internationalization_ru.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_sk.ts",
+   "bytes": 150462,
+   "role": "translation",
+   "sha256": "a00c64b2d8454cd03fec5b13588a4e10dc326ccd15390538438210da861182bd",
+   "cache": "cache/flameshot/data/translations/Internationalization_sk.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_sl.ts",
+   "bytes": 132222,
+   "role": "translation",
+   "sha256": "c49bfb1a164523a904d05773f64a13b99e540bba54bbc813959a07a831041157",
+   "cache": "cache/flameshot/data/translations/Internationalization_sl.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_sr_SP.ts",
+   "bytes": 146628,
+   "role": "translation",
+   "sha256": "34941f9afb7741dd1e2ec11a439b2077f06d881cd3055e2e7f29c79c60a79af2",
+   "cache": "cache/flameshot/data/translations/Internationalization_sr_SP.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_sv_SE.ts",
+   "bytes": 141566,
+   "role": "translation",
+   "sha256": "439617cf76c4530bfd7e405a14148285ba440e1713cec4b67298380387679302",
+   "cache": "cache/flameshot/data/translations/Internationalization_sv_SE.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_sw.ts",
+   "bytes": 134280,
+   "role": "translation",
+   "sha256": "cb92c54425cd0cbdd40093952b57bd99f85b49f05d0a2f6e27fd6a66815e11d2",
+   "cache": "cache/flameshot/data/translations/Internationalization_sw.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_ta.ts",
+   "bytes": 157449,
+   "role": "translation",
+   "sha256": "236e967bbc9cbe7ec72c2197ae8fe30ad99f52e464135d4eb5f6122b878539f8",
+   "cache": "cache/flameshot/data/translations/Internationalization_ta.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_th.ts",
+   "bytes": 164356,
+   "role": "translation",
+   "sha256": "8dc261242d6fc72179f85e373774a538013e0f13497b6456972976aa3f5b9086",
+   "cache": "cache/flameshot/data/translations/Internationalization_th.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_tk.ts",
+   "bytes": 132222,
+   "role": "translation",
+   "sha256": "b5e38aa029b7b06dd39f1eee11dd7a46022d306ea247d648960dcf709b362c38",
+   "cache": "cache/flameshot/data/translations/Internationalization_tk.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_tr.ts",
+   "bytes": 145978,
+   "role": "translation",
+   "sha256": "d347002833c3cce70455b023b0692f52dbe4f9687f98acc7e15939d851d2fc3d",
+   "cache": "cache/flameshot/data/translations/Internationalization_tr.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_uk.ts",
+   "bytes": 173224,
+   "role": "translation",
+   "sha256": "b1599852d97db44520ea66f50a8ff112755155a4ea99ce2ff1ac3879ddf6e9ce",
+   "cache": "cache/flameshot/data/translations/Internationalization_uk.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_vi.ts",
+   "bytes": 148935,
+   "role": "translation",
+   "sha256": "89dd1ae39968eed26022bc4e66d95df4d021e3f28116ea3c052560b2d7022c0a",
+   "cache": "cache/flameshot/data/translations/Internationalization_vi.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_zh_CN.ts",
+   "bytes": 146850,
+   "role": "translation",
+   "sha256": "8111f72bdca8105bdf95ed109c5de15f3546497baa25b839867cdcb6a5594b30",
+   "cache": "cache/flameshot/data/translations/Internationalization_zh_CN.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_zh_HK.ts",
+   "bytes": 142670,
+   "role": "translation",
+   "sha256": "d0ccfee5126e03d582a66644807989aa8b7b828440dcaf8132851f447f2a5c57",
+   "cache": "cache/flameshot/data/translations/Internationalization_zh_HK.ts"
+  },
+  {
+   "path": "data/translations/Internationalization_zh_TW.ts",
+   "bytes": 141236,
+   "role": "translation",
+   "sha256": "53499e284f8c26308e3050a0830be6e75e3e985e16ce87841d1a9b12ec32058e",
+   "cache": "cache/flameshot/data/translations/Internationalization_zh_TW.ts"
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "target": "qbittorrent",
+ "repo": "qbittorrent/qBittorrent",
+ "ref": "release-5.3.1",
+ "dir": "src/lang",
+ "source": "qbittorrent_en.ts",
+ "commit": "f3cfbccd42dc07e7aa174b525f6d6dfd2d0595a0",
+ "files": [
+  {
+   "path": "src/lang/qbittorrent_ar.ts",
+   "bytes": 666770,
+   "role": "translation",
+   "sha256": "09121f3ab23a357bcf01d73ec8c211997b1102fb8546c70379a029cb04450997",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ar.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_az@latin.ts",
+   "bytes": 652874,
+   "role": "translation",
+   "sha256": "50313aaad4390daeb7fbc98471e98f41ba86baef7f732c61e87a847c4a9d704f",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_az@latin.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_be.ts",
+   "bytes": 711539,
+   "role": "translation",
+   "sha256": "f875e9628103bdd9e5d3d796e2e9c9760ee0f97c8a26ef90eb9b0a31939e89e0",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_be.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_bg.ts",
+   "bytes": 679342,
+   "role": "translation",
+   "sha256": "2a4d6fc4379b80384c8560a1d4d4feb72cc7b1f5bc65e27af11bc2ecfb973e81",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_bg.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_bs.ts",
+   "bytes": 655006,
+   "role": "translation",
+   "sha256": "ed31f2dfbfc5399c3289dd3361a5581a98aaa500c2c8ccc1f288bc21648c0d25",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_bs.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ca.ts",
+   "bytes": 664228,
+   "role": "translation",
+   "sha256": "d4bcfa88151d5e40cfc2761242084c627a9a0ef293d38a3adfb2830e135b6dcc",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ca.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_cs.ts",
+   "bytes": 653045,
+   "role": "translation",
+   "sha256": "613f7f2a01943717d0a21ea9d039fd061a73218fb2642a6a96a656614730a001",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_cs.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_da.ts",
+   "bytes": 615827,
+   "role": "translation",
+   "sha256": "c988e7081bcf07beb03403b46ce7fad987e25a326e90e7234c7f47d8e22cc6de",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_da.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_de.ts",
+   "bytes": 658165,
+   "role": "translation",
+   "sha256": "bf4c2faa4d7c3b9cfebba2e98f77e63a5b8ff0e392c256488d05778c78463bad",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_de.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_el.ts",
+   "bytes": 700667,
+   "role": "translation",
+   "sha256": "119878bbb9414c779696c3035bde65e9b10ad93a0441788bf2fc0d957aa2abc3",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_el.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_en.ts",
+   "bytes": 604681,
+   "role": "source",
+   "sha256": "5a543c2ad4e20135221d3799111c10b14657c55506eba7736b7ff98208f4980e",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_en.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_en_AU.ts",
+   "bytes": 628502,
+   "role": "translation",
+   "sha256": "7c6ec5af486922c4939d3af0c92e87cff6926679c159d50c26ea1142df69d6cf",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_en_AU.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_en_GB.ts",
+   "bytes": 641113,
+   "role": "translation",
+   "sha256": "c82f49cfe4c88be9606c010c578e95803d19b48afbf1be8bff94f6b61f9b9d84",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_en_GB.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_eo.ts",
+   "bytes": 605299,
+   "role": "translation",
+   "sha256": "1bfadc309fa5e80b0e0a0466e26e73ce2a100b0455e4086ad7941e697ce89299",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_eo.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_es.ts",
+   "bytes": 655262,
+   "role": "translation",
+   "sha256": "7f89d29b2d93dd630694bb64d7f42d5b5d6988901bf11c18d9156491233f7cbc",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_es.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_et.ts",
+   "bytes": 624554,
+   "role": "translation",
+   "sha256": "d04488a9399cc644f8c064d9166df8b5f2e4becdb2f5da6e1bb91665ebb16fab",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_et.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_eu.ts",
+   "bytes": 637951,
+   "role": "translation",
+   "sha256": "1b8be747debc52ac48515a7464be89b241bdbedea83fb9d8f8568ae97a7ed499",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_eu.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_fa.ts",
+   "bytes": 620847,
+   "role": "translation",
+   "sha256": "9a4944ca6de2666fd65132408749288fcadd38b56b12c31343d451bb371bfd51",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_fa.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_fi.ts",
+   "bytes": 627398,
+   "role": "translation",
+   "sha256": "3671fde0a5e3fef387cda43e0368852497d3b45b71fac392ef9a982bff9e3466",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_fi.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_fr.ts",
+   "bytes": 668253,
+   "role": "translation",
+   "sha256": "9dbf37ed63e4d932a69116cfe057935398e6d985e610427b91229250c7399e73",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_fr.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_gl.ts",
+   "bytes": 649793,
+   "role": "translation",
+   "sha256": "305b002862d87241adffa88d5f9e1d6c92b2a11d1cf2746aad0737789f3822ac",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_gl.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_he.ts",
+   "bytes": 645694,
+   "role": "translation",
+   "sha256": "22d06d5c86bec348409bc8aac9f0ad7a1ceae8b69efdb2b9b6dc7649d2468221",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_he.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_hi_IN.ts",
+   "bytes": 669191,
+   "role": "translation",
+   "sha256": "caf470ce18ed2a5d20a19ce61b20d436ff898f7295d0e48a6c2bf8f3abbc3ea7",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_hi_IN.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_hr.ts",
+   "bytes": 653243,
+   "role": "translation",
+   "sha256": "6cb781a3edf869cd8006cc16d3d19b9820a4bf62fc3391a8ac56c5ba95894583",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_hr.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_hu.ts",
+   "bytes": 660852,
+   "role": "translation",
+   "sha256": "216326eee310c8461910b40431aedc0fd0905fda00083f77fbc7e0dc243d9121",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_hu.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_hy.ts",
+   "bytes": 619971,
+   "role": "translation",
+   "sha256": "788f6419b0c552d41e63ff63c2cc3e01e3a4fbf4b79ea4f77cc6d4ba89a5082d",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_hy.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_id.ts",
+   "bytes": 619043,
+   "role": "translation",
+   "sha256": "921ce0d2e96a012b0494a732cccdfaee2051ad217f909fd9f8653661645bd21e",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_id.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_is.ts",
+   "bytes": 656718,
+   "role": "translation",
+   "sha256": "053ab65c1be2ab7c934daab8cdb68ab6509c7ed297c7599fc5afa0e7073fecc4",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_is.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_it.ts",
+   "bytes": 656446,
+   "role": "translation",
+   "sha256": "2fee4627d0d1f56924914910056e833fdb32bb3f22fe0aecb4b569ef6b9f389e",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_it.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ja.ts",
+   "bytes": 663140,
+   "role": "translation",
+   "sha256": "ed5b75e1c1342ebb705cafd09eaacaf66118cc2c47088b0d5738bfdaee36e80b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ja.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ka.ts",
+   "bytes": 672427,
+   "role": "translation",
+   "sha256": "d1054231710fac73191a49893d8e8a27f98c372f77353d7999b052c81efb6998",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ka.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_kk.ts",
+   "bytes": 609234,
+   "role": "translation",
+   "sha256": "e7a73d84a34334273fb856008a6f51c0857dff64498f2a18fda4182d0a1b6ec1",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_kk.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ko.ts",
+   "bytes": 662415,
+   "role": "translation",
+   "sha256": "0b7b21896a0f954aa3b4d953eab30b16c9774e5bfa0523642b98fa0c39e9a63b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ko.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_lt.ts",
+   "bytes": 624905,
+   "role": "translation",
+   "sha256": "2953f8e398ff3cdc57cfc524d27555b3d2632c6003dcbed5a59fc944bd96a232",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_lt.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ltg.ts",
+   "bytes": 586078,
+   "role": "translation",
+   "sha256": "e2551a1b72b02b4c552c9bd28a1b218535efd68b3f86458b4d4a5d8903f526e9",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ltg.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_lv_LV.ts",
+   "bytes": 643932,
+   "role": "translation",
+   "sha256": "4e2906e58744571ea1608281bbf6c9b7543958dab9021a2017501521d1654d9d",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_lv_LV.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_mn_MN.ts",
+   "bytes": 635567,
+   "role": "translation",
+   "sha256": "a6ddf263122cd90fea77451f2c8cf702d8d5eb0f47d59d53e23f235a2860477b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_mn_MN.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ms_MY.ts",
+   "bytes": 616651,
+   "role": "translation",
+   "sha256": "fae131677ab04d3c222e4ca856c187829950368f39d2aee24767b9013542b299",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ms_MY.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_nb.ts",
+   "bytes": 634993,
+   "role": "translation",
+   "sha256": "d574a0786e878336b2d15fba3d54c0d1d4d4e55cb9ae461d8317b7451b9c5651",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_nb.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ne_NP.ts",
+   "bytes": 723706,
+   "role": "translation",
+   "sha256": "52827fcfe83995ba25814c2a504d695df8cdd62eff7d672b8c842c912f026858",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ne_NP.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_nl.ts",
+   "bytes": 651172,
+   "role": "translation",
+   "sha256": "8aa4836ae5cdaf5f16ccbf053d71db2df291a415f8ae7a75f795b43e4fdb9eb3",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_nl.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_oc.ts",
+   "bytes": 608000,
+   "role": "translation",
+   "sha256": "0c1cfdabbe19734fde1e2a4ff1773373497a09c7075c578210a464f3c3429b3b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_oc.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_pl.ts",
+   "bytes": 658870,
+   "role": "translation",
+   "sha256": "775a3defe212d40658cc014f9c1799decfb4bde11598c45b55371eab55485891",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_pl.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_pt_BR.ts",
+   "bytes": 651546,
+   "role": "translation",
+   "sha256": "ede1ea33dd38309ea11a6b6c060de17bbc8fa5fa75f73214e7f052a648334d29",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_pt_BR.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_pt_PT.ts",
+   "bytes": 652167,
+   "role": "translation",
+   "sha256": "01eab4374bc44185e041bfbcdbc0dec0a4acc27f056d1f31ef73abb7c2b75f4b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_pt_PT.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ro.ts",
+   "bytes": 628511,
+   "role": "translation",
+   "sha256": "7bff45aef89e1db8494ebe6d0101038b31b897134654dbe3d6024ce031e32627",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ro.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_ru.ts",
+   "bytes": 713661,
+   "role": "translation",
+   "sha256": "0c7963f8b94b126fed0bec3820d4473e7c360f7673751310fbc4329e1a60a94d",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_ru.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sk.ts",
+   "bytes": 647088,
+   "role": "translation",
+   "sha256": "90980693fb740233bc061980eb98c848e69741a16f3c5da1d19f4b2e1f216a44",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sk.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sl.ts",
+   "bytes": 633927,
+   "role": "translation",
+   "sha256": "f56f7648b2496917d4c73de4c478851deb52c83a202c5840a0a2508c264ebc67",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sl.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sq.ts",
+   "bytes": 611419,
+   "role": "translation",
+   "sha256": "8312485ad7421a20ec17ed8d370af6f9147a436d6bf0d2abc4af61c05384f077",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sq.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sr.ts",
+   "bytes": 694357,
+   "role": "translation",
+   "sha256": "13a902f378b42178e3c58f73dbf70110858dcd8fb33a443cccbad9ae36b322e9",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sr.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sr@latin.ts",
+   "bytes": 634519,
+   "role": "translation",
+   "sha256": "93847f9a023ca13f8a505ee129b76108a178265955ccda5aaf481f9af9bbb42e",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sr@latin.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_sv.ts",
+   "bytes": 651930,
+   "role": "translation",
+   "sha256": "d87d995e62efaad3d2a2f9dfa420d556bfebc1700fb5e0363d6ad23c83632c1b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_sv.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_th.ts",
+   "bytes": 677490,
+   "role": "translation",
+   "sha256": "99fbb07b7e488ad73aa919724cf9b680f5e161ddb906034dca47cb5ccdf2e650",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_th.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_tr.ts",
+   "bytes": 658041,
+   "role": "translation",
+   "sha256": "a0f6dbd699ee7ed54add4be1abf48be24c843f3f08a059486d69d069a790c96d",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_tr.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_uk.ts",
+   "bytes": 708529,
+   "role": "translation",
+   "sha256": "3aa5776a91ec8748aa66eed1cf32bb2cb97893bf3d74f7ed3a518c61b2a2ec6b",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_uk.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_uz@Latn.ts",
+   "bytes": 527645,
+   "role": "translation",
+   "sha256": "edbaade776d06e69bbaf5b74aca8d2628961fce6b638aaafc4b6d5eb94659dfa",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_uz@Latn.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_vi.ts",
+   "bytes": 670266,
+   "role": "translation",
+   "sha256": "b767b0c0d0862662d771440486d94af91fd0a4555a51ee3420638c5bd3f48603",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_vi.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_zh_CN.ts",
+   "bytes": 637453,
+   "role": "translation",
+   "sha256": "edfe71782c0134b2d102fb13803fd6f267bfe438097d8ed9a778f8e68fff9aea",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_zh_CN.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_zh_HK.ts",
+   "bytes": 624489,
+   "role": "translation",
+   "sha256": "384bb21ba74666d9668009add958c4a28e8e3adebc6bf07f914d79912596beaa",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_zh_HK.ts"
+  },
+  {
+   "path": "src/lang/qbittorrent_zh_TW.ts",
+   "bytes": 638155,
+   "role": "translation",
+   "sha256": "396959473cb5fa1a60df58ac45286258a7751c7da4143027f99d8df2894445c3",
+   "cache": "cache/qbittorrent/src/lang/qbittorrent_zh_TW.ts"
+  }
+ ]
+}

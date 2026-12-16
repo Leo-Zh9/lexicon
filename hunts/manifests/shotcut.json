@@ -1,0 +1,304 @@
+{
+ "target": "shotcut",
+ "repo": "mltframework/shotcut",
+ "ref": "v26.11.15",
+ "dir": "translations",
+ "source": "",
+ "commit": "a95318e778bb1552118c0e7087012b24cae7bddc",
+ "files": [
+  {
+   "path": "translations/shotcut_ar.ts",
+   "bytes": 1040193,
+   "role": "translation",
+   "sha256": "f220cad538116de017f5035eef50b0ed82e351836b724f5a77ab8861823f1ec6",
+   "cache": "cache/shotcut/translations/shotcut_ar.ts"
+  },
+  {
+   "path": "translations/shotcut_ca.ts",
+   "bytes": 1055190,
+   "role": "translation",
+   "sha256": "b893d7663bd2228645b0a55f219a5818155eb196679807fdb26073f1c6baa228",
+   "cache": "cache/shotcut/translations/shotcut_ca.ts"
+  },
+  {
+   "path": "translations/shotcut_cs.ts",
+   "bytes": 1041176,
+   "role": "translation",
+   "sha256": "096b9fd5334628abb8b09e7fd03e3161e8ececbf3a4f66b798b7a8cd07be6ea9",
+   "cache": "cache/shotcut/translations/shotcut_cs.ts"
+  },
+  {
+   "path": "translations/shotcut_da.ts",
+   "bytes": 1013116,
+   "role": "translation",
+   "sha256": "219077a28e91ba20c6bb09269929ee36caf8861bba4ccabab64a314b6210457b",
+   "cache": "cache/shotcut/translations/shotcut_da.ts"
+  },
+  {
+   "path": "translations/shotcut_de.ts",
+   "bytes": 1046370,
+   "role": "translation",
+   "sha256": "d27d3ed41b3b93e06d07f2ffa7a4feeebe63b3ef441f20796c60451c977e550d",
+   "cache": "cache/shotcut/translations/shotcut_de.ts"
+  },
+  {
+   "path": "translations/shotcut_el.ts",
+   "bytes": 1095993,
+   "role": "translation",
+   "sha256": "35bb65fcb15ea7aeae5433ed93aa0dffb59f1c4290c3236c4c9646d6e6e87b93",
+   "cache": "cache/shotcut/translations/shotcut_el.ts"
+  },
+  {
+   "path": "translations/shotcut_en.ts",
+   "bytes": 1018914,
+   "role": "translation",
+   "sha256": "7eebbfe36c2fd6c2fa9780e060da9a70d7b7c0933c32e8c7fd5b2aed9243af91",
+   "cache": "cache/shotcut/translations/shotcut_en.ts"
+  },
+  {
+   "path": "translations/shotcut_en_GB.ts",
+   "bytes": 1030737,
+   "role": "translation",
+   "sha256": "506243ed134e56808b8d79ec8c04ebedc4a2a9a72a7ee883c103687efdf085cd",
+   "cache": "cache/shotcut/translations/shotcut_en_GB.ts"
+  },
+  {
+   "path": "translations/shotcut_es.ts",
+   "bytes": 1050706,
+   "role": "translation",
+   "sha256": "07672bb033c4eb2ba57c5de8f6b82853d8c78762f0af6dba0aaf87a3dd049b5d",
+   "cache": "cache/shotcut/translations/shotcut_es.ts"
+  },
+  {
+   "path": "translations/shotcut_et.ts",
+   "bytes": 1010959,
+   "role": "translation",
+   "sha256": "56fbd1e133de1bc44597e9ebd52b1e75344d5c3f5cf080dc0c14383070f080ee",
+   "cache": "cache/shotcut/translations/shotcut_et.ts"
+  },
+  {
+   "path": "translations/shotcut_eu.ts",
+   "bytes": 1016140,
+   "role": "translation",
+   "sha256": "ffb562034a5a7cf6470a9dd298905d6065614b1a91e988468e737726988b4032",
+   "cache": "cache/shotcut/translations/shotcut_eu.ts"
+  },
+  {
+   "path": "translations/shotcut_fi.ts",
+   "bytes": 1016679,
+   "role": "translation",
+   "sha256": "0dafc73674b27023651b34ed0ff864f5974277cf750d4dda2fcf4c283e891993",
+   "cache": "cache/shotcut/translations/shotcut_fi.ts"
+  },
+  {
+   "path": "translations/shotcut_fr.ts",
+   "bytes": 1059561,
+   "role": "translation",
+   "sha256": "1a72a705e7f25a37ab89616965f337a7a069c62f99d682f296095ba0b93a9748",
+   "cache": "cache/shotcut/translations/shotcut_fr.ts"
+  },
+  {
+   "path": "translations/shotcut_fr_CA.ts",
+   "bytes": 1061981,
+   "role": "translation",
+   "sha256": "6d148187578eec5272a76aeba9bee2f5d3cee5010a8cb50c531218e999fa9f86",
+   "cache": "cache/shotcut/translations/shotcut_fr_CA.ts"
+  },
+  {
+   "path": "translations/shotcut_ga.ts",
+   "bytes": 1051063,
+   "role": "translation",
+   "sha256": "3276664ecffd0c212f42c4f7fd54bc5acfccf2766e158766763003c41ad31175",
+   "cache": "cache/shotcut/translations/shotcut_ga.ts"
+  },
+  {
+   "path": "translations/shotcut_gd.ts",
+   "bytes": 1038346,
+   "role": "translation",
+   "sha256": "b901d44a002c08bc1a8da15dfd6c0314d531a34b3b1eb7fd8e2d7d78af3612c2",
+   "cache": "cache/shotcut/translations/shotcut_gd.ts"
+  },
+  {
+   "path": "translations/shotcut_gl.ts",
+   "bytes": 1031103,
+   "role": "translation",
+   "sha256": "ce342c8d49c6111b7e492447c942fdb99a14b6ec979676f54c22041e01a6b794",
+   "cache": "cache/shotcut/translations/shotcut_gl.ts"
+  },
+  {
+   "path": "translations/shotcut_he_IL.ts",
+   "bytes": 1054953,
+   "role": "translation",
+   "sha256": "6449212bac28007325a6cca254b8d13b29f8ef2136efb81022d899be42c079da",
+   "cache": "cache/shotcut/translations/shotcut_he_IL.ts"
+  },
+  {
+   "path": "translations/shotcut_hu.ts",
+   "bytes": 1057252,
+   "role": "translation",
+   "sha256": "9eb865c3e1be5484f68668c19d01e7a0814172c042a93fa314d88fd018031c85",
+   "cache": "cache/shotcut/translations/shotcut_hu.ts"
+  },
+  {
+   "path": "translations/shotcut_it.ts",
+   "bytes": 1048519,
+   "role": "translation",
+   "sha256": "0e9b46ea862d1e3be331baa6ffa7df99fcfcee2fe2cfbe5e057001be06bebdda",
+   "cache": "cache/shotcut/translations/shotcut_it.ts"
+  },
+  {
+   "path": "translations/shotcut_ja.ts",
+   "bytes": 1070395,
+   "role": "translation",
+   "sha256": "86d3970e3591cd60eed47671e43fb84b6c9fabb89e3e40c77c66c2b00ef82374",
+   "cache": "cache/shotcut/translations/shotcut_ja.ts"
+  },
+  {
+   "path": "translations/shotcut_ko.ts",
+   "bytes": 1046131,
+   "role": "translation",
+   "sha256": "c6cf24c1dbfa994947e7a9fdd89868e9e94408408480d29015a45ecfea58b176",
+   "cache": "cache/shotcut/translations/shotcut_ko.ts"
+  },
+  {
+   "path": "translations/shotcut_lt.ts",
+   "bytes": 1035972,
+   "role": "translation",
+   "sha256": "6d99b5e05135d3987d56f5a85df10128b9ca5bf65516243257093cd6272d054f",
+   "cache": "cache/shotcut/translations/shotcut_lt.ts"
+  },
+  {
+   "path": "translations/shotcut_nb.ts",
+   "bytes": 1012128,
+   "role": "translation",
+   "sha256": "78f41d29951aee6ff88817e698c4db7d4dc21349af54a0fdac89d93a238b0f7a",
+   "cache": "cache/shotcut/translations/shotcut_nb.ts"
+  },
+  {
+   "path": "translations/shotcut_ne.ts",
+   "bytes": 1062325,
+   "role": "translation",
+   "sha256": "8de3b115ec647795f716261751a16414f0527b2c64c7748b60929ad3cbda9400",
+   "cache": "cache/shotcut/translations/shotcut_ne.ts"
+  },
+  {
+   "path": "translations/shotcut_nl.ts",
+   "bytes": 1022358,
+   "role": "translation",
+   "sha256": "c4ce96c78d6e71c32850de32949ff7c911b0eb1aead1b4604193fcff4099b1c4",
+   "cache": "cache/shotcut/translations/shotcut_nl.ts"
+  },
+  {
+   "path": "translations/shotcut_nn.ts",
+   "bytes": 1012712,
+   "role": "translation",
+   "sha256": "cd3297912d6e33c264dd6d0577a92d74cccf465ca436e4359516d16c1f6393c1",
+   "cache": "cache/shotcut/translations/shotcut_nn.ts"
+  },
+  {
+   "path": "translations/shotcut_oc.ts",
+   "bytes": 1019250,
+   "role": "translation",
+   "sha256": "08b9b6980d0a79e017ec52091c9dd40e0fa64a21a7b60af6275421fe014d31c4",
+   "cache": "cache/shotcut/translations/shotcut_oc.ts"
+  },
+  {
+   "path": "translations/shotcut_pl.ts",
+   "bytes": 1041621,
+   "role": "translation",
+   "sha256": "0e5b8e8e784854aaddcccc4e8d3647b5671008423e7a41a402f3409d61de9b14",
+   "cache": "cache/shotcut/translations/shotcut_pl.ts"
+  },
+  {
+   "path": "translations/shotcut_pt_BR.ts",
+   "bytes": 1045072,
+   "role": "translation",
+   "sha256": "a1d621ab20021375da10bfcfab05e266ae16ad4ecdc6f8647274389500742923",
+   "cache": "cache/shotcut/translations/shotcut_pt_BR.ts"
+  },
+  {
+   "path": "translations/shotcut_pt_PT.ts",
+   "bytes": 1046310,
+   "role": "translation",
+   "sha256": "f851542f74e397b8ac08ce391f02b4a2a934fca6e02c4a0be0329849757b32f9",
+   "cache": "cache/shotcut/translations/shotcut_pt_PT.ts"
+  },
+  {
+   "path": "translations/shotcut_ro.ts",
+   "bytes": 1022408,
+   "role": "translation",
+   "sha256": "b984f60754dc49a533a920cd8f91d435a14fc5b081d4e8f0e0d7597022108ec0",
+   "cache": "cache/shotcut/translations/shotcut_ro.ts"
+  },
+  {
+   "path": "translations/shotcut_ru.ts",
+   "bytes": 1126782,
+   "role": "translation",
+   "sha256": "94db6058ec99f6bab0fc7bef62d24814d0397b9792bb53822ca9e64cd3da0bd7",
+   "cache": "cache/shotcut/translations/shotcut_ru.ts"
+  },
+  {
+   "path": "translations/shotcut_sk.ts",
+   "bytes": 1032579,
+   "role": "translation",
+   "sha256": "af8f51c97c2c05408d0dd4e99909ec3c2a60e2c53e801c18e25fc92c5da99fa6",
+   "cache": "cache/shotcut/translations/shotcut_sk.ts"
+  },
+  {
+   "path": "translations/shotcut_sl.ts",
+   "bytes": 1020375,
+   "role": "translation",
+   "sha256": "5e316742af778a3b3f3cd4ad8ab597628013bc393b6dee945d40042cd6615299",
+   "cache": "cache/shotcut/translations/shotcut_sl.ts"
+  },
+  {
+   "path": "translations/shotcut_sv.ts",
+   "bytes": 1043660,
+   "role": "translation",
+   "sha256": "9f1d74a499fbca5313a33de5b48afea168e3740353c6c5eebd8d186c2bc5f5df",
+   "cache": "cache/shotcut/translations/shotcut_sv.ts"
+  },
+  {
+   "path": "translations/shotcut_th.ts",
+   "bytes": 1151645,
+   "role": "translation",
+   "sha256": "d4f127db2ba9f1db88a6cd3564d8055c40a91a20e0d70ef81940a574045964be",
+   "cache": "cache/shotcut/translations/shotcut_th.ts"
+  },
+  {
+   "path": "translations/shotcut_tr.ts",
+   "bytes": 1052270,
+   "role": "translation",
+   "sha256": "aaed17aff6faf18ab3e4179945d567b3010852e2717f8dd58f9b7af1d44aba00",
+   "cache": "cache/shotcut/translations/shotcut_tr.ts"
+  },
+  {
+   "path": "translations/shotcut_uk.ts",
+   "bytes": 1098699,
+   "role": "translation",
+   "sha256": "c77f0fadd8acfa6561cecf292d9caa9902df3ccc979909718e94dda3229b462d",
+   "cache": "cache/shotcut/translations/shotcut_uk.ts"
+  },
+  {
+   "path": "translations/shotcut_zh-Hans.ts",
+   "bytes": 1025675,
+   "role": "translation",
+   "sha256": "3686267a2f66f1e41fbe860acaa74572ba5025dddf7b5e6cc76d6e3d9de69dd2",
+   "cache": "cache/shotcut/translations/shotcut_zh-Hans.ts"
+  },
+  {
+   "path": "translations/shotcut_zh_CN.ts",
+   "bytes": 1024927,
+   "role": "translation",
+   "sha256": "6600560dd34791a37b99ea52d1f815c15387df133278514a0623c52f112a1614",
+   "cache": "cache/shotcut/translations/shotcut_zh_CN.ts"
+  },
+  {
+   "path": "translations/shotcut_zh_TW.ts",
+   "bytes": 1026827,
+   "role": "translation",
+   "sha256": "53b208f4950d264afd7f36ef2c29adf920e8cfd101ec2c0c91d6759847a891e3",
+   "cache": "cache/shotcut/translations/shotcut_zh_TW.ts"
+  }
+ ]
+}

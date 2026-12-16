@@ -1,0 +1,374 @@
+{
+ "target": "freecad",
+ "repo": "FreeCAD/FreeCAD",
+ "ref": "26.3",
+ "dir": "src/Gui/Language",
+ "source": "FreeCAD.ts",
+ "commit": "bdfd04f951df2520c80ef7229a83e37b1d89d4a2",
+ "files": [
+  {
+   "path": "src/Gui/Language/FreeCAD.ts",
+   "bytes": 574820,
+   "role": "source",
+   "sha256": "4eb1994decda4e8baca70e3cfa25ff993cbd0e8fa70df8bffab3cf7ca876b80a",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_af.ts",
+   "bytes": 325476,
+   "role": "translation",
+   "sha256": "24f731c350fd43d592930bacdf4f047a1bed64823b4674590ef0667fb0500c9b",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_af.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ar.ts",
+   "bytes": 341708,
+   "role": "translation",
+   "sha256": "e7ba0d56000a58352ebe55fef47b663b0ac2d63e5191a279a7f10f0b5c0d5f87",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ar.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_be.ts",
+   "bytes": 695514,
+   "role": "translation",
+   "sha256": "f026755ef91d1c385a6f0ad248cefddb3d58263f91746877e6bb3e5340b00cb8",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_be.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_bg.ts",
+   "bytes": 664545,
+   "role": "translation",
+   "sha256": "179978920d9af35cda7cd170fea1b51368de05be955b19cfb540666dc137e77a",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_bg.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ca.ts",
+   "bytes": 627952,
+   "role": "translation",
+   "sha256": "dee21255614c25dfaf581c45648a14bcafc3f5508d4b9aa9d710081bc80e103e",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ca.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_cs.ts",
+   "bytes": 623952,
+   "role": "translation",
+   "sha256": "4d8b4b5826c962b8292dfe05af69cce19841a93e369f8b9a310e67505c423b33",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_cs.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_da.ts",
+   "bytes": 618863,
+   "role": "translation",
+   "sha256": "2c1e65ca6c4613fa998d566992168533cf1982e86466e755e8a14ab7611bb82d",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_da.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_de.ts",
+   "bytes": 629357,
+   "role": "translation",
+   "sha256": "6901d159ced7538ce074ed9410e4e3fcf0569647cb4820110853725cdbd40c62",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_de.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_el.ts",
+   "bytes": 665723,
+   "role": "translation",
+   "sha256": "66458a4d4423f7abc391cae3a7db51c98ffc8dd0646e16a40eec97ab0de8a7e5",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_el.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_en-GB.ts",
+   "bytes": 610352,
+   "role": "translation",
+   "sha256": "4cd3d6f30b75243ef06c94ea84211a0eed12d5be162344308b53e4761df146b5",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_en-GB.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_es-AR.ts",
+   "bytes": 628290,
+   "role": "translation",
+   "sha256": "e468885f98c1be3982e344f69e5a0373f33678b56d55af3f91c6bf20a8b506ec",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_es-AR.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_es-CO.ts",
+   "bytes": 627237,
+   "role": "translation",
+   "sha256": "0dda763e532a42b72ae0592049fe226f89320458b11548786df0c897df77c324",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_es-CO.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_es-ES.ts",
+   "bytes": 628890,
+   "role": "translation",
+   "sha256": "9374da9e7f1bc43628b8ca2000c79b1759d0a0c64cab4f42d084f526e36b2b26",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_es-ES.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_eu.ts",
+   "bytes": 638708,
+   "role": "translation",
+   "sha256": "a6e773736229067c54f3d045e80f4ef76ac4c33f48e7cf8f5d85c078d54ba489",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_eu.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_fa.ts",
+   "bytes": 667521,
+   "role": "translation",
+   "sha256": "556d0009c1b8305dd64eacf57073655c292e61b86f16a508f99cf96f06fada5a",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_fa.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_fi.ts",
+   "bytes": 634479,
+   "role": "translation",
+   "sha256": "9d1be54388de7c64ad0d2faafdf2de94a2774069148f60ec8fac566b80dd0483",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_fi.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_fil.ts",
+   "bytes": 484633,
+   "role": "translation",
+   "sha256": "88cfec74c6b84d32461e51bdaeb0ff4dbdcb920c09bc7bb2d43b03256502ae9d",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_fil.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_fr.ts",
+   "bytes": 637310,
+   "role": "translation",
+   "sha256": "6db4f5fa8b2e55e8400e167a50d738bab7a9e3cb99507baa91ad1764ebb684c5",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_fr.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ga-IE.ts",
+   "bytes": 631383,
+   "role": "translation",
+   "sha256": "27c9ce27138867f056008af3abedf1a5d3c038afe6e4f3352bcd14f5b013c877",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ga-IE.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_gl.ts",
+   "bytes": 555005,
+   "role": "translation",
+   "sha256": "336abfee92a7ab9134970f02dd3406b7aaeff3d32e3d78838a7eecc8b856fe55",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_gl.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_he.ts",
+   "bytes": 645811,
+   "role": "translation",
+   "sha256": "06c2856014648d901c0610e8fe979e4e7e967f25920afe36cbbfb3c8c3c4f3d9",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_he.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_hr.ts",
+   "bytes": 621224,
+   "role": "translation",
+   "sha256": "e41031cf5852b060057ad925ad05311a7eb54a5217fa3051a0907dd9a0ad7163",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_hr.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_hu.ts",
+   "bytes": 631189,
+   "role": "translation",
+   "sha256": "a658751b2a9dde5681d69db30c7907c610dd7cf7122d456f4d5e44b878e0b239",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_hu.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_id.ts",
+   "bytes": 551768,
+   "role": "translation",
+   "sha256": "6c2739bb602a7a4b38a8f0c591760a8d5da2141078dca06efbcd589186288f9d",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_id.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_it.ts",
+   "bytes": 629284,
+   "role": "translation",
+   "sha256": "a54c33d3418bef758bdb42a70e50e4f3f89d158f3e92bad516c48ab9fad9b6c8",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_it.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ja.ts",
+   "bytes": 645926,
+   "role": "translation",
+   "sha256": "b646e5d1dfba323ac52f734fd51539dc3f09284be06328bf30f5bb339f102fbe",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ja.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ka.ts",
+   "bytes": 725691,
+   "role": "translation",
+   "sha256": "acb70676386e63ae0f9253e9d3f4f5e242f623bfb1dffa792413d0dbee8fa1f6",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ka.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_kab.ts",
+   "bytes": 328405,
+   "role": "translation",
+   "sha256": "3c6da25b4f99a1724aeb3884b0c17a4774749dffa349d8a8538e12144c489761",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_kab.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ko.ts",
+   "bytes": 628988,
+   "role": "translation",
+   "sha256": "acc45da53f3f16dfda6731225951337ad494e91d756d019eb70aa119f7b05e4e",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ko.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_lo.ts",
+   "bytes": 730154,
+   "role": "translation",
+   "sha256": "a7d5ab206150a64436ab922f24d42df3b9a450c96c44327b186acc022ed7b5eb",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_lo.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_lt.ts",
+   "bytes": 566356,
+   "role": "translation",
+   "sha256": "77f68aac7bec750e00441e8246027de363e61417678194f90f08981ab30c9c03",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_lt.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ms.ts",
+   "bytes": 645200,
+   "role": "translation",
+   "sha256": "681da772630770591e72b83f7ef01258a0e6e86bdd05217426f5193c06ee575a",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ms.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_nl.ts",
+   "bytes": 636891,
+   "role": "translation",
+   "sha256": "1bad424f9bb26328ce04f4bce865c1496bc510546de41727446cb1bfcbd656d7",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_nl.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_no.ts",
+   "bytes": 322935,
+   "role": "translation",
+   "sha256": "d36eacb0570e90f9e40897ad04dd0297f3283f6b59d7610a6ab11035fe9d6534",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_no.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_pl.ts",
+   "bytes": 629113,
+   "role": "translation",
+   "sha256": "a114cee8eb35f360eb848bb69247b662faa7c129faec0ce446adc6c65690cce2",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_pl.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_pt-BR.ts",
+   "bytes": 625623,
+   "role": "translation",
+   "sha256": "514bb2f6ce55000f84bd5b43bb02e54bc1b3fb2ff030cd8c78e2a5d502164e6b",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_pt-BR.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_pt-PT.ts",
+   "bytes": 591850,
+   "role": "translation",
+   "sha256": "0aae4209c8068442fba9d8ef3b67b09742fe20c7ecfb4addee9578c364d8b609",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_pt-PT.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ro.ts",
+   "bytes": 639731,
+   "role": "translation",
+   "sha256": "e1a344d010ca13ef063ed36f25478477edebb734c0da9105f74d151e0e057c72",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ro.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ru.ts",
+   "bytes": 698283,
+   "role": "translation",
+   "sha256": "d9e8d2a444c25d26b33bbe217429b51ccb9b5f5c4b66e0967302c0f14643767d",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ru.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_sk.ts",
+   "bytes": 622801,
+   "role": "translation",
+   "sha256": "da106f9a1f4d3347ed225f350b6bf85795f6edc42dd5f361da2c24ebd7a1abf4",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_sk.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_sl.ts",
+   "bytes": 635939,
+   "role": "translation",
+   "sha256": "467562fd5e4c1b6d7480c8ddc61b440af2ff5b173feb1f387b4ccddc74dc2b2b",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_sl.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_sr-CS.ts",
+   "bytes": 621042,
+   "role": "translation",
+   "sha256": "b6b73e492db0f44fb53507a3c06f69b03967d47a69726be5f3b32fabf3d8e739",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_sr-CS.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_sr.ts",
+   "bytes": 680492,
+   "role": "translation",
+   "sha256": "b1dfb107166d0e052dfd58bca678a6a2e97cc1a5d28355381d1a9fbd321c4fd0",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_sr.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_sv.ts",
+   "bytes": 618742,
+   "role": "translation",
+   "sha256": "c8ba9513aaa26af04f2d6c5a2357c0196af2164da33b46aa971c2852ad1fcf13",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_sv.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_ta.ts",
+   "bytes": 774469,
+   "role": "translation",
+   "sha256": "07b847baf6a1ffbbb48006232b280625816cd3a4becd050dc9558d80f3ae080a",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_ta.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_tr.ts",
+   "bytes": 625137,
+   "role": "translation",
+   "sha256": "91d09729a9c356108548a504308f2a4c04e132839e9cad4d9f1d31d36a1b5d31",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_tr.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_uk.ts",
+   "bytes": 686370,
+   "role": "translation",
+   "sha256": "aa747eeda9ec4b9eac6cf06bc5f3f39550500c5f2bb49bc8074b8b886c96afda",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_uk.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_val-ES.ts",
+   "bytes": 563082,
+   "role": "translation",
+   "sha256": "7394d5652878cd9a374072792b0514722b84755ee9890d67823d58fbb603c616",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_val-ES.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_vi.ts",
+   "bytes": 491860,
+   "role": "translation",
+   "sha256": "a68b0fa02c0cbdcf86b8aabfa098551605f1e57dbca1f22eb042f6f6635c0f85",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_vi.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_zh-CN.ts",
+   "bytes": 602880,
+   "role": "translation",
+   "sha256": "2f0f62e512ad9b56184620f52270d61debfe021bd8bccc19739d9cde4e4f52c7",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_zh-CN.ts"
+  },
+  {
+   "path": "src/Gui/Language/FreeCAD_zh-TW.ts",
+   "bytes": 603617,
+   "role": "translation",
+   "sha256": "03f6a4bc1627882f115981890ddab0b591938d02a6943fd9e567270ebf675415",
+   "cache": "cache/freecad/src/Gui/Language/FreeCAD_zh-TW.ts"
+  }
+ ]
+}

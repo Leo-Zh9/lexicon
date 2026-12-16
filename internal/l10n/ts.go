@@ -142,7 +142,7 @@ func (r *reader) tsContext(d *Document) error {
 }
 
 func (r *reader) tsMessage(se xml.StartElement) (Unit, error) {
-	var u Unit
+	u := Unit{Line: r.line()}
 	for _, a := range se.Attr {
 		switch a.Name.Local {
 		case "id":

@@ -1,0 +1,62 @@
+{
+ "keepassxc": {
+  "repo": "keepassxreboot/keepassxc",
+  "ref": "2.8.0",
+  "dir": "share/translations",
+  "source": "keepassxc_en.ts"
+ },
+ "qbittorrent": {
+  "repo": "qbittorrent/qBittorrent",
+  "ref": "release-5.3.1",
+  "dir": "src/lang",
+  "source": "qbittorrent_en.ts"
+ },
+ "flameshot": {
+  "repo": "flameshot-org/flameshot",
+  "ref": "v15.0.0",
+  "dir": "data/translations",
+  "source": ""
+ },
+ "musescore": {
+  "repo": "musescore/MuseScore",
+  "ref": "v4.7.8",
+  "dir": "share/locale",
+  "source": "musescore_en.ts"
+ },
+ "mumble": {
+  "repo": "mumble-voip/mumble",
+  "ref": "v1.5.939",
+  "dir": "src/mumble",
+  "source": "mumble_en.ts"
+ },
+ "shotcut": {
+  "repo": "mltframework/shotcut",
+  "ref": "v26.11.15",
+  "dir": "translations",
+  "source": ""
+ },
+ "nextcloud-desktop": {
+  "repo": "nextcloud/desktop",
+  "ref": "v35.0.6",
+  "dir": "translations",
+  "source": "client_en.ts"
+ },
+ "qtox": {
+  "repo": "qTox/qTox",
+  "ref": "v1.17.6",
+  "dir": "translations",
+  "source": ""
+ },
+ "freecad": {
+  "repo": "FreeCAD/FreeCAD",
+  "ref": "26.3",
+  "dir": "src/Gui/Language",
+  "source": "FreeCAD.ts"
+ },
+ "lxqt-panel": {
+  "repo": "lxqt/lxqt-panel",
+  "ref": "2.5.1",
+  "dir": "panel/translations",
+  "source": "lxqt-panel.ts"
+ }
+}

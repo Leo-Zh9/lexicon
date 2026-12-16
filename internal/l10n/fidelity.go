@@ -50,6 +50,7 @@ func CompareDocuments(a, b *Document) []string {
 		return d
 	}
 	for i := range a.Units {
+		a.Units[i].Line, b.Units[i].Line = 0, 0
 		if !reflect.DeepEqual(a.Units[i], b.Units[i]) {
 			d = append(d, fmt.Sprintf("unit %d (%s): %s", i, a.Units[i].Context, unitDiff(&a.Units[i], &b.Units[i])))
 		}

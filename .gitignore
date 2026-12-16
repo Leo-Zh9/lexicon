@@ -10,3 +10,5 @@ worker/.pytest_cache/
 ci-build-*.log
 node_modules/
 release-report.json
+hunts/cache/
+hunts/confirm/.venv/

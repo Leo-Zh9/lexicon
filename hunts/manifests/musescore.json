@@ -1,0 +1,1004 @@
+{
+ "target": "musescore",
+ "repo": "musescore/MuseScore",
+ "ref": "v4.7.8",
+ "dir": "share/locale",
+ "source": "musescore_en.ts",
+ "commit": "f40e076428f6d549a05bb20cba7ac155c449a057",
+ "files": [
+  {
+   "path": "share/locale/instruments_af.ts",
+   "bytes": 1236309,
+   "role": "translation",
+   "sha256": "eae6c84cc805154f05c43d90deb398686402b93b894d865ff9ac6a1c9e9d0967",
+   "cache": "cache/musescore/share/locale/instruments_af.ts"
+  },
+  {
+   "path": "share/locale/instruments_ar.ts",
+   "bytes": 1215994,
+   "role": "translation",
+   "sha256": "aa2be5e188ee0fd8ffaf193de8a19565bc4dc829e8f21aed3e677f17290291db",
+   "cache": "cache/musescore/share/locale/instruments_ar.ts"
+  },
+  {
+   "path": "share/locale/instruments_ar_DZ.ts",
+   "bytes": 1201535,
+   "role": "translation",
+   "sha256": "1067a4fa2fbfd04df220e1e35d732738e0ecebaf5c7b9c6a8cd4db1e6dd7934e",
+   "cache": "cache/musescore/share/locale/instruments_ar_DZ.ts"
+  },
+  {
+   "path": "share/locale/instruments_ar_EG.ts",
+   "bytes": 1214059,
+   "role": "translation",
+   "sha256": "92051d10a99644f3e43d3c8ed23a018aa7bf3d77a7b7c2080fd42ca6b6b13ca4",
+   "cache": "cache/musescore/share/locale/instruments_ar_EG.ts"
+  },
+  {
+   "path": "share/locale/instruments_ar_SD.ts",
+   "bytes": 1216010,
+   "role": "translation",
+   "sha256": "e843317968596e649e943ca5665c7e154c3cf257ee528b19f14f1bd488df0cb4",
+   "cache": "cache/musescore/share/locale/instruments_ar_SD.ts"
+  },
+  {
+   "path": "share/locale/instruments_ast.ts",
+   "bytes": 1242334,
+   "role": "translation",
+   "sha256": "bbba0aa04a9ed05f4d6254cc9dfe538afc45f172f3de69859c972524335a5f36",
+   "cache": "cache/musescore/share/locale/instruments_ast.ts"
+  },
+  {
+   "path": "share/locale/instruments_be.ts",
+   "bytes": 1221682,
+   "role": "translation",
+   "sha256": "42e6e1b34c2642757a35aa3c7385a9b6e7b7dd3d7cff09236b0b2b8e5b52190f",
+   "cache": "cache/musescore/share/locale/instruments_be.ts"
+  },
+  {
+   "path": "share/locale/instruments_bg.ts",
+   "bytes": 1203574,
+   "role": "translation",
+   "sha256": "16f494d7b3622e302f31dbef59793fc76a2b7445bca9b0b2a0b50b661354daf2",
+   "cache": "cache/musescore/share/locale/instruments_bg.ts"
+  },
+  {
+   "path": "share/locale/instruments_br.ts",
+   "bytes": 1201554,
+   "role": "translation",
+   "sha256": "00b3261ff6c3cadae3515ab9b91527f5f304d07c65258bd87486360bb2d95a7b",
+   "cache": "cache/musescore/share/locale/instruments_br.ts"
+  },
+  {
+   "path": "share/locale/instruments_ca.ts",
+   "bytes": 1243752,
+   "role": "translation",
+   "sha256": "af20cddc1a410605b6937b9dda32573fdbde6c8e5795115fb706111f3d5bc446",
+   "cache": "cache/musescore/share/locale/instruments_ca.ts"
+  },
+  {
+   "path": "share/locale/instruments_ca@valencia.ts",
+   "bytes": 1212121,
+   "role": "translation",
+   "sha256": "46b847c66aa0a3399a6cdfcedc6067ad1e5f6fd8894474124d1e2e2cb4552bde",
+   "cache": "cache/musescore/share/locale/instruments_ca@valencia.ts"
+  },
+  {
+   "path": "share/locale/instruments_cs.ts",
+   "bytes": 1249451,
+   "role": "translation",
+   "sha256": "770152cacb7278ab086965d483b74bc499fe51bc5eb353eda3e34b9426e6aaea",
+   "cache": "cache/musescore/share/locale/instruments_cs.ts"
+  },
+  {
+   "path": "share/locale/instruments_cy.ts",
+   "bytes": 1202753,
+   "role": "translation",
+   "sha256": "45030617ab3bc1d68d5629eac9c1093feab1a4b4f40d9e730c8cf719bdd1f6a3",
+   "cache": "cache/musescore/share/locale/instruments_cy.ts"
+  },
+  {
+   "path": "share/locale/instruments_da.ts",
+   "bytes": 1240183,
+   "role": "translation",
+   "sha256": "691996b90dfaa6f87203bf732b95bfe7c68528421fb5a2679118c2eb9789e068",
+   "cache": "cache/musescore/share/locale/instruments_da.ts"
+  },
+  {
+   "path": "share/locale/instruments_de.ts",
+   "bytes": 1245360,
+   "role": "translation",
+   "sha256": "ba98c830fdd0d0bcb7230ff9a657b29cd969b41a79711b263f95af3d861ab8b9",
+   "cache": "cache/musescore/share/locale/instruments_de.ts"
+  },
+  {
+   "path": "share/locale/instruments_el.ts",
+   "bytes": 1225922,
+   "role": "translation",
+   "sha256": "f8560bde72c780324d801067eb6ff92183cb5f1dd8188a619a5a7d102a3ed868",
+   "cache": "cache/musescore/share/locale/instruments_el.ts"
+  },
+  {
+   "path": "share/locale/instruments_en.ts",
+   "bytes": 1298724,
+   "role": "translation",
+   "sha256": "9d1c3bea3ce66cac7537f05cc5553cf55bd7f69de8e2f0d3e4ffc7a28718879e",
+   "cache": "cache/musescore/share/locale/instruments_en.ts"
+  },
+  {
+   "path": "share/locale/instruments_en_GB.ts",
+   "bytes": 1241632,
+   "role": "translation",
+   "sha256": "9f704c8a4661d8acbd26226c038798955db060ac4d094071d7ed1ba488d99477",
+   "cache": "cache/musescore/share/locale/instruments_en_GB.ts"
+  },
+  {
+   "path": "share/locale/instruments_en_US.ts",
+   "bytes": 1241610,
+   "role": "translation",
+   "sha256": "1d053c1cb18e67fd8a8b04225f29f9d2c9a9eed02710cb8fc61eb7ab5ed5a1ad",
+   "cache": "cache/musescore/share/locale/instruments_en_US.ts"
+  },
+  {
+   "path": "share/locale/instruments_eo.ts",
+   "bytes": 1229237,
+   "role": "translation",
+   "sha256": "f76a3e7b3ded0e9233fd5d6f16d98151ff8edfda472a1a5165eb071354386121",
+   "cache": "cache/musescore/share/locale/instruments_eo.ts"
+  },
+  {
+   "path": "share/locale/instruments_es.ts",
+   "bytes": 1250369,
+   "role": "translation",
+   "sha256": "e6fdc285c23d838d4b1f716e031aa0e0ff4f4ef710add2038e4c54c2c660c53d",
+   "cache": "cache/musescore/share/locale/instruments_es.ts"
+  },
+  {
+   "path": "share/locale/instruments_et.ts",
+   "bytes": 1210913,
+   "role": "translation",
+   "sha256": "393987c6865a0c6ca278eb6aa6a4daf259d4b96a84c4ebd400e6feacb1b29131",
+   "cache": "cache/musescore/share/locale/instruments_et.ts"
+  },
+  {
+   "path": "share/locale/instruments_eu.ts",
+   "bytes": 1212384,
+   "role": "translation",
+   "sha256": "ea306a0fa3a573adde35fdd767bfa3de25ea98a3ac9835a5d324c87f372304ed",
+   "cache": "cache/musescore/share/locale/instruments_eu.ts"
+  },
+  {
+   "path": "share/locale/instruments_fa.ts",
+   "bytes": 1224288,
+   "role": "translation",
+   "sha256": "ec8d695a5b1e00c45e742869edc3bab79a4d840048c87f9db7862660b6be6d0a",
+   "cache": "cache/musescore/share/locale/instruments_fa.ts"
+  },
+  {
+   "path": "share/locale/instruments_fi.ts",
+   "bytes": 1247810,
+   "role": "translation",
+   "sha256": "94ef426d02b67cb5e6183e85077f2f331ffcfb79bb9feaf3115c0563b4efd324",
+   "cache": "cache/musescore/share/locale/instruments_fi.ts"
+  },
+  {
+   "path": "share/locale/instruments_fil.ts",
+   "bytes": 1203094,
+   "role": "translation",
+   "sha256": "3ee09af004e89640ad91ddd594d95e640a38bd2e216a022f2af73b9da80ffcdd",
+   "cache": "cache/musescore/share/locale/instruments_fil.ts"
+  },
+  {
+   "path": "share/locale/instruments_fo.ts",
+   "bytes": 1233047,
+   "role": "translation",
+   "sha256": "6dcda4a0f36689cd18582b76b3dc1f5ae662df052b12f0f5ceb5135c0867e352",
+   "cache": "cache/musescore/share/locale/instruments_fo.ts"
+  },
+  {
+   "path": "share/locale/instruments_fr.ts",
+   "bytes": 1252968,
+   "role": "translation",
+   "sha256": "932d16cd70eaf9af296ff1893db2b94c84904100632e10c0a4a208cc75a6cd8c",
+   "cache": "cache/musescore/share/locale/instruments_fr.ts"
+  },
+  {
+   "path": "share/locale/instruments_ga.ts",
+   "bytes": 1211837,
+   "role": "translation",
+   "sha256": "c8d059f52efae7328971960519a96751fcebcacccb2ce2beae330f63d2679bd3",
+   "cache": "cache/musescore/share/locale/instruments_ga.ts"
+  },
+  {
+   "path": "share/locale/instruments_gd.ts",
+   "bytes": 1212073,
+   "role": "translation",
+   "sha256": "1e034666fc23abc028c53ed0d6042d396439e0c1908a8654fec454765b084d9d",
+   "cache": "cache/musescore/share/locale/instruments_gd.ts"
+  },
+  {
+   "path": "share/locale/instruments_gl.ts",
+   "bytes": 1212825,
+   "role": "translation",
+   "sha256": "76b8c0026753c3f303211eb503ac4773fd422bbdd8d2c329444e33d4c026a0ec",
+   "cache": "cache/musescore/share/locale/instruments_gl.ts"
+  },
+  {
+   "path": "share/locale/instruments_he.ts",
+   "bytes": 1238463,
+   "role": "translation",
+   "sha256": "8458504e92bc72586349f2d8b3ae18fba9d4a8e84cf1b9f63ffde8ce64149fc2",
+   "cache": "cache/musescore/share/locale/instruments_he.ts"
+  },
+  {
+   "path": "share/locale/instruments_hi_IN.ts",
+   "bytes": 1201473,
+   "role": "translation",
+   "sha256": "f5f7fe0ff3178f748cec1f2d88094dd1d08f124f4cd0aa0ee727f7f6db89c7aa",
+   "cache": "cache/musescore/share/locale/instruments_hi_IN.ts"
+  },
+  {
+   "path": "share/locale/instruments_hr.ts",
+   "bytes": 1227642,
+   "role": "translation",
+   "sha256": "fb789e6dde4cd5b1317d02653d26d7ecbfc48e8311c12baecd26f362b90740b4",
+   "cache": "cache/musescore/share/locale/instruments_hr.ts"
+  },
+  {
+   "path": "share/locale/instruments_hu.ts",
+   "bytes": 1239721,
+   "role": "translation",
+   "sha256": "9b12038c3ca36ab5cedf85afd70767eff83e13be19e00a5210796706f33b9dc0",
+   "cache": "cache/musescore/share/locale/instruments_hu.ts"
+  },
+  {
+   "path": "share/locale/instruments_hy.ts",
+   "bytes": 1217278,
+   "role": "translation",
+   "sha256": "7cfa4c8d8b79e046333287bec61a8d9f5d3ac157bc9d4cb3392ea51cabcd8d7f",
+   "cache": "cache/musescore/share/locale/instruments_hy.ts"
+  },
+  {
+   "path": "share/locale/instruments_id.ts",
+   "bytes": 1202057,
+   "role": "translation",
+   "sha256": "a03d2b5428beb687169d356040fc434652425f7ca612c6d0eb9416a3f36ea342",
+   "cache": "cache/musescore/share/locale/instruments_id.ts"
+  },
+  {
+   "path": "share/locale/instruments_ig.ts",
+   "bytes": 1201532,
+   "role": "translation",
+   "sha256": "340e1279bf9804f0ea434cef146219ed6c3d44e13aba67178b55035a35f87d70",
+   "cache": "cache/musescore/share/locale/instruments_ig.ts"
+  },
+  {
+   "path": "share/locale/instruments_it.ts",
+   "bytes": 1242524,
+   "role": "translation",
+   "sha256": "b833dcac1fc11d319087e94d4b7c4201c4fe11b0ff4686d410c2bde4b321e18e",
+   "cache": "cache/musescore/share/locale/instruments_it.ts"
+  },
+  {
+   "path": "share/locale/instruments_ja.ts",
+   "bytes": 1258151,
+   "role": "translation",
+   "sha256": "aeb3a34082a031e981bc86244016d0fac80286131ba62ada768095a67a258446",
+   "cache": "cache/musescore/share/locale/instruments_ja.ts"
+  },
+  {
+   "path": "share/locale/instruments_ka.ts",
+   "bytes": 1222711,
+   "role": "translation",
+   "sha256": "e01dfe41902a39a0c2ef156df963b1e7614684f21115d74391c2370649ca70c1",
+   "cache": "cache/musescore/share/locale/instruments_ka.ts"
+  },
+  {
+   "path": "share/locale/instruments_kab.ts",
+   "bytes": 1201533,
+   "role": "translation",
+   "sha256": "8974111546551e5b7fe05dc823b1976ec6ed143ba62634c0d6f2879b624f3d3f",
+   "cache": "cache/musescore/share/locale/instruments_kab.ts"
+  },
+  {
+   "path": "share/locale/instruments_ko.ts",
+   "bytes": 1254236,
+   "role": "translation",
+   "sha256": "e077b5379509dd3f78313b0a015c785177dcaf5491f5b5d8425310cc9f78e066",
+   "cache": "cache/musescore/share/locale/instruments_ko.ts"
+  },
+  {
+   "path": "share/locale/instruments_lt.ts",
+   "bytes": 1216409,
+   "role": "translation",
+   "sha256": "b72dde1bf4d8c08db22498712834049dbebcf72fa2ba0ad81bd53328b2fffd8c",
+   "cache": "cache/musescore/share/locale/instruments_lt.ts"
+  },
+  {
+   "path": "share/locale/instruments_lv.ts",
+   "bytes": 1205405,
+   "role": "translation",
+   "sha256": "8514af47d1ad6a444708fb0b881497f76e1c2ec9647ce15e5383e10a30ead0f8",
+   "cache": "cache/musescore/share/locale/instruments_lv.ts"
+  },
+  {
+   "path": "share/locale/instruments_ml.ts",
+   "bytes": 1201298,
+   "role": "translation",
+   "sha256": "9c4ad1d4bc90c89fe34dba20a334d76df51fdc1a612106c3a9c2deb409d57879",
+   "cache": "cache/musescore/share/locale/instruments_ml.ts"
+  },
+  {
+   "path": "share/locale/instruments_mn_MN.ts",
+   "bytes": 1201829,
+   "role": "translation",
+   "sha256": "2906c955cdbb4696e387fc1037f330cc694f15b03ae0f4ac78194b514d8ad984",
+   "cache": "cache/musescore/share/locale/instruments_mn_MN.ts"
+  },
+  {
+   "path": "share/locale/instruments_mt.ts",
+   "bytes": 1208466,
+   "role": "translation",
+   "sha256": "c1034e6eda1955b78bdb2fbc9de8f4117f26b34ef4e2fc3235361c1adf7288c1",
+   "cache": "cache/musescore/share/locale/instruments_mt.ts"
+  },
+  {
+   "path": "share/locale/instruments_nb.ts",
+   "bytes": 1234578,
+   "role": "translation",
+   "sha256": "8c38c6ccf045a6f0ee1118c5a15988218cf9f4e863ca8aa9a4dc8fb562382fec",
+   "cache": "cache/musescore/share/locale/instruments_nb.ts"
+  },
+  {
+   "path": "share/locale/instruments_nl.ts",
+   "bytes": 1245225,
+   "role": "translation",
+   "sha256": "f9313ceccd94e542fbedb34546c583d3bef135d31b6a72064966a49d65f502c3",
+   "cache": "cache/musescore/share/locale/instruments_nl.ts"
+  },
+  {
+   "path": "share/locale/instruments_nn.ts",
+   "bytes": 1202759,
+   "role": "translation",
+   "sha256": "4cf91a3147d13597f161a08d94357f0a7631b6273eaa4c10b5d053ead7d9a0bf",
+   "cache": "cache/musescore/share/locale/instruments_nn.ts"
+  },
+  {
+   "path": "share/locale/instruments_pl.ts",
+   "bytes": 1244911,
+   "role": "translation",
+   "sha256": "b84e351f1b8e98468127a467a1d58c123dc8d92e6b6ac1cdb7c7b77e36f7cce7",
+   "cache": "cache/musescore/share/locale/instruments_pl.ts"
+  },
+  {
+   "path": "share/locale/instruments_pt.ts",
+   "bytes": 1243778,
+   "role": "translation",
+   "sha256": "d21c436dfdba30499da149b69007866eded1b4fee464589d6fcaaaf426030376",
+   "cache": "cache/musescore/share/locale/instruments_pt.ts"
+  },
+  {
+   "path": "share/locale/instruments_pt_BR.ts",
+   "bytes": 1243813,
+   "role": "translation",
+   "sha256": "f5cfa7e6209c7a18003d77ed73b9161d552020ccf6cddb0bbf502af987cf19cf",
+   "cache": "cache/musescore/share/locale/instruments_pt_BR.ts"
+  },
+  {
+   "path": "share/locale/instruments_ro.ts",
+   "bytes": 1224911,
+   "role": "translation",
+   "sha256": "540dfc22008f6dc97986edcf3d20adaaa90ed9e6a095f6b8f09ca52d1e80a307",
+   "cache": "cache/musescore/share/locale/instruments_ro.ts"
+  },
+  {
+   "path": "share/locale/instruments_ru.ts",
+   "bytes": 1308333,
+   "role": "translation",
+   "sha256": "6342aef0e76d4636e6b79a43bd94ec9a2db6ed2c7dfe78b99583cfc69545f4a5",
+   "cache": "cache/musescore/share/locale/instruments_ru.ts"
+  },
+  {
+   "path": "share/locale/instruments_scn.ts",
+   "bytes": 1201533,
+   "role": "translation",
+   "sha256": "05cbfde0281064738f134616ded56bfae30f4fd1352829c410f29066e674f322",
+   "cache": "cache/musescore/share/locale/instruments_scn.ts"
+  },
+  {
+   "path": "share/locale/instruments_sk.ts",
+   "bytes": 1210082,
+   "role": "translation",
+   "sha256": "2bc2f05541feedf32dd57a0d6ef090685a3ead19ec7f79579df0f3609369eafb",
+   "cache": "cache/musescore/share/locale/instruments_sk.ts"
+  },
+  {
+   "path": "share/locale/instruments_sl.ts",
+   "bytes": 1240818,
+   "role": "translation",
+   "sha256": "49e1fec712965babdd2df9c4264239ce7c42152f6df0d190245fb622f3d6c75c",
+   "cache": "cache/musescore/share/locale/instruments_sl.ts"
+  },
+  {
+   "path": "share/locale/instruments_sr.ts",
+   "bytes": 1201884,
+   "role": "translation",
+   "sha256": "802f2b3a6a663d6ba030495dcbf9a25886dcd1d3d48f48562fa2347054330d2b",
+   "cache": "cache/musescore/share/locale/instruments_sr.ts"
+  },
+  {
+   "path": "share/locale/instruments_sr_RS.ts",
+   "bytes": 1220685,
+   "role": "translation",
+   "sha256": "ede8922e76d336e14caa689a07405b4a9427cc15779b33ecbb83ea2fe3aa801a",
+   "cache": "cache/musescore/share/locale/instruments_sr_RS.ts"
+  },
+  {
+   "path": "share/locale/instruments_sv.ts",
+   "bytes": 1239863,
+   "role": "translation",
+   "sha256": "9505866b5ccf42a21029892e52b813812d4328bb5a16ba2411363dbb195ba974",
+   "cache": "cache/musescore/share/locale/instruments_sv.ts"
+  },
+  {
+   "path": "share/locale/instruments_sv_SE.ts",
+   "bytes": 1239713,
+   "role": "translation",
+   "sha256": "274f5693c192ad78298f581cf8b503e3db36a15e7bf308716e01d61503b34fc7",
+   "cache": "cache/musescore/share/locale/instruments_sv_SE.ts"
+  },
+  {
+   "path": "share/locale/instruments_th.ts",
+   "bytes": 1203183,
+   "role": "translation",
+   "sha256": "2fdef767068a73e377a090745f056930a86956b792adf89270033c406baf90ef",
+   "cache": "cache/musescore/share/locale/instruments_th.ts"
+  },
+  {
+   "path": "share/locale/instruments_tr.ts",
+   "bytes": 1246105,
+   "role": "translation",
+   "sha256": "28235477ea52ce7805f1879df3c6054826a8394f4b04452331f1efbc4b6958a2",
+   "cache": "cache/musescore/share/locale/instruments_tr.ts"
+  },
+  {
+   "path": "share/locale/instruments_uk.ts",
+   "bytes": 1225841,
+   "role": "translation",
+   "sha256": "526fa19ed6b0fa235ae1c48eecc67f823f5f450aeea3cccff1dd879261bcc3c3",
+   "cache": "cache/musescore/share/locale/instruments_uk.ts"
+  },
+  {
+   "path": "share/locale/instruments_uz@Latn.ts",
+   "bytes": 1201281,
+   "role": "translation",
+   "sha256": "39f8e75c0d8b35aad2069c773fa8099ac4b3dc46bb15399ba979a881d22b51cf",
+   "cache": "cache/musescore/share/locale/instruments_uz@Latn.ts"
+  },
+  {
+   "path": "share/locale/instruments_vi.ts",
+   "bytes": 1212368,
+   "role": "translation",
+   "sha256": "389e096d72c4608a6022f5843f2bb4c511027cda6b4700d70e770058f139cb1f",
+   "cache": "cache/musescore/share/locale/instruments_vi.ts"
+  },
+  {
+   "path": "share/locale/instruments_zh_CN.ts",
+   "bytes": 1240608,
+   "role": "translation",
+   "sha256": "d2f73101316b350bf8ce6e48840d19fe82e90692f566b9bfc7ea80c4f86e0b8d",
+   "cache": "cache/musescore/share/locale/instruments_zh_CN.ts"
+  },
+  {
+   "path": "share/locale/instruments_zh_HK.ts",
+   "bytes": 1234316,
+   "role": "translation",
+   "sha256": "13f5dd58652885e820fa27fa690a9ddeeb4303b154afeb6a2fb2867a5d2220f6",
+   "cache": "cache/musescore/share/locale/instruments_zh_HK.ts"
+  },
+  {
+   "path": "share/locale/instruments_zh_TW.ts",
+   "bytes": 1235437,
+   "role": "translation",
+   "sha256": "ad32fff31c19f07af55e5eb7cf36058b646b13fcf7a089d7f49503a0e541ca8a",
+   "cache": "cache/musescore/share/locale/instruments_zh_TW.ts"
+  },
+  {
+   "path": "share/locale/musescore_af.ts",
+   "bytes": 1902050,
+   "role": "translation",
+   "sha256": "b7f728179ff8d6264538a8db6ff44249982cb5ae55d2f8e9265d26c7a234a755",
+   "cache": "cache/musescore/share/locale/musescore_af.ts"
+  },
+  {
+   "path": "share/locale/musescore_ar.ts",
+   "bytes": 1869125,
+   "role": "translation",
+   "sha256": "68538e225ef4c5cc9fddda78072444555b8321d6719e9dd41c912d4eb1e493ab",
+   "cache": "cache/musescore/share/locale/musescore_ar.ts"
+  },
+  {
+   "path": "share/locale/musescore_ar_DZ.ts",
+   "bytes": 1861526,
+   "role": "translation",
+   "sha256": "64e8691fc97d71fcb4bdbdbaadc24cf4f61cbf5c931a2c3d686639ab59aa273b",
+   "cache": "cache/musescore/share/locale/musescore_ar_DZ.ts"
+  },
+  {
+   "path": "share/locale/musescore_ar_EG.ts",
+   "bytes": 1868308,
+   "role": "translation",
+   "sha256": "943759abe894f08fc599146ee3d4bd101a48eed67ab709c7f600f14e10778e5a",
+   "cache": "cache/musescore/share/locale/musescore_ar_EG.ts"
+  },
+  {
+   "path": "share/locale/musescore_ar_SD.ts",
+   "bytes": 1863581,
+   "role": "translation",
+   "sha256": "0c9ab12a2ee9cb1fcf1bf7ae890a541ec9734b945f199f196686a7303a75ec30",
+   "cache": "cache/musescore/share/locale/musescore_ar_SD.ts"
+  },
+  {
+   "path": "share/locale/musescore_ast.ts",
+   "bytes": 1944879,
+   "role": "translation",
+   "sha256": "2058f251042cd1fc1bc87fb283ba1ed33696b53a9f054ee3cfa249b9affd873d",
+   "cache": "cache/musescore/share/locale/musescore_ast.ts"
+  },
+  {
+   "path": "share/locale/musescore_be.ts",
+   "bytes": 1895610,
+   "role": "translation",
+   "sha256": "bbd6164459e2989eb0963a241c49e7c3e8320d143dba999b7d8efdb745d4c77b",
+   "cache": "cache/musescore/share/locale/musescore_be.ts"
+  },
+  {
+   "path": "share/locale/musescore_bg.ts",
+   "bytes": 1850094,
+   "role": "translation",
+   "sha256": "52f278c53fcd00d82e3d0e0c8b539b25d20b0cf532eb8190cea6ed990c298b9d",
+   "cache": "cache/musescore/share/locale/musescore_bg.ts"
+  },
+  {
+   "path": "share/locale/musescore_br.ts",
+   "bytes": 1853573,
+   "role": "translation",
+   "sha256": "1f577fba41bfe3b40578edf92a2faf6a5bfad9e73ca8cc38fe0dc33601091d30",
+   "cache": "cache/musescore/share/locale/musescore_br.ts"
+  },
+  {
+   "path": "share/locale/musescore_ca.ts",
+   "bytes": 1965238,
+   "role": "translation",
+   "sha256": "553e936a797125f9e229ae3389fe6f61a0d2015978a6f0f10b03c5f8b59b393b",
+   "cache": "cache/musescore/share/locale/musescore_ca.ts"
+  },
+  {
+   "path": "share/locale/musescore_ca@valencia.ts",
+   "bytes": 1920726,
+   "role": "translation",
+   "sha256": "7f89a03d7941b736115cfa5d418a3d7715a77cb044afe12673a2eed46b253ab5",
+   "cache": "cache/musescore/share/locale/musescore_ca@valencia.ts"
+  },
+  {
+   "path": "share/locale/musescore_cs.ts",
+   "bytes": 1997489,
+   "role": "translation",
+   "sha256": "30273e2e01a3831738292dd17466931de67b2375ea966624bc63faa7e7d39734",
+   "cache": "cache/musescore/share/locale/musescore_cs.ts"
+  },
+  {
+   "path": "share/locale/musescore_cy.ts",
+   "bytes": 1855367,
+   "role": "translation",
+   "sha256": "08be0d5cc73875a725a070168b8748d11c0f093328ba4bbcdbbde32b488de2b0",
+   "cache": "cache/musescore/share/locale/musescore_cy.ts"
+  },
+  {
+   "path": "share/locale/musescore_da.ts",
+   "bytes": 1945182,
+   "role": "translation",
+   "sha256": "d9a12c9d51485865750095b33ed9ea257eb3b20cafdad25e2003b332e248e006",
+   "cache": "cache/musescore/share/locale/musescore_da.ts"
+  },
+  {
+   "path": "share/locale/musescore_de.ts",
+   "bytes": 1970904,
+   "role": "translation",
+   "sha256": "d14847b499be41e10af319496144a6babc1fef5b9e5f7edf6abed269d250f292",
+   "cache": "cache/musescore/share/locale/musescore_de.ts"
+  },
+  {
+   "path": "share/locale/musescore_el.ts",
+   "bytes": 1896434,
+   "role": "translation",
+   "sha256": "266299dfd2977e4e1da41db5286c7e32c1bf0a01bda87cd705b3e0ce30d472e4",
+   "cache": "cache/musescore/share/locale/musescore_el.ts"
+  },
+  {
+   "path": "share/locale/musescore_en.ts",
+   "bytes": 2082593,
+   "role": "source",
+   "sha256": "1015b937b5a7d5f8b2470c259ad1f64ad15cd9271dd912e58b1b55d147c352fb",
+   "cache": "cache/musescore/share/locale/musescore_en.ts"
+  },
+  {
+   "path": "share/locale/musescore_en_GB.ts",
+   "bytes": 1936602,
+   "role": "translation",
+   "sha256": "9e870b81901cbc943fbce21fa1e9a31999f50c25312d857f99afc406608be8a6",
+   "cache": "cache/musescore/share/locale/musescore_en_GB.ts"
+  },
+  {
+   "path": "share/locale/musescore_en_US.ts",
+   "bytes": 1936493,
+   "role": "translation",
+   "sha256": "f17c95ca63ca435c004574c30c054162a6b65642bfee82f1f3f88e5308608b18",
+   "cache": "cache/musescore/share/locale/musescore_en_US.ts"
+  },
+  {
+   "path": "share/locale/musescore_eo.ts",
+   "bytes": 1854510,
+   "role": "translation",
+   "sha256": "abbd0472e991980226663852f08151096c45865d5de888c1ce5a8c9d22708392",
+   "cache": "cache/musescore/share/locale/musescore_eo.ts"
+  },
+  {
+   "path": "share/locale/musescore_es.ts",
+   "bytes": 1999156,
+   "role": "translation",
+   "sha256": "77bd802da96da4d0d0335930d9e79bd3b6da669fb5139c99ac5a242da2091929",
+   "cache": "cache/musescore/share/locale/musescore_es.ts"
+  },
+  {
+   "path": "share/locale/musescore_et.ts",
+   "bytes": 1861968,
+   "role": "translation",
+   "sha256": "5079d63d27b15ebfd17ccdc9facd453a744f90bbabcefcf94132249081f61c11",
+   "cache": "cache/musescore/share/locale/musescore_et.ts"
+  },
+  {
+   "path": "share/locale/musescore_eu.ts",
+   "bytes": 1870161,
+   "role": "translation",
+   "sha256": "0363d8ad091500b45ed932afd1522bf1ad991acf6885b850aa943d73057f5da2",
+   "cache": "cache/musescore/share/locale/musescore_eu.ts"
+  },
+  {
+   "path": "share/locale/musescore_fa.ts",
+   "bytes": 1835296,
+   "role": "translation",
+   "sha256": "cc381b1ab99f71e617ed34a8624bd37a62e029b022905e05d8ad894b995793a6",
+   "cache": "cache/musescore/share/locale/musescore_fa.ts"
+  },
+  {
+   "path": "share/locale/musescore_fi.ts",
+   "bytes": 1963397,
+   "role": "translation",
+   "sha256": "96b9abcfccd3ba4fc26e05641eda0c1b72f73ef5d27f8bc6388fad30ea68d836",
+   "cache": "cache/musescore/share/locale/musescore_fi.ts"
+  },
+  {
+   "path": "share/locale/musescore_fil.ts",
+   "bytes": 1842011,
+   "role": "translation",
+   "sha256": "17d091c66f2e7d0534f902e9d5e930fa5dc1ec24c851401c07eadb701e715e98",
+   "cache": "cache/musescore/share/locale/musescore_fil.ts"
+  },
+  {
+   "path": "share/locale/musescore_fo.ts",
+   "bytes": 1915292,
+   "role": "translation",
+   "sha256": "74f0f4469a7d1b9a3d68e21944b8c5b5ebe5c657bd664fba8a95ca26ac2e15ce",
+   "cache": "cache/musescore/share/locale/musescore_fo.ts"
+  },
+  {
+   "path": "share/locale/musescore_fr.ts",
+   "bytes": 2010642,
+   "role": "translation",
+   "sha256": "ffaabfc6ea0f869fa16f3d499fd46eeddedec0d8568a730fd1055b05fbb8ecf0",
+   "cache": "cache/musescore/share/locale/musescore_fr.ts"
+  },
+  {
+   "path": "share/locale/musescore_ga.ts",
+   "bytes": 1858931,
+   "role": "translation",
+   "sha256": "4cdf5f0059220272ebe36fde30fa650edf2ce31c3712db28d9a4d6d7d6eb1aab",
+   "cache": "cache/musescore/share/locale/musescore_ga.ts"
+  },
+  {
+   "path": "share/locale/musescore_gd.ts",
+   "bytes": 1867892,
+   "role": "translation",
+   "sha256": "aece1bed25650b9838b72a6a2a1430f626d17df09c9bb189b35755478f58bc56",
+   "cache": "cache/musescore/share/locale/musescore_gd.ts"
+  },
+  {
+   "path": "share/locale/musescore_gl.ts",
+   "bytes": 1898270,
+   "role": "translation",
+   "sha256": "7a437389f812b74ea4b062a0f61da1cad7f5ae2a58228421bb26fdd8eb503696",
+   "cache": "cache/musescore/share/locale/musescore_gl.ts"
+  },
+  {
+   "path": "share/locale/musescore_he.ts",
+   "bytes": 1964357,
+   "role": "translation",
+   "sha256": "3848323a1966483a5bf24c810e566e80349d95b03b7dd1bb296f72b4e08ac746",
+   "cache": "cache/musescore/share/locale/musescore_he.ts"
+  },
+  {
+   "path": "share/locale/musescore_hi_IN.ts",
+   "bytes": 1828208,
+   "role": "translation",
+   "sha256": "a4c03e79e8e0a3276286ef040eda583c69550d29ff18fe083c0858396c3c1856",
+   "cache": "cache/musescore/share/locale/musescore_hi_IN.ts"
+  },
+  {
+   "path": "share/locale/musescore_hr.ts",
+   "bytes": 1909636,
+   "role": "translation",
+   "sha256": "4b4a6203b2fd9617abacbde26a3f7bb6044748a664079f76d624e80431e086cb",
+   "cache": "cache/musescore/share/locale/musescore_hr.ts"
+  },
+  {
+   "path": "share/locale/musescore_hu.ts",
+   "bytes": 1924988,
+   "role": "translation",
+   "sha256": "a8c986fcfb128f5596c82815771b8383056f88a7ae1a90140938f7bc757e7031",
+   "cache": "cache/musescore/share/locale/musescore_hu.ts"
+  },
+  {
+   "path": "share/locale/musescore_hy.ts",
+   "bytes": 1859058,
+   "role": "translation",
+   "sha256": "d151add1c4adf2a47e0f266dfe94238ebd13f0fee5025895cdc286e4e31cd36b",
+   "cache": "cache/musescore/share/locale/musescore_hy.ts"
+  },
+  {
+   "path": "share/locale/musescore_id.ts",
+   "bytes": 1859830,
+   "role": "translation",
+   "sha256": "d8bcf9b0e68a9f1a70529635958b5f3ead95bd5b02e910eb6dca6239fcf216ca",
+   "cache": "cache/musescore/share/locale/musescore_id.ts"
+  },
+  {
+   "path": "share/locale/musescore_ig.ts",
+   "bytes": 1818404,
+   "role": "translation",
+   "sha256": "d8c87c6ca074648ec6a59f51120f1b455ded476e5be0c5a73eed04404e814a1c",
+   "cache": "cache/musescore/share/locale/musescore_ig.ts"
+  },
+  {
+   "path": "share/locale/musescore_it.ts",
+   "bytes": 1979080,
+   "role": "translation",
+   "sha256": "1113948e91a8c3c0ba855bb0a259abe1afb2b1630f643f8151ceb87863661ed0",
+   "cache": "cache/musescore/share/locale/musescore_it.ts"
+  },
+  {
+   "path": "share/locale/musescore_ja.ts",
+   "bytes": 1974583,
+   "role": "translation",
+   "sha256": "f59fb8f2cf0cc4de4e7da0b4d6bb4c5513da5305ebadf552fed8c9a05d301c93",
+   "cache": "cache/musescore/share/locale/musescore_ja.ts"
+  },
+  {
+   "path": "share/locale/musescore_ka.ts",
+   "bytes": 2141102,
+   "role": "translation",
+   "sha256": "f524d645dea76359da77a04d7b56e8906e0d4d4b69259760cfc786fa6cc7dd75",
+   "cache": "cache/musescore/share/locale/musescore_ka.ts"
+  },
+  {
+   "path": "share/locale/musescore_kab.ts",
+   "bytes": 1826976,
+   "role": "translation",
+   "sha256": "155c58f4ee27b87d0f400456db26d17cc698128d8d5cbb0fa410efad2a43ab03",
+   "cache": "cache/musescore/share/locale/musescore_kab.ts"
+  },
+  {
+   "path": "share/locale/musescore_ko.ts",
+   "bytes": 1948780,
+   "role": "translation",
+   "sha256": "8c7d94a5843b710f54a9da4c68565a005a2c87594a3bccdddc8990dead6ffcda",
+   "cache": "cache/musescore/share/locale/musescore_ko.ts"
+  },
+  {
+   "path": "share/locale/musescore_lt.ts",
+   "bytes": 1905346,
+   "role": "translation",
+   "sha256": "ef0958c65ad6bf972b2856fc55bfeae00a37a79ca1d0427d427f2e1d600d73e7",
+   "cache": "cache/musescore/share/locale/musescore_lt.ts"
+  },
+  {
+   "path": "share/locale/musescore_lv.ts",
+   "bytes": 1839988,
+   "role": "translation",
+   "sha256": "6ff17cf5ec3002654e27d8406ceff8cb31fcacfc42dc6561fdb0baea6fdc1509",
+   "cache": "cache/musescore/share/locale/musescore_lv.ts"
+  },
+  {
+   "path": "share/locale/musescore_ml.ts",
+   "bytes": 1842738,
+   "role": "translation",
+   "sha256": "f3ba97336f3a6bcaf772ba337b310bb7255e34944aaf3afd7c9e103173f3593c",
+   "cache": "cache/musescore/share/locale/musescore_ml.ts"
+  },
+  {
+   "path": "share/locale/musescore_mn_MN.ts",
+   "bytes": 1831603,
+   "role": "translation",
+   "sha256": "c9129cc192eff4e440fc650669c5765ace005389abd692bc653f9eb95f13050e",
+   "cache": "cache/musescore/share/locale/musescore_mn_MN.ts"
+  },
+  {
+   "path": "share/locale/musescore_mt.ts",
+   "bytes": 1867075,
+   "role": "translation",
+   "sha256": "3e4e958aa60548c3b0cd081a4f6603fbd60943c225efcb8738e3a2f3ea6e83d0",
+   "cache": "cache/musescore/share/locale/musescore_mt.ts"
+  },
+  {
+   "path": "share/locale/musescore_nb.ts",
+   "bytes": 1922177,
+   "role": "translation",
+   "sha256": "4953d76744ad3b83b18ac9ba13e4ea1c2777bd8c05be00e433bddfb647f1b6c6",
+   "cache": "cache/musescore/share/locale/musescore_nb.ts"
+  },
+  {
+   "path": "share/locale/musescore_nl.ts",
+   "bytes": 1965597,
+   "role": "translation",
+   "sha256": "03fbf1bd01d35d6b536c74c3d305a81e02460165032d831b7d03bcf2042dbf15",
+   "cache": "cache/musescore/share/locale/musescore_nl.ts"
+  },
+  {
+   "path": "share/locale/musescore_nn.ts",
+   "bytes": 1840035,
+   "role": "translation",
+   "sha256": "926b1d530f336bbd7780cbf9e335870e6eef99d5bf742ece434196577ced45c9",
+   "cache": "cache/musescore/share/locale/musescore_nn.ts"
+  },
+  {
+   "path": "share/locale/musescore_pl.ts",
+   "bytes": 1995027,
+   "role": "translation",
+   "sha256": "37203174daee29d5f7ed6e3c1789bb1850822769b6aa50f3d387177f68d1f6b4",
+   "cache": "cache/musescore/share/locale/musescore_pl.ts"
+  },
+  {
+   "path": "share/locale/musescore_pt.ts",
+   "bytes": 1939711,
+   "role": "translation",
+   "sha256": "0cfeede153a1cb4fb9d8ba61c46bd79be7b86a606fc18ff191228c4ae0d41507",
+   "cache": "cache/musescore/share/locale/musescore_pt.ts"
+  },
+  {
+   "path": "share/locale/musescore_pt_BR.ts",
+   "bytes": 1976922,
+   "role": "translation",
+   "sha256": "38e190fff7f75b506925ee7c315f379cbc7a86077e59e419a640f270ddbaefe2",
+   "cache": "cache/musescore/share/locale/musescore_pt_BR.ts"
+  },
+  {
+   "path": "share/locale/musescore_ro.ts",
+   "bytes": 1984961,
+   "role": "translation",
+   "sha256": "6d57abf5b3d8067cfdca0378cc5df2f54781ed66b9506a94a06a676f623d7e7a",
+   "cache": "cache/musescore/share/locale/musescore_ro.ts"
+  },
+  {
+   "path": "share/locale/musescore_ru.ts",
+   "bytes": 2155318,
+   "role": "translation",
+   "sha256": "bb456e7bffbca8ac1fa2553663391235e5a981aa244c4292fd5534ceff511c55",
+   "cache": "cache/musescore/share/locale/musescore_ru.ts"
+  },
+  {
+   "path": "share/locale/musescore_scn.ts",
+   "bytes": 1826967,
+   "role": "translation",
+   "sha256": "25c0bb8cbfcd9c3de0f7c94e8961677529ddd3b4d5a15379e41b9ff0ea7d7447",
+   "cache": "cache/musescore/share/locale/musescore_scn.ts"
+  },
+  {
+   "path": "share/locale/musescore_sk.ts",
+   "bytes": 1894037,
+   "role": "translation",
+   "sha256": "4f6b1413bde058c6e03b27572835dd0136009e16471f1c7ffd42595f1cd8d7ee",
+   "cache": "cache/musescore/share/locale/musescore_sk.ts"
+  },
+  {
+   "path": "share/locale/musescore_sl.ts",
+   "bytes": 1986961,
+   "role": "translation",
+   "sha256": "e1083741d195ab1d77ca292164bd87c572c18e912f37c4d88c75d6f334070ac0",
+   "cache": "cache/musescore/share/locale/musescore_sl.ts"
+  },
+  {
+   "path": "share/locale/musescore_sr.ts",
+   "bytes": 1839259,
+   "role": "translation",
+   "sha256": "baef75224152c8485aefe683e592dbe3d1b005fa405def64e5dc1266abf0bd41",
+   "cache": "cache/musescore/share/locale/musescore_sr.ts"
+  },
+  {
+   "path": "share/locale/musescore_sr_RS.ts",
+   "bytes": 1856896,
+   "role": "translation",
+   "sha256": "e98f5591f975e77763a5ca6b5758ee27377cd95dab3dca00fcc1e615b0f5d07f",
+   "cache": "cache/musescore/share/locale/musescore_sr_RS.ts"
+  },
+  {
+   "path": "share/locale/musescore_sv.ts",
+   "bytes": 1951055,
+   "role": "translation",
+   "sha256": "d5b728ada86fce2f0f49aa627db7f521ef9ce5e6bdc944181b53f85cacd5a5d4",
+   "cache": "cache/musescore/share/locale/musescore_sv.ts"
+  },
+  {
+   "path": "share/locale/musescore_sv_SE.ts",
+   "bytes": 1952903,
+   "role": "translation",
+   "sha256": "5224e4d20ef75c7896c636761442571f8f423ef99b836c8db226c55a5fd2f1c5",
+   "cache": "cache/musescore/share/locale/musescore_sv_SE.ts"
+  },
+  {
+   "path": "share/locale/musescore_th.ts",
+   "bytes": 1834646,
+   "role": "translation",
+   "sha256": "5db2c18fbd7bec4ca11bf4185fac7710e2091904904785958f97daf00b3b3ac5",
+   "cache": "cache/musescore/share/locale/musescore_th.ts"
+  },
+  {
+   "path": "share/locale/musescore_tr.ts",
+   "bytes": 1967525,
+   "role": "translation",
+   "sha256": "e0b50659056c328b5a7ea56903dfea34072aa2422bf653cfdbbd38e0c5b211e7",
+   "cache": "cache/musescore/share/locale/musescore_tr.ts"
+  },
+  {
+   "path": "share/locale/musescore_uk.ts",
+   "bytes": 1913168,
+   "role": "translation",
+   "sha256": "c07591b8cc5e04eb67df00cb19f1aa6e43d2f2c34b5b056fe432351e3dee6245",
+   "cache": "cache/musescore/share/locale/musescore_uk.ts"
+  },
+  {
+   "path": "share/locale/musescore_uz@Latn.ts",
+   "bytes": 1818341,
+   "role": "translation",
+   "sha256": "aa6eb70f1c72853ab40329783401c2fcb77852663f59ae9d7db6a9fe24a52f8b",
+   "cache": "cache/musescore/share/locale/musescore_uz@Latn.ts"
+  },
+  {
+   "path": "share/locale/musescore_vi.ts",
+   "bytes": 1861772,
+   "role": "translation",
+   "sha256": "ea28dc07a8a177a4437136b814acb80690ffcc096233717af3806bb5d169043a",
+   "cache": "cache/musescore/share/locale/musescore_vi.ts"
+  },
+  {
+   "path": "share/locale/musescore_zh_CN.ts",
+   "bytes": 1916616,
+   "role": "translation",
+   "sha256": "ce7449f44f70d2eb9d17e6b044b2d73cb15c0fda9ff72df68f8c58e600ae76e0",
+   "cache": "cache/musescore/share/locale/musescore_zh_CN.ts"
+  },
+  {
+   "path": "share/locale/musescore_zh_HK.ts",
+   "bytes": 1890248,
+   "role": "translation",
+   "sha256": "07a2889c49f80ad9dcbcec8ebc571ee1636cdd57a5a4d0b78a147b5a4ff30c69",
+   "cache": "cache/musescore/share/locale/musescore_zh_HK.ts"
+  },
+  {
+   "path": "share/locale/musescore_zh_TW.ts",
+   "bytes": 1893994,
+   "role": "translation",
+   "sha256": "9b6ee746b2bf651705de1c30c94dc82a913cceb395f228e67610a73508e5a117",
+   "cache": "cache/musescore/share/locale/musescore_zh_TW.ts"
+  }
+ ]
+}

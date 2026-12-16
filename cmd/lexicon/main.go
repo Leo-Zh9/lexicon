@@ -27,6 +27,8 @@ func main() {
 		os.Exit(load(os.Args[2:]))
 	case "check":
 		os.Exit(check())
+	case "hunt":
+		os.Exit(hunt(os.Args[2:]))
 	case "plural":
 		if len(os.Args) != 3 {
 			usage()
@@ -45,7 +47,8 @@ func usage() {
   lexicon validate [-json] FILE...  check translations in files
   lexicon load [flags]              import dataset releases through the API
   lexicon check < lines.jsonl       validate JSON lines {format, locale, source, numerus, forms}
-  lexicon plural LOCALE             Qt plural form names for a locale`)
+  lexicon plural LOCALE             Qt plural form names for a locale
+  lexicon hunt [-dir hunts]         validate shipped files listed in hunt manifests`)
 	os.Exit(2)
 }
 
@@ -106,7 +109,7 @@ func validateFiles(args []string) int {
 			for _, is := range issues {
 				counts[string(is.Severity)+" "+is.Rule]++
 				if *asJSON {
-					b, _ := json.Marshal(map[string]any{"file": p, "context": u.Context, "id": u.ID, "source": u.Source, "forms": u.Forms, "issue": is})
+					b, _ := json.Marshal(map[string]any{"file": p, "line": u.Line, "context": u.Context, "id": u.ID, "source": u.Source, "comment": u.Comment, "numerus": u.Numerus, "forms": u.Forms, "issue": is})
 					fmt.Println(string(b))
 				}
 				if is.Severity == validate.Error {

@@ -1,0 +1,9 @@
+[project]
+name = "lexicon-hunt-confirm"
+version = "0.1.0"
+description = "Confirms translation defects with Qt's own lrelease and QTranslator"
+requires-python = ">=3.12,<3.13"
+dependencies = ["PySide6-Essentials==6.12.1"]
+
+[tool.uv]
+package = false

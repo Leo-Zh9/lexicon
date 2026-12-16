@@ -1,0 +1,318 @@
+{
+ "target": "qtox",
+ "repo": "qTox/qTox",
+ "ref": "v1.17.6",
+ "dir": "translations",
+ "source": "",
+ "commit": "54345d1085628950af4176e6b4873513db0de4f3",
+ "files": [
+  {
+   "path": "translations/ar.ts",
+   "bytes": 118002,
+   "role": "translation",
+   "sha256": "f76d15eacbaafd74105890c3bb7cd9f81d623c9772a288cf4f42cf0a6f565a23",
+   "cache": "cache/qtox/translations/ar.ts"
+  },
+  {
+   "path": "translations/be.ts",
+   "bytes": 126043,
+   "role": "translation",
+   "sha256": "0303b47ec2d151e85887b5577c58a86d313850a1478ecdbb38221017b1fc4655",
+   "cache": "cache/qtox/translations/be.ts"
+  },
+  {
+   "path": "translations/bg.ts",
+   "bytes": 125092,
+   "role": "translation",
+   "sha256": "9d8029cb0002f054ca8050714d476b67dfd1ae893815e5c4ec5fcaf4203e2614",
+   "cache": "cache/qtox/translations/bg.ts"
+  },
+  {
+   "path": "translations/cs.ts",
+   "bytes": 110764,
+   "role": "translation",
+   "sha256": "11784cf2dbcf4a288d16d78f5920bca3e70449e2bd8b4989e2980fdbe7372a50",
+   "cache": "cache/qtox/translations/cs.ts"
+  },
+  {
+   "path": "translations/da.ts",
+   "bytes": 104223,
+   "role": "translation",
+   "sha256": "f96401aec0f80753ef0c4cc4fdffa3c5fc9eedb6f7267743f7ca0ddcadce092d",
+   "cache": "cache/qtox/translations/da.ts"
+  },
+  {
+   "path": "translations/de.ts",
+   "bytes": 112513,
+   "role": "translation",
+   "sha256": "ada4654904561348497b683dacf8ada32a2815497b2dcd95b374450a8ced8552",
+   "cache": "cache/qtox/translations/de.ts"
+  },
+  {
+   "path": "translations/el.ts",
+   "bytes": 128874,
+   "role": "translation",
+   "sha256": "2d81ca546158f498bdc6f783f822e7bd3dd387bd6b7f6a41860abf57ee3a82b3",
+   "cache": "cache/qtox/translations/el.ts"
+  },
+  {
+   "path": "translations/eo.ts",
+   "bytes": 102183,
+   "role": "translation",
+   "sha256": "ab1ca31571689d8051c486042dad513d61f711fc1da143554abe58c1451ea8e1",
+   "cache": "cache/qtox/translations/eo.ts"
+  },
+  {
+   "path": "translations/es.ts",
+   "bytes": 111348,
+   "role": "translation",
+   "sha256": "f2a453e41e15df365489e71e2180f11fe30992a48fc353b73ce2b8bb6ff2b03d",
+   "cache": "cache/qtox/translations/es.ts"
+  },
+  {
+   "path": "translations/et.ts",
+   "bytes": 109466,
+   "role": "translation",
+   "sha256": "56dc2bc5ddcbd7b27f6c84414633b4ecf90b40f3cba879a8f773c1ce62dc0662",
+   "cache": "cache/qtox/translations/et.ts"
+  },
+  {
+   "path": "translations/fa.ts",
+   "bytes": 124937,
+   "role": "translation",
+   "sha256": "58cc83340b0efdc4ec4fe1892ebe5176988f1e2326e9b41dd210fbb2ebb71fa0",
+   "cache": "cache/qtox/translations/fa.ts"
+  },
+  {
+   "path": "translations/fi.ts",
+   "bytes": 105919,
+   "role": "translation",
+   "sha256": "67b6c887fc4adeeb77220bbab952c01c75aba396cee64f42cd847bf9ef0101ea",
+   "cache": "cache/qtox/translations/fi.ts"
+  },
+  {
+   "path": "translations/fr.ts",
+   "bytes": 114922,
+   "role": "translation",
+   "sha256": "7557e379d7f75d3c2f069a015b4e4b2495f3458a7b07b499f920e6bffe386bd7",
+   "cache": "cache/qtox/translations/fr.ts"
+  },
+  {
+   "path": "translations/he.ts",
+   "bytes": 103904,
+   "role": "translation",
+   "sha256": "138e9fadbebcc445a72c5d04195bed31cb0159952a2dec000e91ce905a465485",
+   "cache": "cache/qtox/translations/he.ts"
+  },
+  {
+   "path": "translations/hr.ts",
+   "bytes": 109975,
+   "role": "translation",
+   "sha256": "14521646a53e6d3c2873cb539aaddf4a77de41d231f1171f98405cd78df79333",
+   "cache": "cache/qtox/translations/hr.ts"
+  },
+  {
+   "path": "translations/hu.ts",
+   "bytes": 110900,
+   "role": "translation",
+   "sha256": "a09f305b14c7dcbe657ccdb9ccaf5966b74b8f818e8b808504108516155fa010",
+   "cache": "cache/qtox/translations/hu.ts"
+  },
+  {
+   "path": "translations/it.ts",
+   "bytes": 111224,
+   "role": "translation",
+   "sha256": "2848bbadba12dcc997bc56beec5501162217fe5649ea42e554c33a0bd4c9d718",
+   "cache": "cache/qtox/translations/it.ts"
+  },
+  {
+   "path": "translations/ja.ts",
+   "bytes": 115057,
+   "role": "translation",
+   "sha256": "6f3992e1cd50be79c8c5a86d657dd04352d529112f8095e9f1e812ba2cbb39b4",
+   "cache": "cache/qtox/translations/ja.ts"
+  },
+  {
+   "path": "translations/jbo.ts",
+   "bytes": 103398,
+   "role": "translation",
+   "sha256": "83ce6bf6c5821fc1338c73a184319b8c3ec6a8c2ca0ab0505bebfdfb2de95b6e",
+   "cache": "cache/qtox/translations/jbo.ts"
+  },
+  {
+   "path": "translations/ko.ts",
+   "bytes": 104610,
+   "role": "translation",
+   "sha256": "b4f6a8ee0e1cbf3115eaa6e856bad8ead206550c0b036c3d702b2e4f9819b88e",
+   "cache": "cache/qtox/translations/ko.ts"
+  },
+  {
+   "path": "translations/lt.ts",
+   "bytes": 112173,
+   "role": "translation",
+   "sha256": "e7c3e794035ca19a3500bc734ef6abb5727210c0be2d6c5714aaef317ba08167",
+   "cache": "cache/qtox/translations/lt.ts"
+  },
+  {
+   "path": "translations/lv.ts",
+   "bytes": 111650,
+   "role": "translation",
+   "sha256": "0351b1f9a74d02aff80a0333aed4d173b2cc1078b4cc0432b15e7c3749de8cfd",
+   "cache": "cache/qtox/translations/lv.ts"
+  },
+  {
+   "path": "translations/mk.ts",
+   "bytes": 124288,
+   "role": "translation",
+   "sha256": "9255e27b5db3ec3a6b358fbd9c49e14d9e5ee8a4ad54ec37b83f6b80a189b0d5",
+   "cache": "cache/qtox/translations/mk.ts"
+  },
+  {
+   "path": "translations/nl.ts",
+   "bytes": 110952,
+   "role": "translation",
+   "sha256": "e122fa6a76aacaef0293aaec21550316a4e923ec23c9bb9aa1e17f7e1c125b96",
+   "cache": "cache/qtox/translations/nl.ts"
+  },
+  {
+   "path": "translations/nl_BE.ts",
+   "bytes": 110761,
+   "role": "translation",
+   "sha256": "04ad16d9f7909b22f939f5f7930f9c7e0081e35f35b052c04ba03fac203357a5",
+   "cache": "cache/qtox/translations/nl_BE.ts"
+  },
+  {
+   "path": "translations/no_nb.ts",
+   "bytes": 109485,
+   "role": "translation",
+   "sha256": "8cc18cca4fd2010fda12e5eb49c154a3ed8fedba2c76792f7dea4600639c955c",
+   "cache": "cache/qtox/translations/no_nb.ts"
+  },
+  {
+   "path": "translations/pl.ts",
+   "bytes": 112854,
+   "role": "translation",
+   "sha256": "cd1d5c7dc03249dbe1917c1064a80d6148cc019a7f380aa63bb330b16457efe3",
+   "cache": "cache/qtox/translations/pl.ts"
+  },
+  {
+   "path": "translations/pr.ts",
+   "bytes": 106121,
+   "role": "translation",
+   "sha256": "1c00b18000a3772f6b1d2409c4e6fd63be4e5d907c7b6f93b8fbdfce8ad24933",
+   "cache": "cache/qtox/translations/pr.ts"
+  },
+  {
+   "path": "translations/pt.ts",
+   "bytes": 112539,
+   "role": "translation",
+   "sha256": "3a27e6e4f6132613cac7cbee54ab1dee0a5b1696eeb525647c609b7a6627ed66",
+   "cache": "cache/qtox/translations/pt.ts"
+  },
+  {
+   "path": "translations/pt_BR.ts",
+   "bytes": 111792,
+   "role": "translation",
+   "sha256": "885d4fcac07ced935c443cda19df9f35bcc4a75cd9bf563f1a9b9b96851b80b9",
+   "cache": "cache/qtox/translations/pt_BR.ts"
+  },
+  {
+   "path": "translations/ro.ts",
+   "bytes": 112665,
+   "role": "translation",
+   "sha256": "1f7206055ef674da4aee265d5e6e519953024929246f4a1220ab7bd302cd4dd4",
+   "cache": "cache/qtox/translations/ro.ts"
+  },
+  {
+   "path": "translations/ru.ts",
+   "bytes": 127675,
+   "role": "translation",
+   "sha256": "e14cbd58521dba0e99936bf72dddebde14ea169a9e6b7ccbf56d18111846d45f",
+   "cache": "cache/qtox/translations/ru.ts"
+  },
+  {
+   "path": "translations/sk.ts",
+   "bytes": 110564,
+   "role": "translation",
+   "sha256": "4f17645f6ccc68aace9272a4d71bce1f6f68746b5cf37a93f3cee8b384d508a5",
+   "cache": "cache/qtox/translations/sk.ts"
+  },
+  {
+   "path": "translations/sl.ts",
+   "bytes": 107936,
+   "role": "translation",
+   "sha256": "14e184945dab708ac0b55e8c921d7e0411a62f73dff6ff8381c2fc8c2f90562c",
+   "cache": "cache/qtox/translations/sl.ts"
+  },
+  {
+   "path": "translations/sr.ts",
+   "bytes": 121536,
+   "role": "translation",
+   "sha256": "aa97b716bd0d0d2cd913648df0f862ffc6aad96203e5ed28998309e9f7b4b499",
+   "cache": "cache/qtox/translations/sr.ts"
+  },
+  {
+   "path": "translations/sr_Latn.ts",
+   "bytes": 109649,
+   "role": "translation",
+   "sha256": "896e8d53791e9e9aa01d1cba9473b52edb9814e2cee50c8521e2fa7191b8cb6d",
+   "cache": "cache/qtox/translations/sr_Latn.ts"
+  },
+  {
+   "path": "translations/sv.ts",
+   "bytes": 109780,
+   "role": "translation",
+   "sha256": "9effb3d64ab50d27a27c8dbedb9d0a4dd296e22868affb6759e278c34026c116",
+   "cache": "cache/qtox/translations/sv.ts"
+  },
+  {
+   "path": "translations/sw.ts",
+   "bytes": 103645,
+   "role": "translation",
+   "sha256": "64f28aaed63a934687dcbf3c4ec094fd99e3dac8230ace238548c9ac1242dd9a",
+   "cache": "cache/qtox/translations/sw.ts"
+  },
+  {
+   "path": "translations/ta.ts",
+   "bytes": 125953,
+   "role": "translation",
+   "sha256": "f7280ad08e571be093e72f1183b91934ab4c196dc64d8f80db09d0b3a133df99",
+   "cache": "cache/qtox/translations/ta.ts"
+  },
+  {
+   "path": "translations/tr.ts",
+   "bytes": 110461,
+   "role": "translation",
+   "sha256": "5438906294b8b401770371e9a8f437ccb9834f0657fd776df92c4deb9a43173f",
+   "cache": "cache/qtox/translations/tr.ts"
+  },
+  {
+   "path": "translations/ug.ts",
+   "bytes": 120085,
+   "role": "translation",
+   "sha256": "1fc1d504b3941645b964a7db2e54ae07f6d20773764b8cfe18fd650b076eee55",
+   "cache": "cache/qtox/translations/ug.ts"
+  },
+  {
+   "path": "translations/uk.ts",
+   "bytes": 125189,
+   "role": "translation",
+   "sha256": "4e78ad4f815f8a9cf919cbf8b40b7210d856b535a95cfdf6878045ec8d577417",
+   "cache": "cache/qtox/translations/uk.ts"
+  },
+  {
+   "path": "translations/zh_CN.ts",
+   "bytes": 106797,
+   "role": "translation",
+   "sha256": "ce3016e9eac5f32eeea1f767e3d3ceeab34d3d2e3ae37ca0fbb6ab6cebb1d653",
+   "cache": "cache/qtox/translations/zh_CN.ts"
+  },
+  {
+   "path": "translations/zh_TW.ts",
+   "bytes": 103368,
+   "role": "translation",
+   "sha256": "c7d363e8ddc832bccfc7784f03767e8c85499314d8d8a7e97f326c699d727e82",
+   "cache": "cache/qtox/translations/zh_TW.ts"
+  }
+ ]
+}

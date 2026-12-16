@@ -248,6 +248,7 @@ func compare(ss *systemStats, source *l10n.Document, orig, exported []byte) {
 // metadata of the source template differs from what a locale file had when
 // the platform that wrote it lagged behind the template.
 func normalize(u l10n.Unit) l10n.Unit {
+	u.Line = 0
 	if u.Numerus && allEmpty(u.Forms) {
 		u.Forms = nil
 	}

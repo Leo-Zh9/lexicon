@@ -1,0 +1,458 @@
+{
+ "target": "nextcloud-desktop",
+ "repo": "nextcloud/desktop",
+ "ref": "v35.0.6",
+ "dir": "translations",
+ "source": "client_en.ts",
+ "commit": "24f5fe9fa587905ce19f46b54b1f6a61615c384c",
+ "files": [
+  {
+   "path": "translations/client_af.ts",
+   "bytes": 197072,
+   "role": "translation",
+   "sha256": "91dd5029432497b81889586258ef9553884dc964659831299b551ff8a7a48415",
+   "cache": "cache/nextcloud-desktop/translations/client_af.ts"
+  },
+  {
+   "path": "translations/client_ar.ts",
+   "bytes": 465228,
+   "role": "translation",
+   "sha256": "d9da95ea27bad405dc65df77d26f693c7d57b276da60273bbde885a1bd04557f",
+   "cache": "cache/nextcloud-desktop/translations/client_ar.ts"
+  },
+  {
+   "path": "translations/client_bg.ts",
+   "bytes": 484145,
+   "role": "translation",
+   "sha256": "d373860005c4d321ec2ba46501a5d1b756aad93ddc9b91ca05dfc6bda4c0569e",
+   "cache": "cache/nextcloud-desktop/translations/client_bg.ts"
+  },
+  {
+   "path": "translations/client_br.ts",
+   "bytes": 386318,
+   "role": "translation",
+   "sha256": "2977ea98afafc4a5b150fbf9ddffe1e1c743a2e1d55ec5117e352d5d0dfa1f8d",
+   "cache": "cache/nextcloud-desktop/translations/client_br.ts"
+  },
+  {
+   "path": "translations/client_ca.ts",
+   "bytes": 441048,
+   "role": "translation",
+   "sha256": "93d29f334226afc2c47fbfe80b3daccadc91f9be8060d042380712073bc640fa",
+   "cache": "cache/nextcloud-desktop/translations/client_ca.ts"
+  },
+  {
+   "path": "translations/client_cs.ts",
+   "bytes": 436502,
+   "role": "translation",
+   "sha256": "ef974484e8942b7f981455c1623418da1ae5e9cd090a2fe2523a6f4e87322a71",
+   "cache": "cache/nextcloud-desktop/translations/client_cs.ts"
+  },
+  {
+   "path": "translations/client_da.ts",
+   "bytes": 426105,
+   "role": "translation",
+   "sha256": "46f4479547883d16056b9934a15872b62db09a9bac4223605abf85859446037b",
+   "cache": "cache/nextcloud-desktop/translations/client_da.ts"
+  },
+  {
+   "path": "translations/client_de.ts",
+   "bytes": 438916,
+   "role": "translation",
+   "sha256": "3282269dcbb80927b831c03be1bf2fdfa02b773c42aba46dd6253fbf8533eee0",
+   "cache": "cache/nextcloud-desktop/translations/client_de.ts"
+  },
+  {
+   "path": "translations/client_el.ts",
+   "bytes": 496743,
+   "role": "translation",
+   "sha256": "e3d552cd67699e7b3446b38f842447a2d62abce9bc27e661022507ca77b9cffa",
+   "cache": "cache/nextcloud-desktop/translations/client_el.ts"
+  },
+  {
+   "path": "translations/client_en.ts",
+   "bytes": 381077,
+   "role": "source",
+   "sha256": "76ea796c603ac654dee61115c87556cc7959b6b2f6830df72e5ef8141ca1e298",
+   "cache": "cache/nextcloud-desktop/translations/client_en.ts"
+  },
+  {
+   "path": "translations/client_en_GB.ts",
+   "bytes": 421173,
+   "role": "translation",
+   "sha256": "ce2b6821ecaa074b94438325b0cf0cca41e18a9a083c72fb889dea0b44b7cd80",
+   "cache": "cache/nextcloud-desktop/translations/client_en_GB.ts"
+  },
+  {
+   "path": "translations/client_eo.ts",
+   "bytes": 379278,
+   "role": "translation",
+   "sha256": "5eb434b334f84b1ecb2e3accafa5553c5e5bbeb73303c577afff3c8c4b506e8f",
+   "cache": "cache/nextcloud-desktop/translations/client_eo.ts"
+  },
+  {
+   "path": "translations/client_es.ts",
+   "bytes": 437479,
+   "role": "translation",
+   "sha256": "7198f2423be2742cf53f41ec4c6938d44839e4dd7bbca44a8b8d2f02a53ab118",
+   "cache": "cache/nextcloud-desktop/translations/client_es.ts"
+  },
+  {
+   "path": "translations/client_es_AR.ts",
+   "bytes": 299177,
+   "role": "translation",
+   "sha256": "d1c7f92de48521a0879e39f8dc786f5a6237479f0aaae608a0f1b1582ce0cd39",
+   "cache": "cache/nextcloud-desktop/translations/client_es_AR.ts"
+  },
+  {
+   "path": "translations/client_es_CL.ts",
+   "bytes": 315585,
+   "role": "translation",
+   "sha256": "2465eaea5339279c37d68c320f1345d1a21fbc9a6e892c6bb072f4c2feb1b8ef",
+   "cache": "cache/nextcloud-desktop/translations/client_es_CL.ts"
+  },
+  {
+   "path": "translations/client_es_CO.ts",
+   "bytes": 318569,
+   "role": "translation",
+   "sha256": "37f5e65599b1572c7b8052265c03b3bcf3648185787db5d28f850d1e978ac6f0",
+   "cache": "cache/nextcloud-desktop/translations/client_es_CO.ts"
+  },
+  {
+   "path": "translations/client_es_CR.ts",
+   "bytes": 315585,
+   "role": "translation",
+   "sha256": "3f92c4a0be28649928258cbfa6061c41ab10443911f26e899f0ad586003de728",
+   "cache": "cache/nextcloud-desktop/translations/client_es_CR.ts"
+  },
+  {
+   "path": "translations/client_es_DO.ts",
+   "bytes": 315585,
+   "role": "translation",
+   "sha256": "8c0e11df565ac33feb6c9b215a3ce10db6e2b4d9e07f7e5fd774ac2afb740cb8",
+   "cache": "cache/nextcloud-desktop/translations/client_es_DO.ts"
+  },
+  {
+   "path": "translations/client_es_EC.ts",
+   "bytes": 402233,
+   "role": "translation",
+   "sha256": "7c51f644a23a4ab474d0d42daa74955b7c0ae43ea6f8f2f10b5697de23d2c03e",
+   "cache": "cache/nextcloud-desktop/translations/client_es_EC.ts"
+  },
+  {
+   "path": "translations/client_es_GT.ts",
+   "bytes": 331307,
+   "role": "translation",
+   "sha256": "3c68e039aa6f5b7335c81fdb0d66dfb71abc4ed9420786e683ed16bc7076d2b1",
+   "cache": "cache/nextcloud-desktop/translations/client_es_GT.ts"
+  },
+  {
+   "path": "translations/client_es_HN.ts",
+   "bytes": 315585,
+   "role": "translation",
+   "sha256": "a740cae5029516938196ad75e800dd430c4418be3bfc58633d4953b6983f1ba4",
+   "cache": "cache/nextcloud-desktop/translations/client_es_HN.ts"
+  },
+  {
+   "path": "translations/client_es_MX.ts",
+   "bytes": 436108,
+   "role": "translation",
+   "sha256": "4b6a28c124110ffc98aeeb2cfc933e77926ab5dc66d99e794dc3ec9a32f66e08",
+   "cache": "cache/nextcloud-desktop/translations/client_es_MX.ts"
+  },
+  {
+   "path": "translations/client_es_SV.ts",
+   "bytes": 315585,
+   "role": "translation",
+   "sha256": "6a5153fcba554fc0fcdfbc41ccd4f77be0a7478fc331a9036d6682552c5d3401",
+   "cache": "cache/nextcloud-desktop/translations/client_es_SV.ts"
+  },
+  {
+   "path": "translations/client_et.ts",
+   "bytes": 431152,
+   "role": "translation",
+   "sha256": "8dd03c90e96674f3d9b1e74ff8eab9d98024138b5945b446cd29ea1907b2ddaf",
+   "cache": "cache/nextcloud-desktop/translations/client_et.ts"
+  },
+  {
+   "path": "translations/client_eu.ts",
+   "bytes": 431626,
+   "role": "translation",
+   "sha256": "ae2fb0e0dbfa8c399e09efc66be53f4e293c0b0ee8ee1cc2b8224be8a8516757",
+   "cache": "cache/nextcloud-desktop/translations/client_eu.ts"
+  },
+  {
+   "path": "translations/client_fa.ts",
+   "bytes": 420686,
+   "role": "translation",
+   "sha256": "c7e20839aa4d3d906b56304d78b81f182558bfe00aeb3b40981bf585275a2883",
+   "cache": "cache/nextcloud-desktop/translations/client_fa.ts"
+  },
+  {
+   "path": "translations/client_fi.ts",
+   "bytes": 429220,
+   "role": "translation",
+   "sha256": "d495f4bda49c57a9c7e4a8a6597e27ad6e67c92864558fa272ecdc28c64b6f13",
+   "cache": "cache/nextcloud-desktop/translations/client_fi.ts"
+  },
+  {
+   "path": "translations/client_fr.ts",
+   "bytes": 443819,
+   "role": "translation",
+   "sha256": "55fa8fb8f9d8296aa8715f3627a5d23f060e0f3be90e01a3c29e3ee6f5bc9b5c",
+   "cache": "cache/nextcloud-desktop/translations/client_fr.ts"
+  },
+  {
+   "path": "translations/client_ga.ts",
+   "bytes": 444022,
+   "role": "translation",
+   "sha256": "27ca698b968384dbc262bef9e2b36c86d452a6243f0dd937f147ee8bb170361d",
+   "cache": "cache/nextcloud-desktop/translations/client_ga.ts"
+  },
+  {
+   "path": "translations/client_gl.ts",
+   "bytes": 425237,
+   "role": "translation",
+   "sha256": "126e6deb6a3c96b52ad0597e028e16005141c181a065a96809b8798f51d9d62d",
+   "cache": "cache/nextcloud-desktop/translations/client_gl.ts"
+  },
+  {
+   "path": "translations/client_he.ts",
+   "bytes": 412525,
+   "role": "translation",
+   "sha256": "cd03c23caad466e704f60cf6b034d4cee04c4411c9ba4e1fef21aaf4b45684e4",
+   "cache": "cache/nextcloud-desktop/translations/client_he.ts"
+  },
+  {
+   "path": "translations/client_hr.ts",
+   "bytes": 430716,
+   "role": "translation",
+   "sha256": "2a1d9d4bc77ccbc3894a0c4e839f3c5ddbe8358c1acfc0da61b0bcaabdfeff73",
+   "cache": "cache/nextcloud-desktop/translations/client_hr.ts"
+  },
+  {
+   "path": "translations/client_hu.ts",
+   "bytes": 435831,
+   "role": "translation",
+   "sha256": "ac04563e59cd6be7b391b58e549715e8f766f4333fa48a86148c67c699e526f4",
+   "cache": "cache/nextcloud-desktop/translations/client_hu.ts"
+  },
+  {
+   "path": "translations/client_id.ts",
+   "bytes": 424252,
+   "role": "translation",
+   "sha256": "f24b067983cc8d1a93f69698f2523b2cfc7695908360a481be839e35cea8ecc3",
+   "cache": "cache/nextcloud-desktop/translations/client_id.ts"
+  },
+  {
+   "path": "translations/client_is.ts",
+   "bytes": 389523,
+   "role": "translation",
+   "sha256": "8ad0c7968c83d582a939dfa86453b6ae832d9b009491bf19c3b999cb28dcdb3d",
+   "cache": "cache/nextcloud-desktop/translations/client_is.ts"
+  },
+  {
+   "path": "translations/client_it.ts",
+   "bytes": 435161,
+   "role": "translation",
+   "sha256": "707afef0f4d91f6b911fe2719d1af27e23cffdc4f06f0c6270fdcfc1223bc4ee",
+   "cache": "cache/nextcloud-desktop/translations/client_it.ts"
+  },
+  {
+   "path": "translations/client_ja.ts",
+   "bytes": 450325,
+   "role": "translation",
+   "sha256": "8763aa99faa1b07bf79424959d40d76de1a45e32b78f648c2a4a0b54cd4dae67",
+   "cache": "cache/nextcloud-desktop/translations/client_ja.ts"
+  },
+  {
+   "path": "translations/client_kab.ts",
+   "bytes": 400098,
+   "role": "translation",
+   "sha256": "71d79a70724693f8b6500cfd9ad8d084dfaac3a3db05e01b1f022637b88ca086",
+   "cache": "cache/nextcloud-desktop/translations/client_kab.ts"
+  },
+  {
+   "path": "translations/client_ko.ts",
+   "bytes": 434138,
+   "role": "translation",
+   "sha256": "2a53707a7413b2d5b8712d72d64f8b0cf32a883a21915f2800d8b6f9f35cabaf",
+   "cache": "cache/nextcloud-desktop/translations/client_ko.ts"
+  },
+  {
+   "path": "translations/client_lo.ts",
+   "bytes": 403508,
+   "role": "translation",
+   "sha256": "e0a76305d35d2b719083b4bc6bb0d37505dc5e53c71fe1f6d6fa4d008e2635a5",
+   "cache": "cache/nextcloud-desktop/translations/client_lo.ts"
+  },
+  {
+   "path": "translations/client_lt_LT.ts",
+   "bytes": 434157,
+   "role": "translation",
+   "sha256": "7c419753ac811b12ba945f78c3cf36797748a564e983036ec96ebab04e2599ce",
+   "cache": "cache/nextcloud-desktop/translations/client_lt_LT.ts"
+  },
+  {
+   "path": "translations/client_lv.ts",
+   "bytes": 430757,
+   "role": "translation",
+   "sha256": "c9b5d6c5b3804f17abe7aad28711f8892ffd9d9058bc68e0937e42a76fe6fef9",
+   "cache": "cache/nextcloud-desktop/translations/client_lv.ts"
+  },
+  {
+   "path": "translations/client_mk.ts",
+   "bytes": 396186,
+   "role": "translation",
+   "sha256": "7433e3f3990e623d8504f1d51877f7de74a204b2ab599b4854ac88f2db8ead4d",
+   "cache": "cache/nextcloud-desktop/translations/client_mk.ts"
+  },
+  {
+   "path": "translations/client_nb_NO.ts",
+   "bytes": 424329,
+   "role": "translation",
+   "sha256": "0c5b4e25f2b435055cfae7c82772d7cd80022102e6af1b960fe1b01c93d20e1f",
+   "cache": "cache/nextcloud-desktop/translations/client_nb_NO.ts"
+  },
+  {
+   "path": "translations/client_nl.ts",
+   "bytes": 429769,
+   "role": "translation",
+   "sha256": "bb93d5512180e55796808b433145dca3802174e13dabcafcd34c7262917aa1a0",
+   "cache": "cache/nextcloud-desktop/translations/client_nl.ts"
+  },
+  {
+   "path": "translations/client_oc.ts",
+   "bytes": 377669,
+   "role": "translation",
+   "sha256": "ca08e7edb0b1736de76a909a50fb69af80365d09961f43edb5b3e9676f0af227",
+   "cache": "cache/nextcloud-desktop/translations/client_oc.ts"
+  },
+  {
+   "path": "translations/client_pl.ts",
+   "bytes": 434398,
+   "role": "translation",
+   "sha256": "89ce0843f310e390c372856f3ea0169422e0794e9db1e33239234f414725d2be",
+   "cache": "cache/nextcloud-desktop/translations/client_pl.ts"
+  },
+  {
+   "path": "translations/client_pt.ts",
+   "bytes": 435701,
+   "role": "translation",
+   "sha256": "d65c2d2a71cc91b5e8c4243e8b35fc039a0c257429f60c0541dab5c18a1f1fe7",
+   "cache": "cache/nextcloud-desktop/translations/client_pt.ts"
+  },
+  {
+   "path": "translations/client_pt_BR.ts",
+   "bytes": 436595,
+   "role": "translation",
+   "sha256": "6e326153d8ec7a7fc3784157b424f212001ee5496d60ae4300d1b30c044e6245",
+   "cache": "cache/nextcloud-desktop/translations/client_pt_BR.ts"
+  },
+  {
+   "path": "translations/client_ro.ts",
+   "bytes": 433254,
+   "role": "translation",
+   "sha256": "343f317a01dd962cea07bfc511aeabd75035b29ef3b88106d7c4f4e3934e70ea",
+   "cache": "cache/nextcloud-desktop/translations/client_ro.ts"
+  },
+  {
+   "path": "translations/client_ru.ts",
+   "bytes": 485614,
+   "role": "translation",
+   "sha256": "041c7a0666b63e1c1fada0cef602df8676fe1fec5c25cbe434233ef0c7facef9",
+   "cache": "cache/nextcloud-desktop/translations/client_ru.ts"
+  },
+  {
+   "path": "translations/client_sc.ts",
+   "bytes": 392431,
+   "role": "translation",
+   "sha256": "2d6e7c42b262f3e329c0cda6d431bb7b9f65154cbe3c2fba70191db7f9692959",
+   "cache": "cache/nextcloud-desktop/translations/client_sc.ts"
+  },
+  {
+   "path": "translations/client_sk.ts",
+   "bytes": 437083,
+   "role": "translation",
+   "sha256": "32ae87853e6f6c1ba49e698cfe106ebe29f6ec1a0f0b987efb02796d07c2e3f4",
+   "cache": "cache/nextcloud-desktop/translations/client_sk.ts"
+  },
+  {
+   "path": "translations/client_sl.ts",
+   "bytes": 431425,
+   "role": "translation",
+   "sha256": "7459616cf61b84ad116b7e1a1e4a59bd49622ee337feca1dbea93e18c4a35429",
+   "cache": "cache/nextcloud-desktop/translations/client_sl.ts"
+  },
+  {
+   "path": "translations/client_sr.ts",
+   "bytes": 478086,
+   "role": "translation",
+   "sha256": "44eb9863c21d0fa26c9a092f7c63f4df285dcae0eee23af8c6a3658e49db9eb9",
+   "cache": "cache/nextcloud-desktop/translations/client_sr.ts"
+  },
+  {
+   "path": "translations/client_sv.ts",
+   "bytes": 427420,
+   "role": "translation",
+   "sha256": "af9217d12f9d2dbca8330740738bc662bc4475cf14a0db7a6e00c147a2226b9e",
+   "cache": "cache/nextcloud-desktop/translations/client_sv.ts"
+  },
+  {
+   "path": "translations/client_sw.ts",
+   "bytes": 412014,
+   "role": "translation",
+   "sha256": "29da50a9e95226c304153620f9439fdaa58ecc2b46daf6b99f0f68ff5eff699e",
+   "cache": "cache/nextcloud-desktop/translations/client_sw.ts"
+  },
+  {
+   "path": "translations/client_th.ts",
+   "bytes": 397713,
+   "role": "translation",
+   "sha256": "970f5e89632aa1ae74353223610b13c2fcdc98071295662fc1632493f186b8b8",
+   "cache": "cache/nextcloud-desktop/translations/client_th.ts"
+  },
+  {
+   "path": "translations/client_tr.ts",
+   "bytes": 430079,
+   "role": "translation",
+   "sha256": "de3480ed63de3756e5d4dc7907121dc823761ec14d8402ece4aa0184e1453a1f",
+   "cache": "cache/nextcloud-desktop/translations/client_tr.ts"
+  },
+  {
+   "path": "translations/client_ug.ts",
+   "bytes": 450104,
+   "role": "translation",
+   "sha256": "9b40493551120469e3fc8c7b0ea1074ab6b17d737c2db1bad708aa54cf492053",
+   "cache": "cache/nextcloud-desktop/translations/client_ug.ts"
+  },
+  {
+   "path": "translations/client_uk.ts",
+   "bytes": 487914,
+   "role": "translation",
+   "sha256": "58dd0a206fe8de7c6ee1a3060c53f7fd1265c33514f363853844577dee1ee735",
+   "cache": "cache/nextcloud-desktop/translations/client_uk.ts"
+  },
+  {
+   "path": "translations/client_zh_CN.ts",
+   "bytes": 413356,
+   "role": "translation",
+   "sha256": "2b7919e2bd3d0a4ca2b235a654f05470909d6fa6e467289c044fd4e02e043ced",
+   "cache": "cache/nextcloud-desktop/translations/client_zh_CN.ts"
+  },
+  {
+   "path": "translations/client_zh_HK.ts",
+   "bytes": 415417,
+   "role": "translation",
+   "sha256": "9c512cd1f5974c6ee552e959d3a878cf879288f7c956be908eca7c6d9d12aaa3",
+   "cache": "cache/nextcloud-desktop/translations/client_zh_HK.ts"
+  },
+  {
+   "path": "translations/client_zh_TW.ts",
+   "bytes": 415900,
+   "role": "translation",
+   "sha256": "d18cdfc71c144c921f74a470aaffe8612a52d29388864d0a23ef49dd4d877efa",
+   "cache": "cache/nextcloud-desktop/translations/client_zh_TW.ts"
+  }
+ ]
+}

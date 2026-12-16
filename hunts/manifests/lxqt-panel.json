@@ -1,0 +1,430 @@
+{
+ "target": "lxqt-panel",
+ "repo": "lxqt/lxqt-panel",
+ "ref": "2.5.1",
+ "dir": "panel/translations",
+ "source": "lxqt-panel.ts",
+ "commit": "d9b879dbd30a8617becee2dfd5e2fdee8d5b2b36",
+ "files": [
+  {
+   "path": "panel/translations/lxqt-panel.ts",
+   "bytes": 17397,
+   "role": "source",
+   "sha256": "d7e3a1e5e893ee0f2cf0f9b3995dc8d429c045357705667a310a875230cedb10",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ar.ts",
+   "bytes": 18581,
+   "role": "translation",
+   "sha256": "54e3d04e3ed25857355c7dedf378ca8c346757233e64d525f5f9b7eea155f4a4",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ar.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_arn.ts",
+   "bytes": 17412,
+   "role": "translation",
+   "sha256": "c4978440b413bbcd7df53ee7bf5a9475cacc1e237ddea76c7fc4a39c218a2e37",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_arn.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ast.ts",
+   "bytes": 17700,
+   "role": "translation",
+   "sha256": "69d48b7b09dee349a838d641dbb8840c8dfd2274fe3454881015ab03f5534c5a",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ast.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_bg.ts",
+   "bytes": 19642,
+   "role": "translation",
+   "sha256": "d67f701da343388701ed02eb4c6c841fa3d302b8ab550aafc1d8ae76711eda74",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_bg.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ca.ts",
+   "bytes": 18289,
+   "role": "translation",
+   "sha256": "a62617501a9554d791c197ef84bba9a3a5b62ed1d78865ca644ff07ad7c4d29d",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ca.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_cs.ts",
+   "bytes": 18151,
+   "role": "translation",
+   "sha256": "260d1c40fa49e01950241b61aed12194df61db8ae91e82696c9de7954be4ba50",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_cs.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_cy.ts",
+   "bytes": 16907,
+   "role": "translation",
+   "sha256": "16f80c6cf51b8770650319da36c34edc9f97520c5ddf319118774e0539aa069a",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_cy.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_da.ts",
+   "bytes": 17931,
+   "role": "translation",
+   "sha256": "7c67551cf5962e556059e52ac1813b2ee209353e6848f00eed5c6ea95942640c",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_da.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_de.ts",
+   "bytes": 18106,
+   "role": "translation",
+   "sha256": "d893993c6f354b8a4e3753a91125255360f6bb9128853f8971298f951bf8b530",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_de.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_el.ts",
+   "bytes": 20182,
+   "role": "translation",
+   "sha256": "92ba07d83ccf98e0ba30ecfdc85beed196b8e8e63d084b7d0534ec0b8738bd1e",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_el.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_en_GB.ts",
+   "bytes": 17729,
+   "role": "translation",
+   "sha256": "a3a4fef2b7b79da9e7f05ee410297ecd4e814a557a976e1cf8d741faa1450cf7",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_en_GB.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_eo.ts",
+   "bytes": 17284,
+   "role": "translation",
+   "sha256": "c9278e2b88efd0c5aa9c9e1a078ef9fa31a07b6a57bebaf30a6d332e71b17fc3",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_eo.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_es.ts",
+   "bytes": 18468,
+   "role": "translation",
+   "sha256": "f6b2f22ac6f65060f9817fbc25d6f21aa8a553abdb2505d0dcc9bcd8b9640900",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_es.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_es_UY.ts",
+   "bytes": 17425,
+   "role": "translation",
+   "sha256": "04119a1b88d80a6c6ad77df1090270cc619b314b2b78a237addd53c11f7ec1ea",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_es_UY.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_es_VE.ts",
+   "bytes": 17241,
+   "role": "translation",
+   "sha256": "1a3ccf2c7d808c2e014096d9b041b0137036ebdfed3358b6e25fc7873388cf40",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_es_VE.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_et.ts",
+   "bytes": 18049,
+   "role": "translation",
+   "sha256": "0f755f644b34051cd45892e5334d69549a936bf2831ffa5464d60eafed2949a6",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_et.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_eu.ts",
+   "bytes": 18062,
+   "role": "translation",
+   "sha256": "aeca617354160ed2d4c75d999388de963c0a12f27c1f2a98d2122b71531e70cc",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_eu.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_fa.ts",
+   "bytes": 18709,
+   "role": "translation",
+   "sha256": "3e6bdb3ca2f09667a1aefff088bac6403ba226404349dca8a28a3973270e345a",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_fa.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_fi.ts",
+   "bytes": 18043,
+   "role": "translation",
+   "sha256": "467a13fb01bda56ff08da7a0508384e3f2fff43220c6379c0eccd8676257c8c0",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_fi.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_fr.ts",
+   "bytes": 18447,
+   "role": "translation",
+   "sha256": "06c54cfddcd33681b94fff7a1ccacc77edad185d049328fd093260c2590b8df3",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_fr.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_gl.ts",
+   "bytes": 18108,
+   "role": "translation",
+   "sha256": "7ff60eff0689255f14223be0c84ddfa27a823bd3e4766215e439af64e7217c99",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_gl.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_he.ts",
+   "bytes": 18382,
+   "role": "translation",
+   "sha256": "e818d9679ec3663e688fc3a1124c0b2c8df1d99b4b5863960124add3aa4a4c51",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_he.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_hr.ts",
+   "bytes": 18025,
+   "role": "translation",
+   "sha256": "44d35079fccf3193c5d230bb0adc0814b97aa5a97fc0901a4bf80862a8244037",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_hr.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_hu.ts",
+   "bytes": 17890,
+   "role": "translation",
+   "sha256": "c3ddf7bdaba6fd705f35d3e5189cc211f098fbbf15848bae193f94582ae430da",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_hu.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ia.ts",
+   "bytes": 17402,
+   "role": "translation",
+   "sha256": "877888434cbbcd8ee3a231f89ebbf974e12877a33abfbfc928a9d013c844ba9f",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ia.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_id.ts",
+   "bytes": 17876,
+   "role": "translation",
+   "sha256": "d74541955c1c37ebdbe2a264db6f77b06da805b4d68afb44d795d1837706412e",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_id.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_is.ts",
+   "bytes": 17387,
+   "role": "translation",
+   "sha256": "9ac5aba5556be4bac85695990b49b7463f536c412f2c30b6f9fe07283836be7b",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_is.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_it.ts",
+   "bytes": 17984,
+   "role": "translation",
+   "sha256": "d800e08d151e254c466d57172d9d1dd8609e947fc8652bc9ef77856ed5f33021",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_it.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ja.ts",
+   "bytes": 18371,
+   "role": "translation",
+   "sha256": "b00c542d500557bc8308219b746ad94722266b3785b54f3e8e3e4950466d492f",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ja.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ka.ts",
+   "bytes": 21160,
+   "role": "translation",
+   "sha256": "c053956d897a94c0aec999aba9c4a6342911ef9f964eac9303395099de8e5a08",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ka.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_kab.ts",
+   "bytes": 17184,
+   "role": "translation",
+   "sha256": "121af95439958a65c3ce2e1dfe61e78851269ea611b4a82e7e8d059ca51a01cb",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_kab.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_kk.ts",
+   "bytes": 19436,
+   "role": "translation",
+   "sha256": "5f7cace5696856a339c749a5c68ac94ec8db018a096b172743cdec8f8302d385",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_kk.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ko.ts",
+   "bytes": 18077,
+   "role": "translation",
+   "sha256": "f066f46dac6120c81fe0321b5acbe7c28ec0ad7d04afdf40661a7a2cfc1c3cb5",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ko.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_lg.ts",
+   "bytes": 18605,
+   "role": "translation",
+   "sha256": "18faf9ea157c2c2a5b2ab70d332f1d01c21dda4706eb7cf185d6e945aa018bb1",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_lg.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_lt.ts",
+   "bytes": 18133,
+   "role": "translation",
+   "sha256": "04f7de3a8380a32036a81b2b6e29b12b0367f4aafd05c787b9bd165b8f933b06",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_lt.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_lv.ts",
+   "bytes": 18161,
+   "role": "translation",
+   "sha256": "d294a308d17baf584ce488ea6503cf7d4650a0e35dab0099f445d49e51d725ea",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_lv.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_nb_NO.ts",
+   "bytes": 17883,
+   "role": "translation",
+   "sha256": "e9db79a58f844c6d7ab89e4ae87de7f74798ab3bb3928af274238e48939721e3",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_nb_NO.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_nl.ts",
+   "bytes": 18051,
+   "role": "translation",
+   "sha256": "d26dcb3c7f2499c2976bf41560f4d2bd276785d48e8c6213603d6b4b11533604",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_nl.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_oc.ts",
+   "bytes": 17327,
+   "role": "translation",
+   "sha256": "76d780289484f357b79ccc3c227a2ea072dcf6f6a533686b9fd337ab30fa3870",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_oc.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_pa.ts",
+   "bytes": 18475,
+   "role": "translation",
+   "sha256": "35521a9217e0784d085176d437553fb3abb37cb514f3aace47eee2d1d41106f9",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_pa.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_pl.ts",
+   "bytes": 17878,
+   "role": "translation",
+   "sha256": "b84f41fd4b0081244d312307ad37aff241b49223cabe557e5a3abbb6eb330ed5",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_pl.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_pt.ts",
+   "bytes": 18034,
+   "role": "translation",
+   "sha256": "fe245af6f779856346ae63815c30bd8d308e7955c564bae9f1adbd6d2bab4ad3",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_pt.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_pt_BR.ts",
+   "bytes": 18082,
+   "role": "translation",
+   "sha256": "e5ae11b598760366c74e04b705c394191ab43adf740616da736362af2c177479",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_pt_BR.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ro_RO.ts",
+   "bytes": 18150,
+   "role": "translation",
+   "sha256": "5ffe716d4d71224f2a05f1abf71b1821e15bd012a7136a400715545c89f69787",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ro_RO.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_ru.ts",
+   "bytes": 19595,
+   "role": "translation",
+   "sha256": "9e9fa0e1e836524dc54e36210aab160cac2bd76a7f683ff5d88d62051e101279",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_ru.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_si.ts",
+   "bytes": 17411,
+   "role": "translation",
+   "sha256": "c86789f1aaa28e710875730baa843ae066d63fdc85230e266bc2a19435d024c6",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_si.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sk_SK.ts",
+   "bytes": 18098,
+   "role": "translation",
+   "sha256": "54568a01350f8b9055551a5a2b8bec0d12fdd2161081732ecadd011a913c9b8a",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sk_SK.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sl.ts",
+   "bytes": 17776,
+   "role": "translation",
+   "sha256": "d2aeacfd1a629bf782bbfcca5e63426bbbfefd904b2d1c56e15db0b6c53e92f3",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sl.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sr@ijekavian.ts",
+   "bytes": 19087,
+   "role": "translation",
+   "sha256": "928e63983cc1178b923a0c8530a0187114e03c25df00fcc9ab1efb299dace3f7",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sr@ijekavian.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sr@latin.ts",
+   "bytes": 17888,
+   "role": "translation",
+   "sha256": "ac2dbf6e26529919f5e46ccce0104a7ed4829c67706cfa4e4a7707c39a2925dc",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sr@latin.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sr_BA.ts",
+   "bytes": 17342,
+   "role": "translation",
+   "sha256": "cc2c6cda0dab033902c6d0bef7aab77c28b6edd571937c3bdb41d0384b436912",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sr_BA.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sr_RS.ts",
+   "bytes": 19173,
+   "role": "translation",
+   "sha256": "119e4b1fd50963eb527eac04e78c4c3a44da4bb7301d612925bc55b370360de5",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sr_RS.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_sv.ts",
+   "bytes": 17940,
+   "role": "translation",
+   "sha256": "f8bf133657888f78cbf2191e24cc6ec8a6a8fad65f0797c99eb4129cecd984fa",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_sv.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_th_TH.ts",
+   "bytes": 17403,
+   "role": "translation",
+   "sha256": "3030b2b7e0d4f29aa2827bef3e608a54c1f6ecb8f61e09e685cbd5868352a2c5",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_th_TH.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_tr.ts",
+   "bytes": 18015,
+   "role": "translation",
+   "sha256": "f8556f3b6adb971e6c4bd89a220254759810a28814ea0b09af4a973ccbf1db0b",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_tr.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_uk.ts",
+   "bytes": 19499,
+   "role": "translation",
+   "sha256": "f57b9ca8b04bd18899ea9041c9f3e7f7d8947dcdb0412adb20d63367c8a676db",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_uk.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_vi.ts",
+   "bytes": 17903,
+   "role": "translation",
+   "sha256": "4d995c30c9f34e04f3973417f459328979f2d3e3da3d67646958e1ac77296695",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_vi.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_zh_CN.ts",
+   "bytes": 17584,
+   "role": "translation",
+   "sha256": "0b00e08a55ab1d678a49b1c95378c3839c95e95e7d403d6100613d0dfef3c4b7",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_zh_CN.ts"
+  },
+  {
+   "path": "panel/translations/lxqt-panel_zh_TW.ts",
+   "bytes": 17603,
+   "role": "translation",
+   "sha256": "12adb20d8d6866b2ef98535b0cd2895375fd1ace9ee925c12f8e51eaa6c2c5cd",
+   "cache": "cache/lxqt-panel/panel/translations/lxqt-panel_zh_TW.ts"
+  }
+ ]
+}

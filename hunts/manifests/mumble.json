@@ -1,0 +1,325 @@
+{
+ "target": "mumble",
+ "repo": "mumble-voip/mumble",
+ "ref": "v1.5.939",
+ "dir": "src/mumble",
+ "source": "mumble_en.ts",
+ "commit": "dfbac8d3d9c967003e74b4ffc5610f7d45e8f666",
+ "files": [
+  {
+   "path": "src/mumble/mumble_ar.ts",
+   "bytes": 384041,
+   "role": "translation",
+   "sha256": "463e2e05783cd4ff1df8e1810205d68a9dd34cfd643fae3318fc65562c9b8836",
+   "cache": "cache/mumble/src/mumble/mumble_ar.ts"
+  },
+  {
+   "path": "src/mumble/mumble_bg.ts",
+   "bytes": 392415,
+   "role": "translation",
+   "sha256": "cb64860079a4941fb9d935293d26abe1c769e53e9cedbc083acc7f0e97914fb5",
+   "cache": "cache/mumble/src/mumble/mumble_bg.ts"
+  },
+  {
+   "path": "src/mumble/mumble_br.ts",
+   "bytes": 379983,
+   "role": "translation",
+   "sha256": "33de944a3360080616dbb72847dd906b91defac8e8653b24b3ce5b487d689e7f",
+   "cache": "cache/mumble/src/mumble/mumble_br.ts"
+  },
+  {
+   "path": "src/mumble/mumble_ca.ts",
+   "bytes": 480663,
+   "role": "translation",
+   "sha256": "6231039f66320eb919b9315cc9a89b4a83167625320895dddd7cc9f3f5f2c187",
+   "cache": "cache/mumble/src/mumble/mumble_ca.ts"
+  },
+  {
+   "path": "src/mumble/mumble_cs.ts",
+   "bytes": 441591,
+   "role": "translation",
+   "sha256": "daaafae276e72a548aa60004e1be1763c1ce377505c43fd544a3528f5fa68685",
+   "cache": "cache/mumble/src/mumble/mumble_cs.ts"
+  },
+  {
+   "path": "src/mumble/mumble_cy.ts",
+   "bytes": 383385,
+   "role": "translation",
+   "sha256": "8b07bec7595a5ebdab2f82c9f76a1fd187bc03d5e1ccf6feab387d2fb090b969",
+   "cache": "cache/mumble/src/mumble/mumble_cy.ts"
+  },
+  {
+   "path": "src/mumble/mumble_da.ts",
+   "bytes": 438412,
+   "role": "translation",
+   "sha256": "e02850e939058aa781a41a444a68121c82db44f0bdd1c503d976a19b02d6f9bf",
+   "cache": "cache/mumble/src/mumble/mumble_da.ts"
+  },
+  {
+   "path": "src/mumble/mumble_de.ts",
+   "bytes": 478794,
+   "role": "translation",
+   "sha256": "0465a178356a6942948a778412a01f3a946a05b034136e103eb4220be2621c7b",
+   "cache": "cache/mumble/src/mumble/mumble_de.ts"
+  },
+  {
+   "path": "src/mumble/mumble_el.ts",
+   "bytes": 566347,
+   "role": "translation",
+   "sha256": "1d043a0e5e59655a401829993101c3efafdaf041161f72c5b8603fe2d5261af0",
+   "cache": "cache/mumble/src/mumble/mumble_el.ts"
+  },
+  {
+   "path": "src/mumble/mumble_en.ts",
+   "bytes": 382437,
+   "role": "source",
+   "sha256": "5e9f56a649c5ab37b4a032cfa55a178d18309ca8d7aed000760097ac161ae958",
+   "cache": "cache/mumble/src/mumble/mumble_en.ts"
+  },
+  {
+   "path": "src/mumble/mumble_en_GB.ts",
+   "bytes": 435164,
+   "role": "translation",
+   "sha256": "6c1116533fff525691eff54f74191da2719c738249e90a0539607c7e0c37f7cc",
+   "cache": "cache/mumble/src/mumble/mumble_en_GB.ts"
+  },
+  {
+   "path": "src/mumble/mumble_eo.ts",
+   "bytes": 390845,
+   "role": "translation",
+   "sha256": "d5b77daa0c8c0791c108cc1c82c971cc11806b3864e9fa31e40f6bd240f39e14",
+   "cache": "cache/mumble/src/mumble/mumble_eo.ts"
+  },
+  {
+   "path": "src/mumble/mumble_es.ts",
+   "bytes": 478304,
+   "role": "translation",
+   "sha256": "bb850d68fa15c497c0e331d801bc4076c8c13a15a6cc3b46a97c076beb84aafd",
+   "cache": "cache/mumble/src/mumble/mumble_es.ts"
+  },
+  {
+   "path": "src/mumble/mumble_et.ts",
+   "bytes": 381829,
+   "role": "translation",
+   "sha256": "7fb4e2c2e3dccaeb240c5e9623aa4f872e4fc8468e0552af998d96bebc4f867d",
+   "cache": "cache/mumble/src/mumble/mumble_et.ts"
+  },
+  {
+   "path": "src/mumble/mumble_eu.ts",
+   "bytes": 400107,
+   "role": "translation",
+   "sha256": "9a468fed1b26506f2ec36995add31195af1c268bb51c46cd0f143e886dce8e1f",
+   "cache": "cache/mumble/src/mumble/mumble_eu.ts"
+  },
+  {
+   "path": "src/mumble/mumble_fa_IR.ts",
+   "bytes": 384922,
+   "role": "translation",
+   "sha256": "1808abd00315bfca1cf0f953f8d4dd5ddd939ec10dd4aff582c8a46d6c789f16",
+   "cache": "cache/mumble/src/mumble/mumble_fa_IR.ts"
+  },
+  {
+   "path": "src/mumble/mumble_fi.ts",
+   "bytes": 467405,
+   "role": "translation",
+   "sha256": "a64880bb6d3b6ee5ea68df009e2ae683266cd48be6aa102aaa2d888e78521d7e",
+   "cache": "cache/mumble/src/mumble/mumble_fi.ts"
+  },
+  {
+   "path": "src/mumble/mumble_fr.ts",
+   "bytes": 487280,
+   "role": "translation",
+   "sha256": "6e5c1c17546c71dd52ad13deda207082f1e90fc3def8ffc31afed2f9bfd3df3e",
+   "cache": "cache/mumble/src/mumble/mumble_fr.ts"
+  },
+  {
+   "path": "src/mumble/mumble_gl.ts",
+   "bytes": 384305,
+   "role": "translation",
+   "sha256": "850fb76b6cdc60638a1e27bc90481aceb1eca2a20f5e7ceedf829ea5361bb9fd",
+   "cache": "cache/mumble/src/mumble/mumble_gl.ts"
+  },
+  {
+   "path": "src/mumble/mumble_he.ts",
+   "bytes": 462303,
+   "role": "translation",
+   "sha256": "e3f1e0c1edcd66d039276f6d3788eeef7a6fc86e44e59c2b44ed8e8af3eb861c",
+   "cache": "cache/mumble/src/mumble/mumble_he.ts"
+  },
+  {
+   "path": "src/mumble/mumble_hi.ts",
+   "bytes": 380046,
+   "role": "translation",
+   "sha256": "3afabc2cef84d5382a7075430b4dc01bdf6f495d3d9e827d5895c41e63c59d1b",
+   "cache": "cache/mumble/src/mumble/mumble_hi.ts"
+  },
+  {
+   "path": "src/mumble/mumble_hu.ts",
+   "bytes": 440303,
+   "role": "translation",
+   "sha256": "3d247801034426f330b23703e7af1b20ad9cad17d1705f6449f481dc1945c99d",
+   "cache": "cache/mumble/src/mumble/mumble_hu.ts"
+  },
+  {
+   "path": "src/mumble/mumble_it.ts",
+   "bytes": 473042,
+   "role": "translation",
+   "sha256": "de999be79f8201154d709d8dcbb83ccdb358064a9f6e4a76d579a1f5c6eaaf1a",
+   "cache": "cache/mumble/src/mumble/mumble_it.ts"
+  },
+  {
+   "path": "src/mumble/mumble_ja.ts",
+   "bytes": 457144,
+   "role": "translation",
+   "sha256": "3e742958125341884a1d5031fb1c9bf164f220e2c18b751f2beaaf32a6e2c9e2",
+   "cache": "cache/mumble/src/mumble/mumble_ja.ts"
+  },
+  {
+   "path": "src/mumble/mumble_ko.ts",
+   "bytes": 472137,
+   "role": "translation",
+   "sha256": "2dcbea40dd1bd8e75413f2cb17be49dd0f53e808856b51b15a6b94ef39871502",
+   "cache": "cache/mumble/src/mumble/mumble_ko.ts"
+  },
+  {
+   "path": "src/mumble/mumble_lt.ts",
+   "bytes": 408297,
+   "role": "translation",
+   "sha256": "c6ac033203d083e60402e8b3a61eb5d04eefb30d10fa4acef73d1c81083b447d",
+   "cache": "cache/mumble/src/mumble/mumble_lt.ts"
+  },
+  {
+   "path": "src/mumble/mumble_nl.ts",
+   "bytes": 456538,
+   "role": "translation",
+   "sha256": "dd4cda7e352c71379804f97d10064080623fd8e9b4d105aa6c78c8dc3e1327b0",
+   "cache": "cache/mumble/src/mumble/mumble_nl.ts"
+  },
+  {
+   "path": "src/mumble/mumble_no.ts",
+   "bytes": 453697,
+   "role": "translation",
+   "sha256": "413411d9168265e86b71e7a8267d89327d2eb02f5d3af1ec32b549b74a59de7b",
+   "cache": "cache/mumble/src/mumble/mumble_no.ts"
+  },
+  {
+   "path": "src/mumble/mumble_oc.ts",
+   "bytes": 380326,
+   "role": "translation",
+   "sha256": "6ba454516d8d2c24b95664c127dc45cf21564f07e4fdefac45bc8b19629df3a9",
+   "cache": "cache/mumble/src/mumble/mumble_oc.ts"
+  },
+  {
+   "path": "src/mumble/mumble_pl.ts",
+   "bytes": 474894,
+   "role": "translation",
+   "sha256": "6f2290cb185ff11982658a6308b6c3508c01e0fcb19fa80c8bab406f303b51a7",
+   "cache": "cache/mumble/src/mumble/mumble_pl.ts"
+  },
+  {
+   "path": "src/mumble/mumble_pt_BR.ts",
+   "bytes": 460865,
+   "role": "translation",
+   "sha256": "9e76b71e85bc4641a4a9dd7ac369fa3476c7870e171582b41bebdb358bdf7c50",
+   "cache": "cache/mumble/src/mumble/mumble_pt_BR.ts"
+  },
+  {
+   "path": "src/mumble/mumble_pt_PT.ts",
+   "bytes": 460026,
+   "role": "translation",
+   "sha256": "d586d8444aed264a3bd4ffec8db8b8e0f76078fa093250f7d3049c99b80bce22",
+   "cache": "cache/mumble/src/mumble/mumble_pt_PT.ts"
+  },
+  {
+   "path": "src/mumble/mumble_ro.ts",
+   "bytes": 395110,
+   "role": "translation",
+   "sha256": "8773ee7d8ba021b8712d5918d404f751219618aca3606bdad54ee9b22d9bd426",
+   "cache": "cache/mumble/src/mumble/mumble_ro.ts"
+  },
+  {
+   "path": "src/mumble/mumble_ru.ts",
+   "bytes": 554076,
+   "role": "translation",
+   "sha256": "c8498b028490cf0b2fc8531a4fa0844abbe012170ac367558b0e9ead64be64e2",
+   "cache": "cache/mumble/src/mumble/mumble_ru.ts"
+  },
+  {
+   "path": "src/mumble/mumble_si.ts",
+   "bytes": 376568,
+   "role": "translation",
+   "sha256": "1e231af77c701885cd72eb5a6de29f309c2962ed0fef6eda88e90df10271d48e",
+   "cache": "cache/mumble/src/mumble/mumble_si.ts"
+  },
+  {
+   "path": "src/mumble/mumble_sk.ts",
+   "bytes": 377700,
+   "role": "translation",
+   "sha256": "708e4b0c64b7b786dc3fbfc1df56c698b2da324398652728fb1d7483be9a841e",
+   "cache": "cache/mumble/src/mumble/mumble_sk.ts"
+  },
+  {
+   "path": "src/mumble/mumble_sq.ts",
+   "bytes": 392931,
+   "role": "translation",
+   "sha256": "f0690269c859175aec1d5f9c7d5a933a381464159fd1eee42ccef4543ea39793",
+   "cache": "cache/mumble/src/mumble/mumble_sq.ts"
+  },
+  {
+   "path": "src/mumble/mumble_sv.ts",
+   "bytes": 466554,
+   "role": "translation",
+   "sha256": "4e43a37e49ae3de7202bc85fbc446329c4330f5f1db000e27c230fbb042191a2",
+   "cache": "cache/mumble/src/mumble/mumble_sv.ts"
+  },
+  {
+   "path": "src/mumble/mumble_te.ts",
+   "bytes": 389642,
+   "role": "translation",
+   "sha256": "94a8d035baff0bec2f9a780e7ec7581d0edeb462822b352d16ffe54fcf6901d0",
+   "cache": "cache/mumble/src/mumble/mumble_te.ts"
+  },
+  {
+   "path": "src/mumble/mumble_th.ts",
+   "bytes": 384707,
+   "role": "translation",
+   "sha256": "b17a8ea72e0f7d412389d31a6a3a9d822e6c11e45df76a6c834028428978ba0e",
+   "cache": "cache/mumble/src/mumble/mumble_th.ts"
+  },
+  {
+   "path": "src/mumble/mumble_tr.ts",
+   "bytes": 476435,
+   "role": "translation",
+   "sha256": "90c6d46210ad746595e46d207d58ead5dfc96742434373d386225fea29b27cb1",
+   "cache": "cache/mumble/src/mumble/mumble_tr.ts"
+  },
+  {
+   "path": "src/mumble/mumble_uk.ts",
+   "bytes": 554136,
+   "role": "translation",
+   "sha256": "07c1a691f7b41a1dc94ac45a4d3fc9f010ff9470356c2dc255d87ae861bf8ff6",
+   "cache": "cache/mumble/src/mumble/mumble_uk.ts"
+  },
+  {
+   "path": "src/mumble/mumble_zh_CN.ts",
+   "bytes": 446061,
+   "role": "translation",
+   "sha256": "84839fa5d320a9c7909e5e81fe58965f64a074ead6b6f032faeea9a6f8ad78fd",
+   "cache": "cache/mumble/src/mumble/mumble_zh_CN.ts"
+  },
+  {
+   "path": "src/mumble/mumble_zh_HK.ts",
+   "bytes": 391208,
+   "role": "translation",
+   "sha256": "89af0456ac010a35c9b3e8746525a03c57028fe7c5655b3697aa530dea7806d3",
+   "cache": "cache/mumble/src/mumble/mumble_zh_HK.ts"
+  },
+  {
+   "path": "src/mumble/mumble_zh_TW.ts",
+   "bytes": 410012,
+   "role": "translation",
+   "sha256": "e5415dd3122dbf02b9c579c7ab502fd74c7314784b0a7206886f88cbd8c05b64",
+   "cache": "cache/mumble/src/mumble/mumble_zh_TW.ts"
+  }
+ ]
+}

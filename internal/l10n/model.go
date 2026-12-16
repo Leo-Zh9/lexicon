@@ -66,6 +66,9 @@ type Unit struct {
 	Attrs             []Attr     `json:"attrs,omitempty"`
 	TargetAttrs       []Attr     `json:"target_attrs,omitempty"`
 	Extras            []Extra    `json:"extras,omitempty"`
+	// Line is where the unit starts in the file it was read from, for
+	// reports. It is not part of the unit's content.
+	Line int `json:"line,omitempty"`
 }
 
 // Obsolete reports TS messages that lupdate kept only for history.
