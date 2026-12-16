@@ -15,7 +15,7 @@ In the 5.3.1 translation files, 67 translated strings in 24 languages (gl 14, ca
 | fi | '%1' was added. | "% 1" lisättiin. |
 | ru | There are %1 more results with the same issue. | Есть ещё 1% результата(-ов) с такой же проблемой. |
 
-I compiled each shipped `.ts` file with lrelease and looked the strings up through QTranslator, the way qBittorrent loads them. Translations come from Transifex, so these need fixing there by each language team; editing the `.ts` files here would be undone by the next sync.
+Qt only fills `%` followed by a number, so `% 1` and `1%` stay on screen as typed. Every string listed is still used by the 5.3.1 code, and every language here is bundled and in the language list. I compiled each shipped `.ts` file with lrelease and looked the strings up through QTranslator, the way qBittorrent loads them. Translations come from Transifex, so these need fixing there by each language team; editing the `.ts` files here would be undone by the next sync.
 
 ### Steps to reproduce
 

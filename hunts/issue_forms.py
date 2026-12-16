@@ -115,6 +115,7 @@ def qbittorrent():
         "so users see `% 1`, `1%` or similar instead of the torrent name, path or number. "
         f"{len(tags)} more have a broken `<b>` or `<strong>` tag, so the rest of the text turns bold.", "",
         *table(picks), "",
+        "Qt only fills `%` followed by a number, so `% 1` and `1%` stay on screen as typed. Every string listed is still used by the 5.3.1 code, and every language here is bundled and in the language list. "
         "I compiled each shipped `.ts` file with lrelease and looked the strings up through QTranslator, the way qBittorrent loads them. "
         "Translations come from Transifex, so these need fixing there by each language team; editing the `.ts` files here would be undone by the next sync.", "",
         "### Steps to reproduce", "",
