@@ -1,0 +1,318 @@
+{
+ "target": "pcsx2",
+ "repo": "PCSX2/pcsx2",
+ "ref": "v2.8.2",
+ "dir": "pcsx2-qt/Translations",
+ "source": "",
+ "commit": "fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3",
+ "files": [
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_af-ZA.ts",
+   "bytes": 1359499,
+   "role": "translation",
+   "sha256": "20217552ff6b4fb3089f6711ad6f4d13aa5d07b98ca6d02dc1cfc044afe1d791",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_af-ZA.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ar-SA.ts",
+   "bytes": 1349013,
+   "role": "translation",
+   "sha256": "946c52c6446623eaf6b13bca0d17e3e78464758860306387d146cdefafeb5fb2",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ar-SA.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_az-AZ.ts",
+   "bytes": 1316748,
+   "role": "translation",
+   "sha256": "021a290b1d91475a253cb14461c5fc4b07d10a0e235cb6523bd8768314061c3b",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_az-AZ.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_bg-BG.ts",
+   "bytes": 1371834,
+   "role": "translation",
+   "sha256": "4ef56b38a9e6b0f974caa51dda7abfd0a017fbbd540d7e859b209d9edcc4788a",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_bg-BG.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ca-ES.ts",
+   "bytes": 1315161,
+   "role": "translation",
+   "sha256": "a2088c74ca8666ca16a1b1d235cefd707cf3afd2c5a930e93bccd121f87a6659",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ca-ES.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_cs-CZ.ts",
+   "bytes": 1332339,
+   "role": "translation",
+   "sha256": "13db12d96329d7a9d65d0ecef2e186704f92266c1b5470a6f0161c7c642214a9",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_cs-CZ.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_da-DK.ts",
+   "bytes": 1368567,
+   "role": "translation",
+   "sha256": "df3e933951d666ada7d6082eff9112cd35d0344222f5d246b5ed47c7406ad7d9",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_da-DK.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_de-DE.ts",
+   "bytes": 1313599,
+   "role": "translation",
+   "sha256": "516692d13a2672e6a5fd37764bac0f5c71c614b2018528833be18bc6a22590d3",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_de-DE.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_el-GR.ts",
+   "bytes": 1489501,
+   "role": "translation",
+   "sha256": "c714d8a90ccedca58b3dffe922af73b6e9d37d680a9f3e8f32c04e16abc7ab68",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_el-GR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_en-US.ts",
+   "bytes": 5092,
+   "role": "translation",
+   "sha256": "047ea012f894509c03f30b9f7a36fc0c8f0fc95b5aa9a79315d572449439f933",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_en-US.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_en-fg.ts",
+   "bytes": 1369740,
+   "role": "translation",
+   "sha256": "e165370b41d6ff073a969e40e8594810586465f0b994623f140664432b2388a8",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_en-fg.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_en.ts",
+   "bytes": 1236417,
+   "role": "translation",
+   "sha256": "5868e5be1626c36ac3056b9c6f035df0534cac10e1baa3c50d7c386cbd8a8df1",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_en.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_es-419.ts",
+   "bytes": 1321412,
+   "role": "translation",
+   "sha256": "096a93d00f2d899f4a541ac3fd7c1214710043feb9fc749dcb9a977e42ded775",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_es-419.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_es-ES.ts",
+   "bytes": 1326884,
+   "role": "translation",
+   "sha256": "b673e313634ca0e0fe64a7c503178e15c27b88ab460bda31d3dbd76f3e21ef13",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_es-ES.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_fa-IR.ts",
+   "bytes": 1388258,
+   "role": "translation",
+   "sha256": "9bb8e4b35848df90dada3d01e8d7330f7dc08dd209928c676ed6b00e4e94b4bc",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_fa-IR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_fi-FI.ts",
+   "bytes": 1307756,
+   "role": "translation",
+   "sha256": "848ae30383cdeb1a001a65fa582d2abb0f0734d7aee2a237bfc56e0ae90bb039",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_fi-FI.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_fr-FR.ts",
+   "bytes": 1332450,
+   "role": "translation",
+   "sha256": "923dda30dbeb4243252ad1847056ea54bedbce94f9542e6775ac4e6ed20b556c",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_fr-FR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_gn-PY.ts",
+   "bytes": 1365429,
+   "role": "translation",
+   "sha256": "7919b8154aad7c8d1826825dc8fc8abcb2a6976a41c1a0f35cb64aade95f5516",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_gn-PY.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_he-IL.ts",
+   "bytes": 1360272,
+   "role": "translation",
+   "sha256": "aaf3da6adaa40c946a88b86cb1a8f0e39d55db69885cc716743ab0d9886848f3",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_he-IL.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_hi-IN.ts",
+   "bytes": 1384565,
+   "role": "translation",
+   "sha256": "3d76116a192f65721a7a5071d2163e425279e4b476ebc05297978401c2ee4ce6",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_hi-IN.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_hr-HR.ts",
+   "bytes": 1306737,
+   "role": "translation",
+   "sha256": "141d29a35f609e9c0d89308c03e554099d40346b5ac1c1fda9b3d7f6803cd0ff",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_hr-HR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts",
+   "bytes": 1327243,
+   "role": "translation",
+   "sha256": "bb79ac32059b5fb55ee0c77c55f0c7b39808f6acfffa18f449945e47746a968e",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_id-ID.ts",
+   "bytes": 1292181,
+   "role": "translation",
+   "sha256": "4a7b10607a9404cdbfacedacb2b696dfe31ad88e9728f4cf2644af9ec3f264c8",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_id-ID.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_it-IT.ts",
+   "bytes": 1314341,
+   "role": "translation",
+   "sha256": "5784c3275bc715f32ef2e8eb57f714a77ea245a06b7d40cc8e8763eb8cff47b3",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_it-IT.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ja-JP.ts",
+   "bytes": 1359481,
+   "role": "translation",
+   "sha256": "1a6af4aa7271472c1b0216c93deffee658914a7afdf99aa8854dfd5b76ed5263",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ja-JP.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ka-GE.ts",
+   "bytes": 1378576,
+   "role": "translation",
+   "sha256": "a6ab7ad197cfef4bf8a8ce5e8331e71dd9a46cdc2d0ed6a7727edbe92623f1bb",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ka-GE.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ko-KR.ts",
+   "bytes": 1324348,
+   "role": "translation",
+   "sha256": "5aefb90eb721986af8ae8d2b36d50e6b02162dc3b97a5af0c5ebbecee4b2c1f3",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ko-KR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_lt-LT.ts",
+   "bytes": 1343432,
+   "role": "translation",
+   "sha256": "5e94fcaa48041340a511588180c32b7497523eec551660607091ea361485e329",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_lt-LT.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_lv-LV.ts",
+   "bytes": 1312416,
+   "role": "translation",
+   "sha256": "95a363b9e5839079bd482bc43ea0d2150548764a0722b8f94a29425aca5ddf6c",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_lv-LV.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_nl-NL.ts",
+   "bytes": 1311294,
+   "role": "translation",
+   "sha256": "50f2240d9fd99929999d6c925ecadee8aceefdf9608b99be0902f9349600520c",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_nl-NL.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_no-NO.ts",
+   "bytes": 1327114,
+   "role": "translation",
+   "sha256": "fd6c7f166d98d18b5d914772a047665bf22ef770c9d43a3b122a0ea0a913916c",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_no-NO.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_pl-PL.ts",
+   "bytes": 1324154,
+   "role": "translation",
+   "sha256": "a1309286d16c489f8620474be83db5bc9a72a0b5145823f6549c6a19f907a49e",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_pl-PL.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_pt-BR.ts",
+   "bytes": 1315261,
+   "role": "translation",
+   "sha256": "10845f89ad812fc41afa42d0e8705b93ef70c280edded43af8605c8d8f7d769a",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_pt-BR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_pt-PT.ts",
+   "bytes": 1313762,
+   "role": "translation",
+   "sha256": "bdb6ace5b10edd424b221cab1ea002421156c0f556c3dda00dd6ee28312b82d4",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_pt-PT.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_qu-PE.ts",
+   "bytes": 1369740,
+   "role": "translation",
+   "sha256": "b1b3776095d7d364a40746762e5b9f12832c4f0daa90ccf7c1e34a83f030467a",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_qu-PE.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ro-RO.ts",
+   "bytes": 1361895,
+   "role": "translation",
+   "sha256": "3d9cf1eb4dabfaf034569f6bb1345f9b344b268de1db95de38a9a426864de823",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ro-RO.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_ru-RU.ts",
+   "bytes": 1454160,
+   "role": "translation",
+   "sha256": "993152bb97b83fb0c04045550ea9e35a20c124b9fff99cffe24790c75732efe9",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_ru-RU.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_sr-SP.ts",
+   "bytes": 1422449,
+   "role": "translation",
+   "sha256": "97fd72533aef0f50fbf158de6c8265841486c4e3d0ddb3a558147b1f21e536b5",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_sr-SP.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_sv-SE.ts",
+   "bytes": 1303465,
+   "role": "translation",
+   "sha256": "db1b69c560caa1df71fe9d6aa15d0a538d42f449cd31ffb9a1c5751c46c6866a",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_sv-SE.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_tr-TR.ts",
+   "bytes": 1327276,
+   "role": "translation",
+   "sha256": "a04614303b1abd421f333558d2a41df6486db8743f577163e29c767f662131c8",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_tr-TR.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_uk-UA.ts",
+   "bytes": 1400510,
+   "role": "translation",
+   "sha256": "f328bbfa6988c37d2bfc8c723a8974a3094fb5261fc05c23654fe40d3222222d",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_uk-UA.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_vi-VN.ts",
+   "bytes": 1369203,
+   "role": "translation",
+   "sha256": "8dbf43ecab2620051ed6dde5b629b230e73ed1e898b9e36860e72d51b525ad76",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_vi-VN.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_zh-CN.ts",
+   "bytes": 1263367,
+   "role": "translation",
+   "sha256": "837ac72a02255fc45190c14017acfb53c93317f2ff18a609052df397ed65e3de",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_zh-CN.ts"
+  },
+  {
+   "path": "pcsx2-qt/Translations/pcsx2-qt_zh-TW.ts",
+   "bytes": 1321351,
+   "role": "translation",
+   "sha256": "319b01f90fe71ac2aac6f1d9ca65dc416a3562be8f086ec78bc0ba707b541a93",
+   "cache": "cache/pcsx2/pcsx2-qt/Translations/pcsx2-qt_zh-TW.ts"
+  }
+ ]
+}

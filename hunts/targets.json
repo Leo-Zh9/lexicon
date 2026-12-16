@@ -64,5 +64,83 @@
   "ref": "final-3_44_16",
   "dir": "i18n",
   "source": ""
+ },
+ "mixxx": {
+  "repo": "mixxxdj/mixxx",
+  "ref": "2.5.6",
+  "dir": "res/translations",
+  "source": ""
+ },
+ "duckstation": {
+  "repo": "stenzek/duckstation",
+  "ref": "latest",
+  "dir": "src/duckstation-qt/translations",
+  "source": ""
+ },
+ "pcsx2": {
+  "repo": "PCSX2/pcsx2",
+  "ref": "v2.8.2",
+  "dir": "pcsx2-qt/Translations",
+  "source": ""
+ },
+ "tiled": {
+  "repo": "mapeditor/tiled",
+  "ref": "v1.12.2",
+  "dir": "translations",
+  "source": ""
+ },
+ "copyq": {
+  "repo": "hluk/CopyQ",
+  "ref": "v17.0.0",
+  "dir": "translations",
+  "source": ""
+ },
+ "texstudio": {
+  "repo": "texstudio-org/texstudio",
+  "ref": "4.9.10",
+  "dir": "translation",
+  "source": ""
+ },
+ "nheko": {
+  "repo": "Nheko-Reborn/nheko",
+  "ref": "v0.12.1",
+  "dir": "resources/langs",
+  "source": ""
+ },
+ "sigil": {
+  "repo": "Sigil-Ebook/Sigil",
+  "ref": "2.8.6",
+  "dir": "src/Resource_Files/ts",
+  "source": ""
+ },
+ "mudlet": {
+  "repo": "Mudlet/Mudlet",
+  "ref": "Mudlet-5.1.2",
+  "dir": "translations/translated",
+  "source": ""
+ },
+ "hydrogen": {
+  "repo": "hydrogen-music/hydrogen",
+  "ref": "1.2.7",
+  "dir": "data/i18n",
+  "source": ""
+ },
+ "pcmanfm-qt": {
+  "repo": "lxqt/pcmanfm-qt",
+  "ref": "2.5.0",
+  "dir": "pcmanfm/translations",
+  "source": ""
+ },
+ "lxqt-runner": {
+  "repo": "lxqt/lxqt-runner",
+  "ref": "2.5.0",
+  "dir": "translations",
+  "source": ""
+ },
+ "lxqt-config": {
+  "repo": "lxqt/lxqt-config",
+  "ref": "2.5.1",
+  "dir": "src/translations",
+  "source": ""
  }
 }

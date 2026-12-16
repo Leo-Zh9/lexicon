@@ -4,24 +4,39 @@ Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/
 
 ## Scanned
 
-Eleven Qt applications, every `.ts` file in a tagged release, pinned to the tag's commit (`hunts/manifests/`).
+24 Qt applications and components, every `.ts` file in a tagged release, pinned to the tag's commit (`hunts/manifests/`). Targets were found with `hunts/discover.py`, which looks for locale-suffixed `.ts` folders in a repository's release tree.
 
+<!-- table:start -->
 | project | release | files | finished translations | validator errors | shown by Qt | still on default branch | reported strings | languages | fix path |
 |---|---|---|---|---|---|---|---|---|---|
-| QGIS | final-3_44_16 | 42 | 1,192,629 | 3,674 | 3,531 | 3,440 | 2,612 | 35 | Transifex |
-| Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 546 | 546 | 371 | 36 | Transifex |
+| QGIS | final-3_44_16 | 42 | 1,192,629 | 3,674 | 3,525 | 3,434 | 2,606 | 33 | Transifex |
+| Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 545 | 545 | 370 | 36 | Transifex |
 | FreeCAD | 26.3 | 51 | 111,295 | 319 | 315 | 314 | 251 | 19 | Crowdin |
-| KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 160 | 160 | 103 | 20 | Transifex |
+| KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 159 | 159 | 102 | 19 | Transifex |
+| Mixxx | 2.5.6 | 78 | 104,294 | 141 | 133 | 125 | 107 | 27 | Transifex |
 | MuseScore | v4.7.8 | 141 | 417,684 | 124 | 111 | 111 | 66 | 25 | Transifex |
 | qBittorrent | release-5.3.1 | 60 | 124,872 | 114 | 107 | 86 | 73 | 25 | Transifex |
-| Shotcut | v26.11.15 | 42 | 133,643 | 110 | 102 | 102 | 77 | 18 | Transifex |
-| Mumble | v1.5.939 | 44 | 58,208 | 97 | 89 | 84 | 69 | 13 | Hosted Weblate |
+| Shotcut | v26.11.15 | 42 | 133,643 | 110 | 100 | 100 | 75 | 17 | Transifex |
+| Mumble | v1.5.939 | 44 | 58,208 | 97 | 88 | 83 | 68 | 13 | Hosted Weblate |
+| PCSX2 | v2.8.2 | 44 | 137,068 | 73 | 38 | 38 | 35 | 16 | Crowdin |
+| Tiled | v1.12.2 | 29 | 24,081 | 49 | 47 | 47 | 43 | 8 | Hosted Weblate |
 | Flameshot | v15.0.0 | 49 | 16,842 | 34 | 34 | 34 | 25 | 6 | Hosted Weblate |
+| Nheko | v0.12.1 | 33 | 14,238 | 34 | 20 | 18 | 15 | 11 | Weblate (weblate.nheko.im) |
+| TeXstudio | 4.9.10 | 35 | 74,086 | 33 | 14 | 14 | 13 | 8 | repository |
+| Mudlet | Mudlet-5.1.2 | 25 | 31,255 | 31 | 14 | 14 | 14 | 6 | Crowdin |
 | qTox | v1.17.6 | 44 | 22,326 | 28 | 28 | 11 | 7 | 4 | Weblate |
-| lxqt-panel | 2.5.1 | 59 | 3,692 | 5 | 1 | 1 | 1 | 1 | Weblate |
-| **all** | | **642** | **2,257,860** | **5,224** | **5,024** | **4,889** | **3,655** | | |
+| Sigil | 2.8.6 | 22 | 88,987 | 12 | 5 | 5 | 3 | 3 | Transifex |
+| CopyQ | v17.0.0 | 34 | 17,186 | 9 | 7 | 7 | 7 | 7 | Hosted Weblate |
+| PCManFM-Qt | 2.5.0 | 57 | 19,940 | 9 | 7 | 7 | 7 | 3 | LXQt Weblate |
+| Hydrogen | 1.2.7 | 21 | 11,976 | 6 | 4 | 3 | 3 | 3 | repository |
+| LXQt panel | 2.5.1 | 59 | 3,692 | 5 | 1 | 1 | 1 | 1 | LXQt Weblate |
+| DuckStation | latest | 23 | 138,635 | 2 | 1 | 1 | 1 | 1 | repository |
+| LXQt runner | 2.5.0 | 58 | 1,191 | 1 | 1 | 1 | 1 | 1 | LXQt Weblate |
+| lxqt-config | 2.5.1 | 53 | 48 | 0 | 0 | 0 | 0 | 0 | Weblate |
+| **all (24 projects)** | | **1,154** | **2,920,845** | **5,624** | **5,304** | **5,158** | **3,893** | | |
+<!-- table:end -->
 
-- *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text. Rich-text findings count when `QTextDocument`, the engine Qt labels use, lays the translation out with at least a quarter more of it in bold than the English, with no bold where the English has some, or with the link text mostly gone.
+- *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text. Rich-text findings count when `QTextDocument`, the engine Qt labels use, lays the translation out with at least a quarter more of it in bold than the English, or with the link text mostly gone. A translation that only lost its bold is recorded as minor and not reported.
 - *Still on default branch*: the same message has the same translation on the project's default branch today.
 - *Reported strings*: distinct translated strings (a plural message failing in several forms counts once), after dropping 17 findings whose English source is empty (code never looks those up) and 6 plural messages that use `%n` where the source has `%1` for the same count (displays correctly).
 
@@ -37,9 +52,14 @@ What users get, per Qt:
 | Mumble, Albanian | translations attached to the wrong messages, e.g. "Deny «A»" shown as "Mohoje" with the value gone |
 | Shotcut, Hebrew | "קיצור הדרך % 1 שמור לשימוש על ידי % 2" |
 
+Two more kinds of finding, not counted above because they are not about a single string:
+
+- TeXstudio 4.9.10 ships `translation/qt_cs.ts` encoded as UTF-16 while it declares UTF-8; Qt's lrelease refuses it ("incorrectly encoded content"). The repository also ships a compiled `qt_cs.qm`, so users are probably not affected.
+- PCManFM-Qt's Hebrew plural messages carry CLDR's forms (one, two, many, other) where Qt uses two, so Qt shows the "two" form for any count above one: "נבחרו שני פריטים" ("two items selected") for three. The same pattern explains French's 55 review items in KeePassXC.
+
 ## How much of it is real
 
-- I read a random sample of 60 reported findings (6 per project for the first ten, seed 20261215): 59 real, 1 a message with an empty English source, a class now excluded. Eight more from QGIS, read after it was added: all real.
+- I read a random sample of 60 reported findings (6 per project for the first ten, seed 20261215): 59 real, 1 a message with an empty English source, a class now excluded. Eight more from QGIS, read after it was added: all real. 36 more from the 13 projects added last (3 each where there were findings): 31 real and 5 that only lost bold text, which led to counting lost bold as minor.
 - Qt showed no problem for 57 findings, 42 of them rich-text tags that render close enough to the English (for example a missing `</strong>` at the very end of a string). Those are not reported.
 - False positives found during the hunt, each fixed in the validator with a test before the numbers above were taken:
   - `uz@Latn` rejected as a locale (562 findings on qBittorrent);

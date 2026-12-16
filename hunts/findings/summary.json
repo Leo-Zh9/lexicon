@@ -1,4 +1,32 @@
 {
+ "copyq": {
+  "by_rule": {
+   "placeholder_extra": 3,
+   "placeholder_missing": 6
+  },
+  "commit": "d0c179f75c04974bfe801289ea6e58a1a49535fc",
+  "errors": 9,
+  "files_rejected": {},
+  "files_scanned": 34,
+  "files_skipped_too_large": 0,
+  "ref": "v17.0.0",
+  "repo": "hluk/CopyQ",
+  "translated_units": 17186
+ },
+ "duckstation": {
+  "by_rule": {
+   "empty_form": 1,
+   "markup_unbalanced": 1
+  },
+  "commit": "ada62605141b8847e8d85d90ff978ba9c5228a1d",
+  "errors": 2,
+  "files_rejected": {},
+  "files_scanned": 23,
+  "files_skipped_too_large": 0,
+  "ref": "latest",
+  "repo": "stenzek/duckstation",
+  "translated_units": 138635
+ },
  "flameshot": {
   "by_rule": {
    "placeholder_missing": 34
@@ -28,6 +56,21 @@
   "repo": "FreeCAD/FreeCAD",
   "translated_units": 111295
  },
+ "hydrogen": {
+  "by_rule": {
+   "empty_form": 1,
+   "markup_unbalanced": 1,
+   "placeholder_missing": 4
+  },
+  "commit": "712c25f5bd42942edcb927cd3668f21991efbee2",
+  "errors": 6,
+  "files_rejected": {},
+  "files_scanned": 21,
+  "files_skipped_too_large": 0,
+  "ref": "1.2.7",
+  "repo": "hydrogen-music/hydrogen",
+  "translated_units": 11976
+ },
  "keepassxc": {
   "by_rule": {
    "markup_unbalanced": 4,
@@ -45,6 +88,17 @@
   "repo": "keepassxreboot/keepassxc",
   "translated_units": 103142
  },
+ "lxqt-config": {
+  "by_rule": {},
+  "commit": "41ad5aa1f052204979993117ca3b6b36fe72d919",
+  "errors": 0,
+  "files_rejected": {},
+  "files_scanned": 53,
+  "files_skipped_too_large": 0,
+  "ref": "2.5.1",
+  "repo": "lxqt/lxqt-config",
+  "translated_units": 48
+ },
  "lxqt-panel": {
   "by_rule": {
    "markup_unbalanced": 4,
@@ -58,6 +112,51 @@
   "ref": "2.5.1",
   "repo": "lxqt/lxqt-panel",
   "translated_units": 3692
+ },
+ "lxqt-runner": {
+  "by_rule": {
+   "markup_unbalanced": 1
+  },
+  "commit": "ff81f87da5727253056e7835383773a609f8db46",
+  "errors": 1,
+  "files_rejected": {},
+  "files_scanned": 58,
+  "files_skipped_too_large": 0,
+  "ref": "2.5.0",
+  "repo": "lxqt/lxqt-runner",
+  "translated_units": 1191
+ },
+ "mixxx": {
+  "by_rule": {
+   "markup_unbalanced": 4,
+   "placeholder_extra": 30,
+   "placeholder_missing": 79,
+   "plural_count_missing": 28
+  },
+  "commit": "3ebac449e7e5fe2a0186596657696e87ce8b0e56",
+  "errors": 141,
+  "files_rejected": {},
+  "files_scanned": 78,
+  "files_skipped_too_large": 0,
+  "ref": "2.5.6",
+  "repo": "mixxxdj/mixxx",
+  "translated_units": 104294
+ },
+ "mudlet": {
+  "by_rule": {
+   "markup_unbalanced": 15,
+   "placeholder_extra": 1,
+   "placeholder_missing": 14,
+   "plural_count_missing": 1
+  },
+  "commit": "f1ea3859175d4600d69c5ad427dbf420c1515e71",
+  "errors": 31,
+  "files_rejected": {},
+  "files_scanned": 25,
+  "files_skipped_too_large": 0,
+  "ref": "Mudlet-5.1.2",
+  "repo": "Mudlet/Mudlet",
+  "translated_units": 31255
  },
  "mumble": {
   "by_rule": {
@@ -108,6 +207,56 @@
   "ref": "v35.0.6",
   "repo": "nextcloud/desktop",
   "translated_units": 73527
+ },
+ "nheko": {
+  "by_rule": {
+   "empty_form": 1,
+   "markup_unbalanced": 12,
+   "placeholder_extra": 4,
+   "placeholder_missing": 13,
+   "plural_count_missing": 4
+  },
+  "commit": "dc910109ad1e8704f61f6cd923cbe8272b6c7fef",
+  "errors": 34,
+  "files_rejected": {},
+  "files_scanned": 33,
+  "files_skipped_too_large": 0,
+  "ref": "v0.12.1",
+  "repo": "Nheko-Reborn/nheko",
+  "translated_units": 14238
+ },
+ "pcmanfm-qt": {
+  "by_rule": {
+   "empty_form": 1,
+   "markup_unbalanced": 1,
+   "placeholder_missing": 2,
+   "plural_count_missing": 5
+  },
+  "commit": "f4be744f07d929228fcdcf0232fd3bf4d2879910",
+  "errors": 9,
+  "files_rejected": {},
+  "files_scanned": 57,
+  "files_skipped_too_large": 0,
+  "ref": "2.5.0",
+  "repo": "lxqt/pcmanfm-qt",
+  "translated_units": 19940
+ },
+ "pcsx2": {
+  "by_rule": {
+   "empty_form": 3,
+   "markup_unbalanced": 40,
+   "placeholder_extra": 16,
+   "placeholder_missing": 11,
+   "plural_count_missing": 3
+  },
+  "commit": "fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3",
+  "errors": 73,
+  "files_rejected": {},
+  "files_scanned": 44,
+  "files_skipped_too_large": 0,
+  "ref": "v2.8.2",
+  "repo": "PCSX2/pcsx2",
+  "translated_units": 137068
  },
  "qbittorrent": {
   "by_rule": {
@@ -172,5 +321,55 @@
   "ref": "v26.11.15",
   "repo": "mltframework/shotcut",
   "translated_units": 133643
+ },
+ "sigil": {
+  "by_rule": {
+   "markup_unbalanced": 8,
+   "placeholder_extra": 3,
+   "plural_count_missing": 1
+  },
+  "commit": "6b0187a5f85664253e46b20f5bb0319e18f5e66f",
+  "errors": 12,
+  "files_rejected": {},
+  "files_scanned": 22,
+  "files_skipped_too_large": 0,
+  "ref": "2.8.6",
+  "repo": "Sigil-Ebook/Sigil",
+  "translated_units": 88987
+ },
+ "texstudio": {
+  "by_rule": {
+   "empty_form": 1,
+   "markup_unbalanced": 11,
+   "placeholder_extra": 2,
+   "placeholder_missing": 18,
+   "plural_count_missing": 1
+  },
+  "commit": "429bdae2e446c5cca42fcee3454965446a62c52c",
+  "errors": 33,
+  "files_rejected": {
+   "translation/qt_cs.ts": "unknown localization format"
+  },
+  "files_scanned": 35,
+  "files_skipped_too_large": 0,
+  "ref": "4.9.10",
+  "repo": "texstudio-org/texstudio",
+  "translated_units": 74086
+ },
+ "tiled": {
+  "by_rule": {
+   "markup_unbalanced": 2,
+   "placeholder_extra": 2,
+   "placeholder_missing": 10,
+   "plural_count_missing": 35
+  },
+  "commit": "1fd984638f9898af920103799bcd68b467287295",
+  "errors": 49,
+  "files_rejected": {},
+  "files_scanned": 29,
+  "files_skipped_too_large": 0,
+  "ref": "v1.12.2",
+  "repo": "mapeditor/tiled",
+  "translated_units": 24081
  }
 }

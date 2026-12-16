@@ -90,7 +90,8 @@ def main():
     ap.add_argument("--memory-max-seq", type=int, default=5)
     ap.add_argument("--locales", default="de,fr,ja")
     ap.add_argument("--per-locale", type=int, default=100)
-    ap.add_argument("--provider", default="mock", choices=["mock", "openai_compatible"])
+    ap.add_argument("--provider", default="mock", choices=["mock", "local", "openai_compatible"],
+                    help="local: an OpenAI-compatible server on this machine (llama.cpp), no key, no cost")
     ap.add_argument("--model", default=os.environ.get("LLM_MODEL", "grok-4.5"))
     ap.add_argument("--base-url", default=os.environ.get("LLM_BASE_URL", "https://api.x.ai/v1"))
     ap.add_argument("--budget-usd", type=float, default=0)
@@ -155,6 +156,11 @@ def main():
         return
     if a.provider == "mock":
         prov = MockProvider()
+    elif a.provider == "local":
+        if "127.0.0.1" not in a.base_url and "localhost" not in a.base_url:
+            sys.exit("--provider local needs a --base-url on this machine")
+        est_cost = 0.0
+        prov = OpenAICompatibleProvider(a.base_url, "local", a.model, 300, 0.0, "chat")
     else:
         if a.budget_usd <= 0 or est_cost > a.budget_usd:
             sys.exit(f"refusing to call {a.model}: estimated ${est_cost:.2f}, approved budget ${a.budget_usd:.2f}")
@@ -171,14 +177,15 @@ def main():
                 out = parse_output(comp.text, len(job["plural_forms"]))
                 rec.update(forms=out.translations, notes=out.notes, input_tokens=comp.input_tokens, output_tokens=comp.output_tokens,
                            latency_ms=comp.latency_ms, model=comp.model)
-                spent += comp.input_tokens / 1e6 * a.price_in + comp.output_tokens / 1e6 * a.price_out
+                if a.provider == "openai_compatible":
+                    spent += comp.input_tokens / 1e6 * a.price_in + comp.output_tokens / 1e6 * a.price_out
                 break
             except (TransientError, InvalidResponse) as e:
                 rec["error"] = f"{type(e).__name__}: {e}"
                 time.sleep(2 ** attempt)
             except PermanentError as e:
                 sys.exit(f"permanent provider error: {e}")
-        if a.provider != "mock" and spent > a.budget_usd:
+        if a.provider == "openai_compatible" and spent > a.budget_usd:
             sys.exit(f"stopped: spent ${spent:.2f} of ${a.budget_usd:.2f}")
         results.append(rec)
 

@@ -1,9 +1,9 @@
 <!-- draft for mumble-voip/mumble, template: bug_report.yml; fix path: Hosted Weblate -->
-**Title:** 69 translations in v1.5.939 show placeholders Qt can't fill (13 languages)
+**Title:** 68 translations in v1.5.939 show placeholders Qt can't fill (13 languages)
 
 ### Describe the bug
 
-In the translation files shipped with v1.5.939, 69 translated strings in 13 languages don't show what the English shows: 56 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 7 have a placeholder the code never fills, so users see `%1` or `%n` as text; 6 also break rich-text tags.
+In the translation files shipped with v1.5.939, 68 translated strings in 13 languages don't show what the English shows: 56 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 7 have a placeholder the code never fills, so users see `%1` or `%n` as text; 5 also break rich-text tags.
 
 ### What users see
 
@@ -20,7 +20,7 @@ In the translation files shipped with v1.5.939, 69 translated strings in 13 lang
 | language | strings | first few |
 |---|---|---|
 | sq_AL | 45 | [L408](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_sq.ts#L408), [L4062](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_sq.ts#L4062), [L4068](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_sq.ts#L4068), [L4225](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_sq.ts#L4225), [L4265](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_sq.ts#L4265) … |
-| eu | 5 | [L345](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L345), [L1379](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L1379), [L6103](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6103), [L6140](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6140), [L6144](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6144) |
+| eu | 4 | [L345](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L345), [L6103](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6103), [L6140](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6140), [L6144](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_eu.ts#L6144) |
 | hu | 4 | [L1373](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_hu.ts#L1373), [L5495](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_hu.ts#L5495), [L6090](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_hu.ts#L6090), [L7212](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_hu.ts#L7212) |
 | ca | 3 | [L6157](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_ca.ts#L6157), [L6512](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_ca.ts#L6512), [L7586](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_ca.ts#L7586) |
 | cy | 3 | [L14](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_cy.ts#L14), [L34](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_cy.ts#L34), [L38](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_cy.ts#L38) |
@@ -33,11 +33,11 @@ In the translation files shipped with v1.5.939, 69 translated strings in 13 lang
 | uk | 1 | [L8255](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_uk.ts#L8255) |
 | zh_CN | 1 | [L8584](https://github.com/mumble-voip/mumble/blob/dfbac8d3d9c967003e74b4ffc5610f7d45e8f666/src/mumble/mumble_zh_CN.ts#L8584) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 56 placeholder missing or mistyped; 7 placeholder the code never fills; 6 broken rich-text tags.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 56 placeholder missing or mistyped; 7 placeholder the code never fills; 5 broken rich-text tags.
 
 ### How I checked
 
-I compiled each shipped .ts file at v1.5.939 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 69 are still the same on `master` as of db58a0fd.
+I compiled each shipped .ts file at v1.5.939 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 68 are still the same on `master` as of db58a0fd.
 
 ### Fix
 

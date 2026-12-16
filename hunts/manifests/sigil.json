@@ -1,0 +1,164 @@
+{
+ "target": "sigil",
+ "repo": "Sigil-Ebook/Sigil",
+ "ref": "2.8.6",
+ "dir": "src/Resource_Files/ts",
+ "source": "",
+ "commit": "6b0187a5f85664253e46b20f5bb0319e18f5e66f",
+ "files": [
+  {
+   "path": "src/Resource_Files/ts/base.ts",
+   "bytes": 981269,
+   "role": "translation",
+   "sha256": "66eb616967d8a7ece89d19637dbb4e9b9bbf0e202cffc2ca222c655e55b92fb2",
+   "cache": "cache/sigil/src/Resource_Files/ts/base.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_ar.ts",
+   "bytes": 1128732,
+   "role": "translation",
+   "sha256": "acea0e8c8e9a689cb1340ad67388eb73f780f0b7bee75c2271a94dbbc82b84fa",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_ar.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_ca.ts",
+   "bytes": 1080489,
+   "role": "translation",
+   "sha256": "6f535b982dc4ff4688bb0606105e6ebe3b2d6786204180ee6e53f99c9fdfebe6",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_ca.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_cs.ts",
+   "bytes": 1079865,
+   "role": "translation",
+   "sha256": "f69a37362668fcfbf5e6be32fb003e572ccf4683b39adb3a1c55d7dfd95bc872",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_cs.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_de.ts",
+   "bytes": 1084129,
+   "role": "translation",
+   "sha256": "3995450ece014fea7ba7f1eb7b590a1d1c891fce17b1918037a268dd877b72dd",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_de.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_en.ts",
+   "bytes": 1056123,
+   "role": "translation",
+   "sha256": "25b4828d8d9fc40d4d6bc4b55b267e666b22f57f5af803a4f6d9479fb55722f7",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_en.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_es.ts",
+   "bytes": 1082880,
+   "role": "translation",
+   "sha256": "6a14d2fa7dcaf22304cbe1a539cf1e834f185e7290b58032abcde5a2481661f2",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_es.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_fi.ts",
+   "bytes": 1057495,
+   "role": "translation",
+   "sha256": "990e4222db8cb55bd32d2dcd1308bf29ff45ab771f6dad3943cf9a60a852c03f",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_fi.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_fr.ts",
+   "bytes": 1101006,
+   "role": "translation",
+   "sha256": "c0b884eb97d4a72fc8c2c865fef69a59b46849c366d25709c9e55173ab3153ce",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_fr.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_it.ts",
+   "bytes": 1074165,
+   "role": "translation",
+   "sha256": "211555dee73f948351306bb59e9cbc8c39b7d4071479a96da5fc38295bf0a53f",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_it.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_ja.ts",
+   "bytes": 1081943,
+   "role": "translation",
+   "sha256": "a05b5d85cadadfac4c5fc5b49f2014f62094ccf6be7c5ed00aa98c9636234da3",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_ja.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_ko.ts",
+   "bytes": 1082696,
+   "role": "translation",
+   "sha256": "02bf48e7c576c344d83ddb86f05c5b6a9280798b3769be1fbfab78d2a8ec0959",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_ko.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_nl.ts",
+   "bytes": 1071286,
+   "role": "translation",
+   "sha256": "eae436faa2d64b39d2441d35ebe001c2f6598330c4cda067f1d50e42c014bc9a",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_nl.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_pl.ts",
+   "bytes": 1075579,
+   "role": "translation",
+   "sha256": "ec360d46ca3f672be0a6f2a7a055aee79ec7e23fbe5824cefa10681d9967e4eb",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_pl.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_pt_BR.ts",
+   "bytes": 1084182,
+   "role": "translation",
+   "sha256": "ba2cf7ed025686294db8a0262798b1214cc1d74ca8704768cbbd918ff58acedd",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_pt_BR.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_ru.ts",
+   "bytes": 1204148,
+   "role": "translation",
+   "sha256": "5ba341773d1da3e1f79e7778cd44cb348dc7c9ad1ac35567cf39d500087ea732",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_ru.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_sr.ts",
+   "bytes": 1178751,
+   "role": "translation",
+   "sha256": "de6d826fa87d2db3dbe4ad7d9576becd5613c3c57818cc0175309ba760f56708",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_sr.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_sv.ts",
+   "bytes": 1068424,
+   "role": "translation",
+   "sha256": "01fbfb9769daf902e8de91b942754f7bcb61ec8319f3fbe3390ec791e9e3391b",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_sv.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_tr.ts",
+   "bytes": 1061287,
+   "role": "translation",
+   "sha256": "c66c3e2b30ed1bef133403ca1527f258421a24423e96daed27fd4b40aa14482e",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_tr.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_uk.ts",
+   "bytes": 1195296,
+   "role": "translation",
+   "sha256": "595c11adcf28f76a932cebf2102fdf812fa95c96efade32b83b7bc64803f6c51",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_uk.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_zh_CN.ts",
+   "bytes": 1040442,
+   "role": "translation",
+   "sha256": "22ceadc8c2ea1e20a11783b58ff39abe8c67b2695ae0652e9738be8ce273ce86",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_zh_CN.ts"
+  },
+  {
+   "path": "src/Resource_Files/ts/sigil_zh_TW.ts",
+   "bytes": 1016006,
+   "role": "translation",
+   "sha256": "1dab371d36b6364e7bd260f3ae2d089dede067ff3960d36172ca3ebae9019528",
+   "cache": "cache/sigil/src/Resource_Files/ts/sigil_zh_TW.ts"
+  }
+ ]
+}

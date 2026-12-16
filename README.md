@@ -10,21 +10,35 @@ Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and m
 
 ## What it found in shipped translations
 
-I pointed the validator at the translation files eleven open-source Qt applications ship in a release: 642 files, 2,257,860 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 3,655 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 68, 67 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
+I pointed the validator at the translation files 24 open-source Qt applications ship in a release: 1,154 files, 2,920,845 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 3,893 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. Of 104 findings I read by hand, 98 were real, 5 only lost bold text (no longer reported) and 1 was a false positive. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
 
+<!-- table:start -->
 | project | release | strings | languages |
 |---|---|---|---|
-| QGIS | final-3_44_16 | 2,612 | 35 |
-| Nextcloud desktop | v35.0.6 | 371 | 36 |
+| QGIS | final-3_44_16 | 2,606 | 33 |
+| Nextcloud desktop client | v35.0.6 | 370 | 36 |
 | FreeCAD | 26.3 | 251 | 19 |
-| KeePassXC | 2.8.0 | 103 | 20 |
-| Shotcut | v26.11.15 | 77 | 18 |
-| qBittorrent | release-5.3.1 | 73 | 25 |
+| KeePassXC | 2.8.0 | 102 | 19 |
+| Mixxx | 2.5.6 | 107 | 27 |
 | MuseScore | v4.7.8 | 66 | 25 |
-| Mumble | v1.5.939 | 69 | 13 |
+| qBittorrent | release-5.3.1 | 73 | 25 |
+| Shotcut | v26.11.15 | 75 | 17 |
+| Mumble | v1.5.939 | 68 | 13 |
+| PCSX2 | v2.8.2 | 35 | 16 |
+| Tiled | v1.12.2 | 43 | 8 |
 | Flameshot | v15.0.0 | 25 | 6 |
+| Nheko | v0.12.1 | 15 | 11 |
+| TeXstudio | 4.9.10 | 13 | 8 |
+| Mudlet | Mudlet-5.1.2 | 14 | 6 |
 | qTox | v1.17.6 | 7 | 4 |
+| Sigil | 2.8.6 | 3 | 3 |
+| CopyQ | v17.0.0 | 7 | 7 |
+| PCManFM-Qt | 2.5.0 | 7 | 3 |
+| Hydrogen | 1.2.7 | 3 | 3 |
 | LXQt panel | 2.5.1 | 1 | 1 |
+| DuckStation | latest | 1 | 1 |
+| LXQt runner | 2.5.0 | 1 | 1 |
+<!-- table:end -->
 
 These projects fix translations on Transifex, Weblate or Crowdin rather than in pull requests; one draft report per project is in [hunts/reports](hunts/reports). None is filed yet.
 

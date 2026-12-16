@@ -1,0 +1,157 @@
+{
+ "target": "hydrogen",
+ "repo": "hydrogen-music/hydrogen",
+ "ref": "1.2.7",
+ "dir": "data/i18n",
+ "source": "",
+ "commit": "712c25f5bd42942edcb927cd3668f21991efbee2",
+ "files": [
+  {
+   "path": "data/i18n/hydrogen_ca.ts",
+   "bytes": 192088,
+   "role": "translation",
+   "sha256": "5e3201e422537faa6bbea92073b0e5412051bc58a18bca609f1fa4843209809b",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_ca.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_cs.ts",
+   "bytes": 191067,
+   "role": "translation",
+   "sha256": "37dc97c0dcb639bbc94a11d5195defb0d179dc2022f00bfcb51df92e5057c92d",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_cs.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_de.ts",
+   "bytes": 207111,
+   "role": "translation",
+   "sha256": "9497369df60c42c9f43a2139954ebbd23760f208cb8544ce724d8325a7812d67",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_de.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_el.ts",
+   "bytes": 215291,
+   "role": "translation",
+   "sha256": "50d113490d91af745fd02411da21efea5087f8af2cbf04c5119e5b1b3726dd80",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_el.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_en.ts",
+   "bytes": 174612,
+   "role": "translation",
+   "sha256": "ca264c3c45785987f0f3d36c6cc736f05664e436916db95889040c7e6d2a18cb",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_en.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_en_GB.ts",
+   "bytes": 174721,
+   "role": "translation",
+   "sha256": "24b81c690bb906a01807c9a3d1e00edf5b15aaadc7e4cca46674c134c53ffa5e",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_en_GB.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_es.ts",
+   "bytes": 206711,
+   "role": "translation",
+   "sha256": "1aef44813c1af169bc925c6f8f44aaee6dcb012797cede745e36c8c19cb7fb86",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_es.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_fr.ts",
+   "bytes": 211667,
+   "role": "translation",
+   "sha256": "9be9cebf809ede4688f544550a008bc71335f3475f27bbf01d481f6bfac880da",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_fr.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_gl.ts",
+   "bytes": 197984,
+   "role": "translation",
+   "sha256": "1788bd95057f849c4f7533eb9ab154fc5a987b9ad166fb17391054d12d5d7d46",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_gl.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_hr.ts",
+   "bytes": 194629,
+   "role": "translation",
+   "sha256": "88e72856f4a7d1ddf31170d2eba77fde1636888e6ffd0f29a23e92083970d2f5",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_hr.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_hu_HU.ts",
+   "bytes": 192709,
+   "role": "translation",
+   "sha256": "ced7e608eb0d32852d0636579c8a236005f0a12d02dfccf55854b0196b4e3ad4",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_hu_HU.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_it.ts",
+   "bytes": 195369,
+   "role": "translation",
+   "sha256": "a6fffda9e814cfffaa33a4c003e4d3eb77f2a1bdf07df2a4b9f23d3f8b005f75",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_it.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_ja.ts",
+   "bytes": 199677,
+   "role": "translation",
+   "sha256": "55881683676754d056073730a34a514276435502764ee149fc24808d81050f6d",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_ja.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_nl.ts",
+   "bytes": 190370,
+   "role": "translation",
+   "sha256": "914b6c863d04c32571ccbc7ad8bed06e1fec4755d046ded42cb77278949a1a6e",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_nl.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_pl.ts",
+   "bytes": 191614,
+   "role": "translation",
+   "sha256": "e834348d9661b74b5b8a56a627652b2352b2b8e03871aa2696f9535f163eebb2",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_pl.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_pt_BR.ts",
+   "bytes": 206151,
+   "role": "translation",
+   "sha256": "738496181ab33216a26cfd8b9e8b6c434d3b26d6e3a5ed3af91749be4ab45107",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_pt_BR.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_ru.ts",
+   "bytes": 202801,
+   "role": "translation",
+   "sha256": "da437e7bc95db8c6a41dc71608db01ebd69b0c91bc2f2ee9b68ecc49bfe5ca99",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_ru.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_sr.ts",
+   "bytes": 208977,
+   "role": "translation",
+   "sha256": "d5fdfe12d9681ba11731e0c3c79d67d48dab11f0e0dde3c5fb0a90d35977350b",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_sr.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_sv.ts",
+   "bytes": 200322,
+   "role": "translation",
+   "sha256": "01d76c93c55abc3a3ced92de2a257418558b180abe1ce62a4d5f5662759f3776",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_sv.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_uk.ts",
+   "bytes": 209891,
+   "role": "translation",
+   "sha256": "6524218fafe6cd00aa73472404b4bbf0fd2c07bb9269ad47f88309c91f4aa5f8",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_uk.ts"
+  },
+  {
+   "path": "data/i18n/hydrogen_zh_CN.ts",
+   "bytes": 199810,
+   "role": "translation",
+   "sha256": "419718671fd0822be676c81d00cf7dc612177b43e0299236996f1f9535514827",
+   "cache": "cache/hydrogen/data/i18n/hydrogen_zh_CN.ts"
+  }
+ ]
+}

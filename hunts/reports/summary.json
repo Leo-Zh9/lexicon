@@ -3,15 +3,14 @@
   "repo": "keepassxreboot/keepassxc",
   "ref": "2.8.0",
   "platform": "Transifex",
-  "findings": 159,
-  "strings": 103,
-  "languages": 20,
+  "findings": 158,
+  "strings": 102,
+  "languages": 19,
   "kinds": {
    "plural_count_missing": 13,
    "placeholder_missing": 45,
    "placeholder_extra": 3,
-   "plural_forms": 41,
-   "markup_unbalanced": 1
+   "plural_forms": 41
   }
  },
  "qbittorrent": {
@@ -31,15 +30,15 @@
   "repo": "nextcloud/desktop",
   "ref": "v35.0.6",
   "platform": "Transifex",
-  "findings": 541,
-  "strings": 371,
+  "findings": 540,
+  "strings": 370,
   "languages": 36,
   "kinds": {
    "plural_count_missing": 3,
    "placeholder_missing": 324,
    "plural_forms": 38,
    "placeholder_extra": 3,
-   "markup_unbalanced": 3
+   "markup_unbalanced": 2
   }
  },
  "musescore": {
@@ -59,12 +58,12 @@
   "repo": "mumble-voip/mumble",
   "ref": "v1.5.939",
   "platform": "Hosted Weblate",
-  "findings": 84,
-  "strings": 69,
+  "findings": 83,
+  "strings": 68,
   "languages": 13,
   "kinds": {
    "placeholder_missing": 56,
-   "markup_unbalanced": 6,
+   "markup_unbalanced": 5,
    "placeholder_extra": 7
   }
  },
@@ -83,13 +82,12 @@
   "repo": "mltframework/shotcut",
   "ref": "v26.11.15",
   "platform": "Transifex",
-  "findings": 102,
-  "strings": 77,
-  "languages": 18,
+  "findings": 100,
+  "strings": 75,
+  "languages": 17,
   "kinds": {
    "placeholder_missing": 70,
-   "placeholder_extra": 5,
-   "markup_unbalanced": 2
+   "placeholder_extra": 5
   }
  },
  "freecad": {
@@ -110,14 +108,173 @@
   "repo": "qgis/QGIS",
   "ref": "final-3_44_16",
   "platform": "Transifex",
-  "findings": 3440,
-  "strings": 2612,
-  "languages": 35,
+  "findings": 3434,
+  "strings": 2606,
+  "languages": 33,
   "kinds": {
    "placeholder_missing": 2460,
    "placeholder_extra": 54,
-   "markup_unbalanced": 28,
-   "plural_count_missing": 70
+   "plural_count_missing": 70,
+   "markup_unbalanced": 22
+  }
+ },
+ "mixxx": {
+  "repo": "mixxxdj/mixxx",
+  "ref": "2.5.6",
+  "platform": "Transifex",
+  "findings": 125,
+  "strings": 107,
+  "languages": 27,
+  "kinds": {
+   "placeholder_missing": 60,
+   "placeholder_extra": 23,
+   "plural_count_missing": 24
+  }
+ },
+ "pcsx2": {
+  "repo": "PCSX2/pcsx2",
+  "ref": "v2.8.2",
+  "platform": "Crowdin",
+  "findings": 38,
+  "strings": 35,
+  "languages": 16,
+  "kinds": {
+   "placeholder_missing": 10,
+   "markup_unbalanced": 8,
+   "placeholder_extra": 16,
+   "plural_count_missing": 1
+  }
+ },
+ "tiled": {
+  "repo": "mapeditor/tiled",
+  "ref": "v1.12.2",
+  "platform": "Hosted Weblate",
+  "findings": 47,
+  "strings": 43,
+  "languages": 8,
+  "kinds": {
+   "placeholder_extra": 1,
+   "plural_count_missing": 32,
+   "placeholder_missing": 10
+  }
+ },
+ "copyq": {
+  "repo": "hluk/CopyQ",
+  "ref": "v17.0.0",
+  "platform": "Hosted Weblate",
+  "findings": 7,
+  "strings": 7,
+  "languages": 7,
+  "kinds": {
+   "placeholder_missing": 5,
+   "placeholder_extra": 2
+  }
+ },
+ "nheko": {
+  "repo": "Nheko-Reborn/nheko",
+  "ref": "v0.12.1",
+  "platform": "Weblate (weblate.nheko.im)",
+  "findings": 18,
+  "strings": 15,
+  "languages": 11,
+  "kinds": {
+   "placeholder_extra": 3,
+   "placeholder_missing": 10,
+   "plural_count_missing": 2
+  }
+ },
+ "sigil": {
+  "repo": "Sigil-Ebook/Sigil",
+  "ref": "2.8.6",
+  "platform": "Transifex",
+  "findings": 5,
+  "strings": 3,
+  "languages": 3,
+  "kinds": {
+   "placeholder_extra": 2,
+   "markup_unbalanced": 1
+  }
+ },
+ "mudlet": {
+  "repo": "Mudlet/Mudlet",
+  "ref": "Mudlet-5.1.2",
+  "platform": "Crowdin",
+  "findings": 14,
+  "strings": 14,
+  "languages": 6,
+  "kinds": {
+   "plural_count_missing": 1,
+   "placeholder_missing": 13
+  }
+ },
+ "texstudio": {
+  "repo": "texstudio-org/texstudio",
+  "ref": "4.9.10",
+  "platform": "repository",
+  "findings": 14,
+  "strings": 13,
+  "languages": 8,
+  "kinds": {
+   "placeholder_missing": 9,
+   "placeholder_extra": 2,
+   "markup_unbalanced": 1,
+   "plural_count_missing": 1
+  }
+ },
+ "hydrogen": {
+  "repo": "hydrogen-music/hydrogen",
+  "ref": "1.2.7",
+  "platform": "repository",
+  "findings": 3,
+  "strings": 3,
+  "languages": 3,
+  "kinds": {
+   "placeholder_missing": 3
+  }
+ },
+ "pcmanfm-qt": {
+  "repo": "lxqt/pcmanfm-qt",
+  "ref": "2.5.0",
+  "platform": "LXQt Weblate",
+  "findings": 7,
+  "strings": 7,
+  "languages": 3,
+  "kinds": {
+   "plural_count_missing": 5,
+   "placeholder_missing": 2
+  }
+ },
+ "duckstation": {
+  "repo": "stenzek/duckstation",
+  "ref": "latest",
+  "platform": "repository",
+  "findings": 1,
+  "strings": 1,
+  "languages": 1,
+  "kinds": {
+   "empty_form": 1
+  }
+ },
+ "lxqt-runner": {
+  "repo": "lxqt/lxqt-runner",
+  "ref": "2.5.0",
+  "platform": "LXQt Weblate",
+  "findings": 1,
+  "strings": 1,
+  "languages": 1,
+  "kinds": {
+   "markup_unbalanced": 1
+  }
+ },
+ "lxqt-panel": {
+  "repo": "lxqt/lxqt-panel",
+  "ref": "2.5.1",
+  "platform": "LXQt Weblate",
+  "findings": 1,
+  "strings": 1,
+  "languages": 1,
+  "kinds": {
+   "placeholder_extra": 1
   }
  },
  "qtox": {

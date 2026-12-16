@@ -1,0 +1,248 @@
+{
+ "target": "copyq",
+ "repo": "hluk/CopyQ",
+ "ref": "v17.0.0",
+ "dir": "translations",
+ "source": "",
+ "commit": "d0c179f75c04974bfe801289ea6e58a1a49535fc",
+ "files": [
+  {
+   "path": "translations/copyq_ar.ts",
+   "bytes": 157551,
+   "role": "translation",
+   "sha256": "7e2bd34c01b5ef8055750690474351de6ed1abe50a867c738325c30f6bf61681",
+   "cache": "cache/copyq/translations/copyq_ar.ts"
+  },
+  {
+   "path": "translations/copyq_ca.ts",
+   "bytes": 155502,
+   "role": "translation",
+   "sha256": "220c841b34f0e3a1abba0bb41aac7c548b42b22b01bf09ba032ccfafabfa77cc",
+   "cache": "cache/copyq/translations/copyq_ca.ts"
+  },
+  {
+   "path": "translations/copyq_cs.ts",
+   "bytes": 184707,
+   "role": "translation",
+   "sha256": "c6c0dc6a157bcfd101c3db0e36ce52315ad9fbf7d23f35fc412b1110d3f4ae41",
+   "cache": "cache/copyq/translations/copyq_cs.ts"
+  },
+  {
+   "path": "translations/copyq_da.ts",
+   "bytes": 179800,
+   "role": "translation",
+   "sha256": "127692c74698c6db2e9674ffbb58f1c835c3772543833267fd66b970326d3b01",
+   "cache": "cache/copyq/translations/copyq_da.ts"
+  },
+  {
+   "path": "translations/copyq_de.ts",
+   "bytes": 186988,
+   "role": "translation",
+   "sha256": "363c189185e42f0bc549bccca88e692fce53042c4305d26c3db37ab62cdf2645",
+   "cache": "cache/copyq/translations/copyq_de.ts"
+  },
+  {
+   "path": "translations/copyq_el.ts",
+   "bytes": 202857,
+   "role": "translation",
+   "sha256": "54be7a0f16949108724894f4e61fc2c99a8ab05a2bbe057198b4ab6884fde563",
+   "cache": "cache/copyq/translations/copyq_el.ts"
+  },
+  {
+   "path": "translations/copyq_es.ts",
+   "bytes": 185995,
+   "role": "translation",
+   "sha256": "9cc878fb305bddf479bcc7d502c592f770291b1d16f27e9249f82bbba3ea36c5",
+   "cache": "cache/copyq/translations/copyq_es.ts"
+  },
+  {
+   "path": "translations/copyq_et.ts",
+   "bytes": 154793,
+   "role": "translation",
+   "sha256": "d64659f59a37fa66501b31160d5aa1c026d3a3003f35900c859fd0f096e2dec9",
+   "cache": "cache/copyq/translations/copyq_et.ts"
+  },
+  {
+   "path": "translations/copyq_fa.ts",
+   "bytes": 156878,
+   "role": "translation",
+   "sha256": "aa1118c39ddb7f17e629a2eee8321cb4bf03f333623278e3def19e8f3bb133d8",
+   "cache": "cache/copyq/translations/copyq_fa.ts"
+  },
+  {
+   "path": "translations/copyq_fi.ts",
+   "bytes": 167126,
+   "role": "translation",
+   "sha256": "bbd4c21fea218dd9fa4fb32f12ab0e4839437ee11bed8c90e5c5a69be939ff04",
+   "cache": "cache/copyq/translations/copyq_fi.ts"
+  },
+  {
+   "path": "translations/copyq_fr.ts",
+   "bytes": 190877,
+   "role": "translation",
+   "sha256": "0c49f6a357bdce5160bd3d8f2c54d41f74a25acb4276476beb5022683c279421",
+   "cache": "cache/copyq/translations/copyq_fr.ts"
+  },
+  {
+   "path": "translations/copyq_ga.ts",
+   "bytes": 175222,
+   "role": "translation",
+   "sha256": "62612e38a0ed2d681fa4f7db5176ad487193f2da9d1bed33f710d919d4aa4f2a",
+   "cache": "cache/copyq/translations/copyq_ga.ts"
+  },
+  {
+   "path": "translations/copyq_he.ts",
+   "bytes": 172600,
+   "role": "translation",
+   "sha256": "53005ba4b9874225f55076e5a23ac35c9c92461d6b4947bba0f7b151fb10ce58",
+   "cache": "cache/copyq/translations/copyq_he.ts"
+  },
+  {
+   "path": "translations/copyq_hr.ts",
+   "bytes": 179971,
+   "role": "translation",
+   "sha256": "2afdacd1b08d9229668c7637a4bee6b3c08f6d0bece17ba8c19b527406941576",
+   "cache": "cache/copyq/translations/copyq_hr.ts"
+  },
+  {
+   "path": "translations/copyq_hu.ts",
+   "bytes": 155552,
+   "role": "translation",
+   "sha256": "3d933810ca5ec9bf0d4e2e8b1fbc9482e5a6d36d9cd6e857cd191fc31ed13ed3",
+   "cache": "cache/copyq/translations/copyq_hu.ts"
+  },
+  {
+   "path": "translations/copyq_id.ts",
+   "bytes": 168410,
+   "role": "translation",
+   "sha256": "184959f267fcd208735f90a518c4bc4408f9772d67f6485769a6a7807a656e52",
+   "cache": "cache/copyq/translations/copyq_id.ts"
+  },
+  {
+   "path": "translations/copyq_it.ts",
+   "bytes": 185758,
+   "role": "translation",
+   "sha256": "1339f154c79640b3025bf4ccc7c1abd92849e15de023d281376259bf9a52b652",
+   "cache": "cache/copyq/translations/copyq_it.ts"
+  },
+  {
+   "path": "translations/copyq_ja.ts",
+   "bytes": 191643,
+   "role": "translation",
+   "sha256": "a839e5676ef3e435009b43e78a484bc6673dcab50ce4d7f742f3a7f38b537ffb",
+   "cache": "cache/copyq/translations/copyq_ja.ts"
+  },
+  {
+   "path": "translations/copyq_kab.ts",
+   "bytes": 149585,
+   "role": "translation",
+   "sha256": "fab05470ea642508a98761dba835377ae10dba2ca0f420e3dccf9f4e67e479d3",
+   "cache": "cache/copyq/translations/copyq_kab.ts"
+  },
+  {
+   "path": "translations/copyq_ko.ts",
+   "bytes": 178534,
+   "role": "translation",
+   "sha256": "acac56e47b504c51be9251d421d83f5ccf11696898041e5045378966b3384633",
+   "cache": "cache/copyq/translations/copyq_ko.ts"
+  },
+  {
+   "path": "translations/copyq_lt.ts",
+   "bytes": 156189,
+   "role": "translation",
+   "sha256": "7274699f2e20e4be7c95d0ba733a57b8753e6886fae1c1f9d8c31f83c60cb292",
+   "cache": "cache/copyq/translations/copyq_lt.ts"
+  },
+  {
+   "path": "translations/copyq_nb.ts",
+   "bytes": 183527,
+   "role": "translation",
+   "sha256": "ba9449f98cc84661d074ac45f4bcd20f07b12c42373fb897b39ca162de3b49e2",
+   "cache": "cache/copyq/translations/copyq_nb.ts"
+  },
+  {
+   "path": "translations/copyq_nl.ts",
+   "bytes": 180985,
+   "role": "translation",
+   "sha256": "fcd2269d0f245a0b1a56533face0647040fbc9c174af14c6af8d975f939f74c4",
+   "cache": "cache/copyq/translations/copyq_nl.ts"
+  },
+  {
+   "path": "translations/copyq_pl.ts",
+   "bytes": 168065,
+   "role": "translation",
+   "sha256": "c63c5c51d24ac47724480e214b1bbc5aa0423c7949699f52e938d0d54d990b9a",
+   "cache": "cache/copyq/translations/copyq_pl.ts"
+  },
+  {
+   "path": "translations/copyq_pt_BR.ts",
+   "bytes": 186635,
+   "role": "translation",
+   "sha256": "0ca9ad58355574ab5dc0b6ddf94e2d7154ded3e304f96b76cbaf881992317676",
+   "cache": "cache/copyq/translations/copyq_pt_BR.ts"
+  },
+  {
+   "path": "translations/copyq_pt_PT.ts",
+   "bytes": 185258,
+   "role": "translation",
+   "sha256": "5b3485287045168a515751406cc1a177433b10908ea10deb19f365b185a0e8f8",
+   "cache": "cache/copyq/translations/copyq_pt_PT.ts"
+  },
+  {
+   "path": "translations/copyq_ru.ts",
+   "bytes": 206412,
+   "role": "translation",
+   "sha256": "75905b915fde80637164f1edc8a52084de6bdc5974fb0f9796afae5b96f44ba5",
+   "cache": "cache/copyq/translations/copyq_ru.ts"
+  },
+  {
+   "path": "translations/copyq_sk.ts",
+   "bytes": 165975,
+   "role": "translation",
+   "sha256": "8f18d9a9537121690acf7ae5732eb45cfc98b399d01245a4a2b6886afd0faf12",
+   "cache": "cache/copyq/translations/copyq_sk.ts"
+  },
+  {
+   "path": "translations/copyq_sv.ts",
+   "bytes": 182661,
+   "role": "translation",
+   "sha256": "493275b97da2be4978e9b98456f55f312f46d86af9acbb0e7ebea74c0a4d0160",
+   "cache": "cache/copyq/translations/copyq_sv.ts"
+  },
+  {
+   "path": "translations/copyq_tr.ts",
+   "bytes": 185844,
+   "role": "translation",
+   "sha256": "ca874a2ab4eacefb9e69af06e80ed27057c8ebda90d5f57a1b4db1217e23a0d1",
+   "cache": "cache/copyq/translations/copyq_tr.ts"
+  },
+  {
+   "path": "translations/copyq_uk.ts",
+   "bytes": 200796,
+   "role": "translation",
+   "sha256": "0754c07b57385fd7be8d354b5695e7c1f5db0c470185a6096c86a03789c643e5",
+   "cache": "cache/copyq/translations/copyq_uk.ts"
+  },
+  {
+   "path": "translations/copyq_vi.ts",
+   "bytes": 169820,
+   "role": "translation",
+   "sha256": "66dbf4f45c8e251d494d4da287dedf80a94a993a72a12ed8f7f68d0fece207af",
+   "cache": "cache/copyq/translations/copyq_vi.ts"
+  },
+  {
+   "path": "translations/copyq_zh_CN.ts",
+   "bytes": 180212,
+   "role": "translation",
+   "sha256": "c8d7c4cadc17d52b6169f7eb03d32d96cafaaa4118be1a428203fab399731ac0",
+   "cache": "cache/copyq/translations/copyq_zh_CN.ts"
+  },
+  {
+   "path": "translations/copyq_zh_TW.ts",
+   "bytes": 180560,
+   "role": "translation",
+   "sha256": "8c4c7970e0afaca31634a8b02285e840ce0997f6a70341dd8edc382f6b624ede",
+   "cache": "cache/copyq/translations/copyq_zh_TW.ts"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "target": "nheko",
+ "repo": "Nheko-Reborn/nheko",
+ "ref": "v0.12.1",
+ "dir": "resources/langs",
+ "source": "",
+ "commit": "dc910109ad1e8704f61f6cd923cbe8272b6c7fef",
+ "files": [
+  {
+   "path": "resources/langs/nheko_ar.ts",
+   "bytes": 205321,
+   "role": "translation",
+   "sha256": "3fadc0ed7aeba971e1c438d516dbb28bd936e7f6111d8c007031e6d95ac0edd5",
+   "cache": "cache/nheko/resources/langs/nheko_ar.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ca.ts",
+   "bytes": 203047,
+   "role": "translation",
+   "sha256": "21f604b00b63bac7f509a8a814eee29cefe8dcc01edc411ba220e05f6dc1a821",
+   "cache": "cache/nheko/resources/langs/nheko_ca.ts"
+  },
+  {
+   "path": "resources/langs/nheko_cs.ts",
+   "bytes": 203607,
+   "role": "translation",
+   "sha256": "c8db3f4ed0f05ab91939e446b0eee0dcd5ea5cfc21fbbf1c6db68b8c9794249f",
+   "cache": "cache/nheko/resources/langs/nheko_cs.ts"
+  },
+  {
+   "path": "resources/langs/nheko_de.ts",
+   "bytes": 232583,
+   "role": "translation",
+   "sha256": "acaf47b19914e854fcd7bf2a60d3a8c8b60caf277c2614a2bb6937263e37e6c8",
+   "cache": "cache/nheko/resources/langs/nheko_de.ts"
+  },
+  {
+   "path": "resources/langs/nheko_el.ts",
+   "bytes": 203822,
+   "role": "translation",
+   "sha256": "0f80f570c5cd56cc8b187f735e5ded46ee1db890c82af757164c2392da4b96f1",
+   "cache": "cache/nheko/resources/langs/nheko_el.ts"
+  },
+  {
+   "path": "resources/langs/nheko_en.ts",
+   "bytes": 222885,
+   "role": "translation",
+   "sha256": "25e8b0e2f56771e6bc2db373121dd0f346efa3470f15ae3540bb61ad08fb5768",
+   "cache": "cache/nheko/resources/langs/nheko_en.ts"
+  },
+  {
+   "path": "resources/langs/nheko_eo.ts",
+   "bytes": 225469,
+   "role": "translation",
+   "sha256": "e1829908d18daeaaf5a5a8f94b73d2bbfc746d7ed4dda7c7e9fab88f52c6e109",
+   "cache": "cache/nheko/resources/langs/nheko_eo.ts"
+  },
+  {
+   "path": "resources/langs/nheko_es.ts",
+   "bytes": 229654,
+   "role": "translation",
+   "sha256": "f974f742ef70b68343d87198441206090b069c4cc4e9dfe0fe3f221f5c9f8b09",
+   "cache": "cache/nheko/resources/langs/nheko_es.ts"
+  },
+  {
+   "path": "resources/langs/nheko_et.ts",
+   "bytes": 229622,
+   "role": "translation",
+   "sha256": "5336137ebde2453df40eeaa14d6ee4e8a2272ab7a9ac60032046b4133150374e",
+   "cache": "cache/nheko/resources/langs/nheko_et.ts"
+  },
+  {
+   "path": "resources/langs/nheko_fa.ts",
+   "bytes": 202602,
+   "role": "translation",
+   "sha256": "edab4e12e891f013a4f6c6c8eab259a19f9bf20321c7f4e9191e67a47d722d9d",
+   "cache": "cache/nheko/resources/langs/nheko_fa.ts"
+  },
+  {
+   "path": "resources/langs/nheko_fi.ts",
+   "bytes": 224693,
+   "role": "translation",
+   "sha256": "f8a8e0837ffa670757dd92650065f1be8bf170918f64dbd375dd902c13180a7f",
+   "cache": "cache/nheko/resources/langs/nheko_fi.ts"
+  },
+  {
+   "path": "resources/langs/nheko_fr.ts",
+   "bytes": 235437,
+   "role": "translation",
+   "sha256": "b9972af9211414afd7a2d993dc772c3226bea3c77eaa25cbac88192cba0a77b8",
+   "cache": "cache/nheko/resources/langs/nheko_fr.ts"
+  },
+  {
+   "path": "resources/langs/nheko_hu.ts",
+   "bytes": 211243,
+   "role": "translation",
+   "sha256": "cf74922c69752d04f015d8446f4da60a871b0d58ba54d5a1b80394a01ad9bf5f",
+   "cache": "cache/nheko/resources/langs/nheko_hu.ts"
+  },
+  {
+   "path": "resources/langs/nheko_id.ts",
+   "bytes": 227424,
+   "role": "translation",
+   "sha256": "0039e70f6c31b980f0c31728ad9bb5c7b9eed04660d360f6e592138fe3856c98",
+   "cache": "cache/nheko/resources/langs/nheko_id.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ie.ts",
+   "bytes": 203047,
+   "role": "translation",
+   "sha256": "6400fc8a0b95d00e2c612e3e03f6c46d3bf5ee1c344ff4149619b0d580c4e08f",
+   "cache": "cache/nheko/resources/langs/nheko_ie.ts"
+  },
+  {
+   "path": "resources/langs/nheko_it.ts",
+   "bytes": 208154,
+   "role": "translation",
+   "sha256": "8a12986aa48ac9371d7c5c692484d125b70b7df18e5cf56facb1440419d21eb4",
+   "cache": "cache/nheko/resources/langs/nheko_it.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ja.ts",
+   "bytes": 206769,
+   "role": "translation",
+   "sha256": "757f7c25fc6c27bf839854235b27ddce22bd3641e84b873e71fe34e89bb163b0",
+   "cache": "cache/nheko/resources/langs/nheko_ja.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ko.ts",
+   "bytes": 202521,
+   "role": "translation",
+   "sha256": "cec04087e17ae1718d5c41cbc5f053b85d5ef8cd06f4ec0ed1d18ec860c93f8d",
+   "cache": "cache/nheko/resources/langs/nheko_ko.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ml.ts",
+   "bytes": 206435,
+   "role": "translation",
+   "sha256": "67ff23097f8fe3ccaf5bfc0a76f4e0b19a174a5c5edffa42b07b9f81daed40e6",
+   "cache": "cache/nheko/resources/langs/nheko_ml.ts"
+  },
+  {
+   "path": "resources/langs/nheko_nl.ts",
+   "bytes": 228598,
+   "role": "translation",
+   "sha256": "de978f22b3de43794758c19a32d2bd92531e469f3bca7f8e3e4438226a964d49",
+   "cache": "cache/nheko/resources/langs/nheko_nl.ts"
+  },
+  {
+   "path": "resources/langs/nheko_pl.ts",
+   "bytes": 224269,
+   "role": "translation",
+   "sha256": "8de0263b1fdebdc190a07e1d8e5a4d4bc461d97d8ebff116723d04a3d2053f19",
+   "cache": "cache/nheko/resources/langs/nheko_pl.ts"
+  },
+  {
+   "path": "resources/langs/nheko_pt_BR.ts",
+   "bytes": 205344,
+   "role": "translation",
+   "sha256": "b63fb6fa8cc607e409a7799c7e8c959c0e82559ba532954fb69295f3d47911ad",
+   "cache": "cache/nheko/resources/langs/nheko_pt_BR.ts"
+  },
+  {
+   "path": "resources/langs/nheko_pt_PT.ts",
+   "bytes": 217070,
+   "role": "translation",
+   "sha256": "be1e61c4835916d4f60fed704f75b1e534641f71445ea97f68092d5059901205",
+   "cache": "cache/nheko/resources/langs/nheko_pt_PT.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ro.ts",
+   "bytes": 207719,
+   "role": "translation",
+   "sha256": "586645305cd27cfd706cc679d7cd6b6d5220df20878733a3a32b7b28ed462fbe",
+   "cache": "cache/nheko/resources/langs/nheko_ro.ts"
+  },
+  {
+   "path": "resources/langs/nheko_ru.ts",
+   "bytes": 229511,
+   "role": "translation",
+   "sha256": "c592060f849fd8617555335080f770e2147cc6356fc38901a1ccae2914fccbe6",
+   "cache": "cache/nheko/resources/langs/nheko_ru.ts"
+  },
+  {
+   "path": "resources/langs/nheko_si.ts",
+   "bytes": 203047,
+   "role": "translation",
+   "sha256": "0a77b2b8cdb32f348140b030b1dbc28a8c2cd51cb5707fecce482c328f3b9524",
+   "cache": "cache/nheko/resources/langs/nheko_si.ts"
+  },
+  {
+   "path": "resources/langs/nheko_sr_Latn.ts",
+   "bytes": 203612,
+   "role": "translation",
+   "sha256": "e66ceb13e8d8bb08946733a119d0853aa4517323359907d31e1bb6626c2fc8c7",
+   "cache": "cache/nheko/resources/langs/nheko_sr_Latn.ts"
+  },
+  {
+   "path": "resources/langs/nheko_sv.ts",
+   "bytes": 209423,
+   "role": "translation",
+   "sha256": "328573caa610524f594e24e2fb5427af4d29c5cade58bdae1a5563dbf4e60317",
+   "cache": "cache/nheko/resources/langs/nheko_sv.ts"
+  },
+  {
+   "path": "resources/langs/nheko_tr.ts",
+   "bytes": 207873,
+   "role": "translation",
+   "sha256": "9ab529443cb3ae6d77b589ee4114b3bfa48ca9b1566a52192029cc70825ed2f0",
+   "cache": "cache/nheko/resources/langs/nheko_tr.ts"
+  },
+  {
+   "path": "resources/langs/nheko_uk.ts",
+   "bytes": 254499,
+   "role": "translation",
+   "sha256": "77b24d8d6039b2e8652cd6c3e3d99f24da2c7e953467be423192cce005d13506",
+   "cache": "cache/nheko/resources/langs/nheko_uk.ts"
+  },
+  {
+   "path": "resources/langs/nheko_vi.ts",
+   "bytes": 202487,
+   "role": "translation",
+   "sha256": "957a6916959b7fae722126f1ddfd2f445ba051c5ff59e5b6a0e8322bde59528e",
+   "cache": "cache/nheko/resources/langs/nheko_vi.ts"
+  },
+  {
+   "path": "resources/langs/nheko_zh_CN.ts",
+   "bytes": 220069,
+   "role": "translation",
+   "sha256": "3967866504bbb919b7b171a0758c05eda006129cb1c2036ccbe73f01c7604b80",
+   "cache": "cache/nheko/resources/langs/nheko_zh_CN.ts"
+  },
+  {
+   "path": "resources/langs/nheko_zh_Hant.ts",
+   "bytes": 202517,
+   "role": "translation",
+   "sha256": "455ef9daa0cdebb0d507aa45fbdc50ba20429c7823cd9f2ffb3f6f38bfd8b585",
+   "cache": "cache/nheko/resources/langs/nheko_zh_Hant.ts"
+  }
+ ]
+}

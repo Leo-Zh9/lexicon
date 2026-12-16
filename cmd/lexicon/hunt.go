@@ -65,6 +65,27 @@ func hunt(args []string) int {
 			fmt.Fprintln(os.Stderr, mp, err)
 			return 1
 		}
+		cached := false
+		for _, fe := range m.Files {
+			if fe.Cache != "" {
+				if _, err := os.Stat(filepath.Join(*dir, fe.Cache)); err == nil {
+					cached = true
+				}
+				break
+			}
+		}
+		if !cached {
+			// Files are fetched on demand and may be deleted to save disk;
+			// the earlier findings for this target stay as they are.
+			fmt.Printf("%-18s files not in cache, previous findings kept\n", m.Target)
+			if old, err := os.ReadFile(filepath.Join(*out, "summary.json")); err == nil {
+				var prev map[string]any
+				if json.Unmarshal(old, &prev) == nil && prev[m.Target] != nil {
+					summary[m.Target] = prev[m.Target]
+				}
+			}
+			continue
+		}
 		f, err := os.Create(filepath.Join(*out, m.Target+".jsonl"))
 		if err != nil {
 			fmt.Fprintln(os.Stderr, err)

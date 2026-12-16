@@ -1,0 +1,171 @@
+{
+ "target": "duckstation",
+ "repo": "stenzek/duckstation",
+ "ref": "latest",
+ "dir": "src/duckstation-qt/translations",
+ "source": "",
+ "commit": "ada62605141b8847e8d85d90ff978ba9c5228a1d",
+ "files": [
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_az.ts",
+   "bytes": 1232872,
+   "role": "translation",
+   "sha256": "50853e55fdd9420b0c046e797a1776e4d47c708ef79c1ced553a416049b8ad9c",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_az.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_da.ts",
+   "bytes": 1184011,
+   "role": "translation",
+   "sha256": "11ea5493122f5e0e2c3ae259e97e701c84f1591f18c42c257c24054570c81160",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_da.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_de.ts",
+   "bytes": 1213243,
+   "role": "translation",
+   "sha256": "1fffc167ef501b3ac0a59e95bcf45e568348ec5028cdde24d7abc74a9dc8e5ac",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_de.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_en.ts",
+   "bytes": 16850,
+   "role": "translation",
+   "sha256": "83917bdc2bea052811c7beafa7f988f6e1a62e52d1272a12f6b1b1c503827829",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_en.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_es-ES.ts",
+   "bytes": 1172228,
+   "role": "translation",
+   "sha256": "dbb32a949f86c7e55f450caeb3ea80837391165c41a95226ecd80f34ddd7d83a",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_es-ES.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_es.ts",
+   "bytes": 1199658,
+   "role": "translation",
+   "sha256": "fbd5c98f70e2ab5b740e0057bad8d6eca10dd58122ae58d2b27e3a7a69d8d159",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_es.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_fr.ts",
+   "bytes": 1241785,
+   "role": "translation",
+   "sha256": "76bd5881239381a3c184178f1ad9a163a3ca771ae451f1f99a8f9e2548e8f58e",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_fr.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_he.ts",
+   "bytes": 1279589,
+   "role": "translation",
+   "sha256": "a5598a6b1943e867e5ee018f40edd2aa18e085ed7ec36d21de347c75fa34513e",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_he.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_id.ts",
+   "bytes": 1177977,
+   "role": "translation",
+   "sha256": "56c893bc6ea8b999e4608774d2f34c43c8269ce081f0c6707b8b69df6c78f492",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_id.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_it.ts",
+   "bytes": 1221659,
+   "role": "translation",
+   "sha256": "6bc2e0362d849088ba29fc58301bcb4d81e95c6b8694f34eed08e2937f1f9b4e",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_it.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_ja.ts",
+   "bytes": 1271073,
+   "role": "translation",
+   "sha256": "2041eb55e8cbebf0a0b93280528ed24859ddb4ce92f777b7e0ef407a92e2b5c8",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_ja.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_ko.ts",
+   "bytes": 1224285,
+   "role": "translation",
+   "sha256": "3704808037300de25e7b43e0e70cfd901a696572055a415712b52f672658bf67",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_ko.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_nl.ts",
+   "bytes": 1199646,
+   "role": "translation",
+   "sha256": "d3a6fb5ef1ab7375e85efea1be5977525aaab0ed40b69841fec6cab9caf255e2",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_nl.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_no.ts",
+   "bytes": 1177671,
+   "role": "translation",
+   "sha256": "b05f19b7562c61e8fd76d7411fe41be7a3272c7225ac5a1ea10c692cea04940a",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_no.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_pl.ts",
+   "bytes": 1213283,
+   "role": "translation",
+   "sha256": "19a5831b24b222bccc2471a0132433f0f8d0dd38e9b42de19f24e83132ea3f41",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_pl.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_pt-BR.ts",
+   "bytes": 1140008,
+   "role": "translation",
+   "sha256": "7d621daf5310ebd24e65edc4d0359748cd3343b9749a3194023067e00c90a801",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_pt-BR.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_pt-PT.ts",
+   "bytes": 1214455,
+   "role": "translation",
+   "sha256": "fddced00b8d232d9d63ee63702c7fdf078e9f9c7311730002f89f73c61498b8a",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_pt-PT.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_ru.ts",
+   "bytes": 1391504,
+   "role": "translation",
+   "sha256": "694eb63013bbd190fbb5b96a185ef2aead37857d72ddf802dbcf9b976806903f",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_ru.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_sv.ts",
+   "bytes": 1188480,
+   "role": "translation",
+   "sha256": "3821665be3f794156e7cea2cb502dfd521d2b40a97d2e362d32b13101487e89a",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_sv.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_tr.ts",
+   "bytes": 1202380,
+   "role": "translation",
+   "sha256": "fad2907e155cf4a213453c21855d6058c87b012aa19d80240453c683683391ed",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_tr.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_uk.ts",
+   "bytes": 1411410,
+   "role": "translation",
+   "sha256": "1a85db53bb0fcb46222b14d638132d277500b827a917c51ac2a06bdae7ebb20e",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_uk.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_vi.ts",
+   "bytes": 1229191,
+   "role": "translation",
+   "sha256": "f8dba4801043b44619734dac4cd3e704046b6861af7d267e1ceba0004c316996",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_vi.ts"
+  },
+  {
+   "path": "src/duckstation-qt/translations/duckstation-qt_zh-CN.ts",
+   "bytes": 1134796,
+   "role": "translation",
+   "sha256": "1f9530e82729563609839ebcf2fdd9a59feae5fa6f6981f1f2748762990deb74",
+   "cache": "cache/duckstation/src/duckstation-qt/translations/duckstation-qt_zh-CN.ts"
+  }
+ ]
+}

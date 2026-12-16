@@ -1,0 +1,409 @@
+{
+ "target": "pcmanfm-qt",
+ "repo": "lxqt/pcmanfm-qt",
+ "ref": "2.5.0",
+ "dir": "pcmanfm/translations",
+ "source": "",
+ "commit": "f4be744f07d929228fcdcf0232fd3bf4d2879910",
+ "files": [
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt.ts",
+   "bytes": 99335,
+   "role": "translation",
+   "sha256": "a3440a2cb29cd33fbbc5811dc2ceec33029f9142a38cbc002ccd70c03ded9b70",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ar.ts",
+   "bytes": 110469,
+   "role": "translation",
+   "sha256": "327d7fe4521a313982431af9b4d870ffd490725be6c17d1e2292d05e2de4d71d",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ar.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_arn.ts",
+   "bytes": 99350,
+   "role": "translation",
+   "sha256": "1ee32849862e9ee841e31d5b748632a7eb8feb51eb2349fe992483e4160eb7d3",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_arn.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ast.ts",
+   "bytes": 99350,
+   "role": "translation",
+   "sha256": "1942849c1f54d8ba15fc5f828d47d3eee1e732afe722e521459ffa7321737e1e",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ast.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_bg.ts",
+   "bytes": 114756,
+   "role": "translation",
+   "sha256": "e7f935fab1ae36cb26c842d0c6e5e373600e77cbb0b19ee100f67a00b4f8c7ce",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_bg.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ca.ts",
+   "bytes": 105689,
+   "role": "translation",
+   "sha256": "bf34ce8713d728813c85bf7d2bfb3c8c08b525b42179cce48db943880382ab7b",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ca.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_cs.ts",
+   "bytes": 105470,
+   "role": "translation",
+   "sha256": "78df9b1bba3ae142ff866f702b93dcaad3388fe23bd18345112ac3431356efb5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_cs.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_cy.ts",
+   "bytes": 95107,
+   "role": "translation",
+   "sha256": "b84f7a14460c812e0d071a370b839823b876de8461ad75f81b6522a940e9c6d7",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_cy.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_da.ts",
+   "bytes": 103073,
+   "role": "translation",
+   "sha256": "4b0b42917ab74dd4c004281baf88bf313a521c75a11f64f2e7b13f9014dbe4b5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_da.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_de.ts",
+   "bytes": 104732,
+   "role": "translation",
+   "sha256": "05d03243550373ffc38befbb3ef7aed561c3f6ecb98944d9279bc9b7d0659b5f",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_de.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_de_CH.ts",
+   "bytes": 99592,
+   "role": "translation",
+   "sha256": "8b703020f91ac555904648cfedd887a5655b769af6453ea5ac41244e9f74d5ed",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_de_CH.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_el.ts",
+   "bytes": 117160,
+   "role": "translation",
+   "sha256": "910bac1e94cbcc2421f3a89d3983d0e41f762217d8212eafc43633c4b0eb79c7",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_el.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_en_GB.ts",
+   "bytes": 96237,
+   "role": "translation",
+   "sha256": "531253c2ba6a0bc85686204261b03bdac94d97b399ab4cbf7c1f477387b18efe",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_en_GB.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_eo.ts",
+   "bytes": 100173,
+   "role": "translation",
+   "sha256": "20524667ffb4474ce677d6bcedd2671abdd79707eb12c307d46f09c6a3426317",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_eo.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_es.ts",
+   "bytes": 105380,
+   "role": "translation",
+   "sha256": "b8db24932d2516e1227ce15b310d68613e0425692b0da911ead4b61f88e1aace",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_es.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_es_VE.ts",
+   "bytes": 99592,
+   "role": "translation",
+   "sha256": "b314aed6ad3d72d97b817a59a4610de5d42acc538dac8ee2660f9a147a9dcc55",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_es_VE.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_et.ts",
+   "bytes": 102927,
+   "role": "translation",
+   "sha256": "2bcdfee285eb0e22666fdb52f781e18e2520cc4dfd1c4629f7065d95d5bc155a",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_et.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_eu.ts",
+   "bytes": 101450,
+   "role": "translation",
+   "sha256": "087fda366c10c203e96a62e466898cfe5840d21e0fcf9f04bdcecd1ef3d05ad3",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_eu.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_fi.ts",
+   "bytes": 103530,
+   "role": "translation",
+   "sha256": "86f5ff0ed995d07b2258112b8e7b1d5002c44ffe9085a8e891fe6bbdac817239",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_fi.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_fil.ts",
+   "bytes": 100352,
+   "role": "translation",
+   "sha256": "e1c598dc0b71f118408200a4faf9ea6d038e88eb2f05795241be78269cb3a8b4",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_fil.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_fr.ts",
+   "bytes": 106506,
+   "role": "translation",
+   "sha256": "19fa635500f56ee204328ee3578331b5405ff47c69c9f80e836c24b26ea03e67",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_fr.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ga.ts",
+   "bytes": 100507,
+   "role": "translation",
+   "sha256": "72bec31ea2059c2611fd3ca3ec0daf1567f03cdad4530fa957d2232579de5451",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ga.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_gl.ts",
+   "bytes": 102721,
+   "role": "translation",
+   "sha256": "3404e9b94e773184af83248a4000e5effbedb88a88abfbd2c923c7a614ee9253",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_gl.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_he.ts",
+   "bytes": 108334,
+   "role": "translation",
+   "sha256": "cc64a637f1b14bf14686e279d5315f1da7f8c0ad04791b3b46b9a9960df456cc",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_he.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_hi.ts",
+   "bytes": 118507,
+   "role": "translation",
+   "sha256": "098f4a1c766ed0a1b4bc9e83f39fae8efe92483698f1738772f581b6a138840b",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_hi.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_hr.ts",
+   "bytes": 104020,
+   "role": "translation",
+   "sha256": "89c1d290cf95fd203f2069a7bf8a9261a7a6ead4c99a551b40b9a4d240d155d1",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_hr.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_hu.ts",
+   "bytes": 101626,
+   "role": "translation",
+   "sha256": "eeca8917ceed6a695a6ece0d5163708be8985fe89c4598339077b744d986ec9f",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_hu.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_id.ts",
+   "bytes": 103005,
+   "role": "translation",
+   "sha256": "9f62d98c432255756c9e34719e33cb32baeb5d1b13fe1883f63600f773a59240",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_id.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ie.ts",
+   "bytes": 99403,
+   "role": "translation",
+   "sha256": "b2e22ef74c1b135a5711c516e538ab13ae5a1c906a05c1341dc9ef60163cd1c0",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ie.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_is.ts",
+   "bytes": 100574,
+   "role": "translation",
+   "sha256": "d84b37d0ba8e3b417de488dacccd25d6d24db1e3b3bfa49fdc50dc951dbf1dd5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_is.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_it.ts",
+   "bytes": 103897,
+   "role": "translation",
+   "sha256": "17060a17f173c5f078ad40763269dc58b82217ee300d7fd856b683208b9a6c2b",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_it.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ja.ts",
+   "bytes": 107376,
+   "role": "translation",
+   "sha256": "90063be11d4a0e0beb0002afec007339659761ceca0a3257fecfa62d9a0b98da",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ja.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ka.ts",
+   "bytes": 122487,
+   "role": "translation",
+   "sha256": "e1ef72d1a04195c56d056493b2c0625ae71ae18f4d13e7e169b96094c82e42c7",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ka.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_kab.ts",
+   "bytes": 96399,
+   "role": "translation",
+   "sha256": "c1ef79aa409434ae69cc86c4b2d29d4d4ff61be46000a4eaecbd8880fdd19eea",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_kab.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_kk.ts",
+   "bytes": 113080,
+   "role": "translation",
+   "sha256": "63c32ebfe664d84ca13c12a34f0b3b7912ee298fcadd9f9bb359031712937d1b",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_kk.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ko.ts",
+   "bytes": 104389,
+   "role": "translation",
+   "sha256": "975fd98c779efd12a879fd68b2a84905176c18892b3f1eb914a93f6c5fa056e2",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ko.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_lg.ts",
+   "bytes": 109105,
+   "role": "translation",
+   "sha256": "57c17cd39e64cd86bafb7b6eaa38b18b3e30988f6d1def9fbea37d593dfa1d59",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_lg.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_lt.ts",
+   "bytes": 105405,
+   "role": "translation",
+   "sha256": "27aab5623e8b832707d12c562292678e0eb92cf58266cf59ba6c60e5cc60d043",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_lt.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_lv.ts",
+   "bytes": 101147,
+   "role": "translation",
+   "sha256": "236a50e34cd9a7fefc2603117d2128ce07bf51aa3c8776c3d8d43386499a5625",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_lv.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_nb_NO.ts",
+   "bytes": 102443,
+   "role": "translation",
+   "sha256": "f950a5d0aae15d46d701b550542c83e46fdfc28b9abe61ec8e3b70f94e4739d5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_nb_NO.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_nl.ts",
+   "bytes": 104323,
+   "role": "translation",
+   "sha256": "864b1cd174b64f48cd89a3b15cd71893041611862b37b1f5f8f72739ab3f3f24",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_nl.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_oc.ts",
+   "bytes": 99547,
+   "role": "translation",
+   "sha256": "0c266262366dd108854103712d2da1575894d93520c39df1ffbeca26836d4105",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_oc.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_pl.ts",
+   "bytes": 104638,
+   "role": "translation",
+   "sha256": "556ecc9d2a16ff5b5d621f1d690cf15615f527dd3077c80047a9209628bad151",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_pl.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_pt.ts",
+   "bytes": 104418,
+   "role": "translation",
+   "sha256": "56eb4cf7b4b59ab7053abf0628f5185d9cbfc038027364e2ec37ee286aef8262",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_pt.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_pt_BR.ts",
+   "bytes": 104626,
+   "role": "translation",
+   "sha256": "7ebe32081d2eaec29e43c60734f224eb1dda350339b045057a84e6732ee1b6f5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_pt_BR.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ro.ts",
+   "bytes": 103381,
+   "role": "translation",
+   "sha256": "055593b5937ab945585da23144031513312fcb75a097fbfb84ec98a6677117c5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ro.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ru.ts",
+   "bytes": 114282,
+   "role": "translation",
+   "sha256": "08671d73bad43661ac8e28877f7210a45d2eec2edaeed882568c2f1f2b0e94ac",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ru.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_si.ts",
+   "bytes": 106778,
+   "role": "translation",
+   "sha256": "4f19700b753f75329ef8ecc209f5e3a191ad89d28f47db16a6d95318ac9bdaa8",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_si.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_sk_SK.ts",
+   "bytes": 104997,
+   "role": "translation",
+   "sha256": "1856e8a19aa4c7dc7ecc557f58f90a2555174b9ad547186459efe1e77cb0ea4b",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_sk_SK.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_sl.ts",
+   "bytes": 100435,
+   "role": "translation",
+   "sha256": "74e59036c606dc99a59e87f696f95c04aef674e522cf019a09b40d5a2305b0a5",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_sl.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_sv.ts",
+   "bytes": 103169,
+   "role": "translation",
+   "sha256": "23090872d9d206388925a5a6d0e40185cd2446d3e9def6698fe126a79aea0298",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_sv.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_tr.ts",
+   "bytes": 103974,
+   "role": "translation",
+   "sha256": "b08dce7070e0d29e35b0dc6d24162729648f8dda60b56890fdf4fa7a077fe14c",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_tr.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_ug.ts",
+   "bytes": 99589,
+   "role": "translation",
+   "sha256": "ccf9adca3052f34cadbcf86e8e6ac7518635c3813ae05b73ad33c2dc918c6d58",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_ug.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_uk.ts",
+   "bytes": 113713,
+   "role": "translation",
+   "sha256": "64eab930518e2579f12f8d9d917ce98fc3df93c751cd12d997f3b4297ef48d28",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_uk.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_vi.ts",
+   "bytes": 107686,
+   "role": "translation",
+   "sha256": "3d2015691981c77470835c23c302548ad4fc51dd199d1ee9c01ebb4ba5775b49",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_vi.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_zh_CN.ts",
+   "bytes": 101888,
+   "role": "translation",
+   "sha256": "0ae120daaa791fd9459177ab5ed4cd36eb019f30100ed07d1c33e8b3c7f9acd1",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_zh_CN.ts"
+  },
+  {
+   "path": "pcmanfm/translations/pcmanfm-qt_zh_TW.ts",
+   "bytes": 102235,
+   "role": "translation",
+   "sha256": "6a1dd8ba6b7f2e8a1e01e4220bebf814edc012430090e748c30a06878718919d",
+   "cache": "cache/pcmanfm-qt/pcmanfm/translations/pcmanfm-qt_zh_TW.ts"
+  }
+ ]
+}

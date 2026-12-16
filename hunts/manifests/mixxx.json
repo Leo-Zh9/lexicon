@@ -1,0 +1,556 @@
+{
+ "target": "mixxx",
+ "repo": "mixxxdj/mixxx",
+ "ref": "2.5.6",
+ "dir": "res/translations",
+ "source": "",
+ "commit": "3ebac449e7e5fe2a0186596657696e87ce8b0e56",
+ "files": [
+  {
+   "path": "res/translations/mixxx.ts",
+   "bytes": 753163,
+   "role": "translation",
+   "sha256": "f6cd20c818e54a3c5f951117cf618f4290fd7143ae9b0066390c1ae8a1c4be3f",
+   "cache": "cache/mixxx/res/translations/mixxx.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ar.ts",
+   "bytes": 718278,
+   "role": "translation",
+   "sha256": "ba9d6c711f07d65ff5466fc96657c2ff5a19e192c00ef8191f90124b7d208909",
+   "cache": "cache/mixxx/res/translations/mixxx_ar.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ar_DZ.ts",
+   "bytes": 710948,
+   "role": "translation",
+   "sha256": "f258b6c6289f1e6a93073002f6c8603a29f267b0ceab4585715bc38491b6c4af",
+   "cache": "cache/mixxx/res/translations/mixxx_ar_DZ.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ast.ts",
+   "bytes": 714300,
+   "role": "translation",
+   "sha256": "5586ee85c1f0137d1b1edc92a94ddcf3415480c22f1befbe2efc8f80175e90ab",
+   "cache": "cache/mixxx/res/translations/mixxx_ast.ts"
+  },
+  {
+   "path": "res/translations/mixxx_bg.ts",
+   "bytes": 725177,
+   "role": "translation",
+   "sha256": "206c17d4eafed0c08a006c02f3b9d3efc6dca8bbabb45a090b0a394c2679d00a",
+   "cache": "cache/mixxx/res/translations/mixxx_bg.ts"
+  },
+  {
+   "path": "res/translations/mixxx_br.ts",
+   "bytes": 712751,
+   "role": "translation",
+   "sha256": "73d1971570651e5fed100b5656fd370a5be3d34a255bfa884a7e574da5304b90",
+   "cache": "cache/mixxx/res/translations/mixxx_br.ts"
+  },
+  {
+   "path": "res/translations/mixxx_bs.ts",
+   "bytes": 712026,
+   "role": "translation",
+   "sha256": "720c4aef74aad4656095efa41c1fae4a6b476b6023774b685f3c6f95aa680642",
+   "cache": "cache/mixxx/res/translations/mixxx_bs.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ca.ts",
+   "bytes": 807779,
+   "role": "translation",
+   "sha256": "d7ac256f3e6a27b3b24e67b700b65c819fd751043a634b046b602fbc1c78953c",
+   "cache": "cache/mixxx/res/translations/mixxx_ca.ts"
+  },
+  {
+   "path": "res/translations/mixxx_cs.ts",
+   "bytes": 817938,
+   "role": "translation",
+   "sha256": "813fcc0005f6a3c5a3d58f55d8e98296aa7fc5b3b7c4313303f9ee3a64326960",
+   "cache": "cache/mixxx/res/translations/mixxx_cs.ts"
+  },
+  {
+   "path": "res/translations/mixxx_da.ts",
+   "bytes": 714823,
+   "role": "translation",
+   "sha256": "e972741d62292c9ed1f8a538a83fda8fa5edea7b33c7f5114108a1a30cdfe759",
+   "cache": "cache/mixxx/res/translations/mixxx_da.ts"
+  },
+  {
+   "path": "res/translations/mixxx_de.ts",
+   "bytes": 819651,
+   "role": "translation",
+   "sha256": "441b1c1ebffa999cbd32454329c5f20533adcf56e11fd22ef70edbb38aebbbd4",
+   "cache": "cache/mixxx/res/translations/mixxx_de.ts"
+  },
+  {
+   "path": "res/translations/mixxx_el.ts",
+   "bytes": 739128,
+   "role": "translation",
+   "sha256": "eeb0f263a02f5ed3d2536209bde7ba4429aaa70c7bc0a032c399404f35119f07",
+   "cache": "cache/mixxx/res/translations/mixxx_el.ts"
+  },
+  {
+   "path": "res/translations/mixxx_en_CA.ts",
+   "bytes": 766722,
+   "role": "translation",
+   "sha256": "9ee407100403e12fb6c09051e8f679b3a2aee4f309e8c6f55a44282bd3b1150d",
+   "cache": "cache/mixxx/res/translations/mixxx_en_CA.ts"
+  },
+  {
+   "path": "res/translations/mixxx_en_GB.ts",
+   "bytes": 766707,
+   "role": "translation",
+   "sha256": "0f0df58bc88ab0768225f08260c118aeaf1736b9763c707bc9b642d92c7834bb",
+   "cache": "cache/mixxx/res/translations/mixxx_en_GB.ts"
+  },
+  {
+   "path": "res/translations/mixxx_eo.ts",
+   "bytes": 711148,
+   "role": "translation",
+   "sha256": "d3204953b8df84bdcd0eaab4410c0668f61c98a2f5f4e2eb660e32560a825111",
+   "cache": "cache/mixxx/res/translations/mixxx_eo.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es.ts",
+   "bytes": 821981,
+   "role": "translation",
+   "sha256": "65baea20a4b7c1280c53f4b7f86bc03bf60c02fa7a018820728df884948efb69",
+   "cache": "cache/mixxx/res/translations/mixxx_es.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_419.ts",
+   "bytes": 821055,
+   "role": "translation",
+   "sha256": "be893f79a90540b101559694d8ae9720dcd8c558192892483486d5740170433a",
+   "cache": "cache/mixxx/res/translations/mixxx_es_419.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_AR.ts",
+   "bytes": 821041,
+   "role": "translation",
+   "sha256": "da2e3862b43d887a4c04b3c171a9ec7fe198c31ed3eb6b1a806acdd8dc966e9e",
+   "cache": "cache/mixxx/res/translations/mixxx_es_AR.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_CO.ts",
+   "bytes": 821041,
+   "role": "translation",
+   "sha256": "41f1d1f210cd87289d72e17c20f2c5db3b6726196e8d30c8d90e05a5f1ce2d4c",
+   "cache": "cache/mixxx/res/translations/mixxx_es_CO.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_CR.ts",
+   "bytes": 780465,
+   "role": "translation",
+   "sha256": "95161b981b9324d15966f2a6e2d5879294704af27040403b08af1e8a4792636b",
+   "cache": "cache/mixxx/res/translations/mixxx_es_CR.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_EC.ts",
+   "bytes": 780465,
+   "role": "translation",
+   "sha256": "0431cb8a6ddabf1f3ab09167464980a03e548d64cf03f5ead7913aec42466e90",
+   "cache": "cache/mixxx/res/translations/mixxx_es_EC.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_ES.ts",
+   "bytes": 821062,
+   "role": "translation",
+   "sha256": "e45e85ad51dcb0f51388868753578ec65093ddc8abcd4a93455ee3165ed1fb38",
+   "cache": "cache/mixxx/res/translations/mixxx_es_ES.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_MX.ts",
+   "bytes": 821021,
+   "role": "translation",
+   "sha256": "6fa61e590f10f0bfe04decc29a797c579b8cc781d013de557660e17b0fa30d0d",
+   "cache": "cache/mixxx/res/translations/mixxx_es_MX.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_PA.ts",
+   "bytes": 780465,
+   "role": "translation",
+   "sha256": "c1189d8e4e84d697313336db2ecb8225a3361e4a70b366b34ca4d44f5f9d2b12",
+   "cache": "cache/mixxx/res/translations/mixxx_es_PA.ts"
+  },
+  {
+   "path": "res/translations/mixxx_es_UY.ts",
+   "bytes": 780465,
+   "role": "translation",
+   "sha256": "2832a5ab0ab95d4ae95761128b5632d439bac133f31afcc7d70d1f4a0de7ae96",
+   "cache": "cache/mixxx/res/translations/mixxx_es_UY.ts"
+  },
+  {
+   "path": "res/translations/mixxx_et.ts",
+   "bytes": 715382,
+   "role": "translation",
+   "sha256": "d3994f2793d46f5c4d814e0a40a045db9b49b40519b3dffd968f54a659307c74",
+   "cache": "cache/mixxx/res/translations/mixxx_et.ts"
+  },
+  {
+   "path": "res/translations/mixxx_eu.ts",
+   "bytes": 717856,
+   "role": "translation",
+   "sha256": "f010e5efdfa9429d3f1577067871a3235e2cf0138d425673e7c745c185c68d33",
+   "cache": "cache/mixxx/res/translations/mixxx_eu.ts"
+  },
+  {
+   "path": "res/translations/mixxx_fa.ts",
+   "bytes": 717225,
+   "role": "translation",
+   "sha256": "3108147e5925b96a3021dcea33508233c2c985f82992bd0e6728e81badfed6c1",
+   "cache": "cache/mixxx/res/translations/mixxx_fa.ts"
+  },
+  {
+   "path": "res/translations/mixxx_fi.ts",
+   "bytes": 725029,
+   "role": "translation",
+   "sha256": "bc3a80f8e947cd62d4b90634375ecd26eecb386e82ba401a1524db906ab531a7",
+   "cache": "cache/mixxx/res/translations/mixxx_fi.ts"
+  },
+  {
+   "path": "res/translations/mixxx_fr.ts",
+   "bytes": 837697,
+   "role": "translation",
+   "sha256": "af41b8e4c736292bb47457d88f9d265db3aaf3f2c569220116ddac5640e6d30d",
+   "cache": "cache/mixxx/res/translations/mixxx_fr.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ga.ts",
+   "bytes": 712898,
+   "role": "translation",
+   "sha256": "3343b4baee46333fb43ebb4bb2581d7322be486501f768218c17d02398f92426",
+   "cache": "cache/mixxx/res/translations/mixxx_ga.ts"
+  },
+  {
+   "path": "res/translations/mixxx_gl.ts",
+   "bytes": 747643,
+   "role": "translation",
+   "sha256": "df42a4246cf70feaa083999fded934a4efac31635a6cda65a33146710e20ecb4",
+   "cache": "cache/mixxx/res/translations/mixxx_gl.ts"
+  },
+  {
+   "path": "res/translations/mixxx_he.ts",
+   "bytes": 721314,
+   "role": "translation",
+   "sha256": "bfda18ff48ffa93de0caddd4bd25b44f6bbb65723ae37a652dedc86e1e2509f1",
+   "cache": "cache/mixxx/res/translations/mixxx_he.ts"
+  },
+  {
+   "path": "res/translations/mixxx_hi_IN.ts",
+   "bytes": 721441,
+   "role": "translation",
+   "sha256": "7da115d0c878b2e705341c0b1835a67447011e3244c15b08c426f047d03c876d",
+   "cache": "cache/mixxx/res/translations/mixxx_hi_IN.ts"
+  },
+  {
+   "path": "res/translations/mixxx_hr.ts",
+   "bytes": 716291,
+   "role": "translation",
+   "sha256": "0a5380773ba1154faa64642cfc78cc98bfa99d297d70feb39b7c24a8c72a25d1",
+   "cache": "cache/mixxx/res/translations/mixxx_hr.ts"
+  },
+  {
+   "path": "res/translations/mixxx_hu.ts",
+   "bytes": 729019,
+   "role": "translation",
+   "sha256": "637d6c3e59ec2e7a85f5e624c9630945816b150ddb3a78888cd0b6b686005f4e",
+   "cache": "cache/mixxx/res/translations/mixxx_hu.ts"
+  },
+  {
+   "path": "res/translations/mixxx_hy.ts",
+   "bytes": 713119,
+   "role": "translation",
+   "sha256": "2c6ea98e20805abae3ab1e3eaf6874332ab325529463556a7a1e348630003274",
+   "cache": "cache/mixxx/res/translations/mixxx_hy.ts"
+  },
+  {
+   "path": "res/translations/mixxx_id.ts",
+   "bytes": 714580,
+   "role": "translation",
+   "sha256": "d0d3b8283967c058fbb972bf6e7e1d49c8f615d383174f1fd1a0ee53a1708953",
+   "cache": "cache/mixxx/res/translations/mixxx_id.ts"
+  },
+  {
+   "path": "res/translations/mixxx_is.ts",
+   "bytes": 711862,
+   "role": "translation",
+   "sha256": "61ca7568b81035620bc6063f4525aa02d106949d17887504d2d51f108b33057a",
+   "cache": "cache/mixxx/res/translations/mixxx_is.ts"
+  },
+  {
+   "path": "res/translations/mixxx_it.ts",
+   "bytes": 817899,
+   "role": "translation",
+   "sha256": "1342b7d1955a0c05afb3a721b16177e98f4d541d1917bc48cc1e26e9d9adbac5",
+   "cache": "cache/mixxx/res/translations/mixxx_it.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ja.ts",
+   "bytes": 734968,
+   "role": "translation",
+   "sha256": "f2b0e9eae1a61e08d10b919e10ef0456b38ef17096d03b773b698af143760ee2",
+   "cache": "cache/mixxx/res/translations/mixxx_ja.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ko.ts",
+   "bytes": 723000,
+   "role": "translation",
+   "sha256": "d7d57ea4f97940ed6b1e804454da407b091a7774d4540d157577a8066315ade6",
+   "cache": "cache/mixxx/res/translations/mixxx_ko.ts"
+  },
+  {
+   "path": "res/translations/mixxx_lb.ts",
+   "bytes": 712677,
+   "role": "translation",
+   "sha256": "b90f7caeb839711941011c4cace27dd6be4e8a4253d7e9f49756e060b79f7abd",
+   "cache": "cache/mixxx/res/translations/mixxx_lb.ts"
+  },
+  {
+   "path": "res/translations/mixxx_lt.ts",
+   "bytes": 717486,
+   "role": "translation",
+   "sha256": "d0141a986337ca67ded7608606415ccf74717aa44293cc529a4d6e12d0f3c286",
+   "cache": "cache/mixxx/res/translations/mixxx_lt.ts"
+  },
+  {
+   "path": "res/translations/mixxx_lv.ts",
+   "bytes": 714308,
+   "role": "translation",
+   "sha256": "b1888df3002d9decdfe9f863beeaf4464e204ee8edc7f9e7919fde20a40997aa",
+   "cache": "cache/mixxx/res/translations/mixxx_lv.ts"
+  },
+  {
+   "path": "res/translations/mixxx_mi.ts",
+   "bytes": 711897,
+   "role": "translation",
+   "sha256": "50d91efabf2e4ad4e725c29e5f05d4596d44efbcf99800b3f9cb4e05a8bf3921",
+   "cache": "cache/mixxx/res/translations/mixxx_mi.ts"
+  },
+  {
+   "path": "res/translations/mixxx_mk.ts",
+   "bytes": 714325,
+   "role": "translation",
+   "sha256": "41f1e796aafd10fec8dfbfd273d4cc319a00de4de8c0f0168582fd361383f193",
+   "cache": "cache/mixxx/res/translations/mixxx_mk.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ml.ts",
+   "bytes": 715018,
+   "role": "translation",
+   "sha256": "711aa04ec614ad6e0c4f12f05e3674bd239872ada2af97bde56838bfd8223030",
+   "cache": "cache/mixxx/res/translations/mixxx_ml.ts"
+  },
+  {
+   "path": "res/translations/mixxx_mn.ts",
+   "bytes": 711549,
+   "role": "translation",
+   "sha256": "85b42fff641d8b55832f31c676bb7a11c2381579afc69949f38873eb836d1c5f",
+   "cache": "cache/mixxx/res/translations/mixxx_mn.ts"
+  },
+  {
+   "path": "res/translations/mixxx_mr.ts",
+   "bytes": 712255,
+   "role": "translation",
+   "sha256": "f80375cf301594577729fe227d0782b53b0dc1e8d749a6f56e2df85d82ce9e9a",
+   "cache": "cache/mixxx/res/translations/mixxx_mr.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ms.ts",
+   "bytes": 711182,
+   "role": "translation",
+   "sha256": "b38329a282c5e9c82a7a55f7d84a46b7f7156551a38d7514a24b3ad6de967e80",
+   "cache": "cache/mixxx/res/translations/mixxx_ms.ts"
+  },
+  {
+   "path": "res/translations/mixxx_my.ts",
+   "bytes": 719212,
+   "role": "translation",
+   "sha256": "48e270a5f1bcf73a90dfc41696f15c2bb258e71982051116bbd7f9257ca5d7f9",
+   "cache": "cache/mixxx/res/translations/mixxx_my.ts"
+  },
+  {
+   "path": "res/translations/mixxx_nb.ts",
+   "bytes": 715803,
+   "role": "translation",
+   "sha256": "e3f5411cfcf925b40196e7268fb7c62ba5c4e33c899f50c253805041b7e5dcb8",
+   "cache": "cache/mixxx/res/translations/mixxx_nb.ts"
+  },
+  {
+   "path": "res/translations/mixxx_nl.ts",
+   "bytes": 814168,
+   "role": "translation",
+   "sha256": "0ad0d828034c8b398c67f9c3a27069a5b9c74237753547dcde4e33befb0b70b0",
+   "cache": "cache/mixxx/res/translations/mixxx_nl.ts"
+  },
+  {
+   "path": "res/translations/mixxx_nn.ts",
+   "bytes": 711363,
+   "role": "translation",
+   "sha256": "28e1d2ec09c6e9afb0e2819dc949f88c631bfea373693cf883446e81550ba772",
+   "cache": "cache/mixxx/res/translations/mixxx_nn.ts"
+  },
+  {
+   "path": "res/translations/mixxx_oc.ts",
+   "bytes": 712165,
+   "role": "translation",
+   "sha256": "936ef8b4867ad66302d4f70ca57fd13b0fcdc18fcbf7ab3d8850db9e1ce2e752",
+   "cache": "cache/mixxx/res/translations/mixxx_oc.ts"
+  },
+  {
+   "path": "res/translations/mixxx_pl.ts",
+   "bytes": 786250,
+   "role": "translation",
+   "sha256": "edf14e7d52340ea88d8ab40e90511ad27892dae3f9713ccf53beeaa8b589f924",
+   "cache": "cache/mixxx/res/translations/mixxx_pl.ts"
+  },
+  {
+   "path": "res/translations/mixxx_pt.ts",
+   "bytes": 777328,
+   "role": "translation",
+   "sha256": "02095ddda4127ff34b3c446630d417916fa0c37cc598ed70d8f89010762e90c4",
+   "cache": "cache/mixxx/res/translations/mixxx_pt.ts"
+  },
+  {
+   "path": "res/translations/mixxx_pt_BR.ts",
+   "bytes": 775854,
+   "role": "translation",
+   "sha256": "bcf86bfccc38d626780c3227584ef0226dcffd52380eae165d4d7048239aa90c",
+   "cache": "cache/mixxx/res/translations/mixxx_pt_BR.ts"
+  },
+  {
+   "path": "res/translations/mixxx_pt_PT.ts",
+   "bytes": 776907,
+   "role": "translation",
+   "sha256": "f4fa58761daa9bc363a6024330d5706b8e263531d8825396b14b3c2c15c1f09f",
+   "cache": "cache/mixxx/res/translations/mixxx_pt_PT.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ro.ts",
+   "bytes": 742048,
+   "role": "translation",
+   "sha256": "79e181edf2a81c0c74094c82b40d4ba05e2e7a551fc36af9a9b5441624ec4cd0",
+   "cache": "cache/mixxx/res/translations/mixxx_ro.ts"
+  },
+  {
+   "path": "res/translations/mixxx_ru.ts",
+   "bytes": 895882,
+   "role": "translation",
+   "sha256": "efb1a5766493626240b50eea6fbda39622407d53a2eccd51a798f95008497f09",
+   "cache": "cache/mixxx/res/translations/mixxx_ru.ts"
+  },
+  {
+   "path": "res/translations/mixxx_si.ts",
+   "bytes": 719349,
+   "role": "translation",
+   "sha256": "5f80e09d79231d6aa55ab48c137804e810493cd5bea75812abfbc91c98891c18",
+   "cache": "cache/mixxx/res/translations/mixxx_si.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sk.ts",
+   "bytes": 715413,
+   "role": "translation",
+   "sha256": "cc7f34d3e6eeeadf714ed0c036ea5f0519f0bb361b1535a03f16f99bccfaeb2b",
+   "cache": "cache/mixxx/res/translations/mixxx_sk.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sl.ts",
+   "bytes": 811640,
+   "role": "translation",
+   "sha256": "102f034eaee19c174fbf16285eee8c0676933dd9564a819d8bcf63b8613e19e1",
+   "cache": "cache/mixxx/res/translations/mixxx_sl.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sn.ts",
+   "bytes": 721507,
+   "role": "translation",
+   "sha256": "47498cb736afe8a63cc0ced67da177754545adb131d8ab66bf5f7f60c7024d97",
+   "cache": "cache/mixxx/res/translations/mixxx_sn.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sq_AL.ts",
+   "bytes": 743378,
+   "role": "translation",
+   "sha256": "d6af45044030c854f02a283627eb4ca309097b9e06658f3c42e5bd530005ea95",
+   "cache": "cache/mixxx/res/translations/mixxx_sq_AL.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sr.ts",
+   "bytes": 775846,
+   "role": "translation",
+   "sha256": "fc1fe83ff37d14d84cb340190a0e572973c4b59cd1f8c7aaac6f8ecc467b3dce",
+   "cache": "cache/mixxx/res/translations/mixxx_sr.ts"
+  },
+  {
+   "path": "res/translations/mixxx_sv.ts",
+   "bytes": 748747,
+   "role": "translation",
+   "sha256": "4091411f920c71477eaba50859efc7fd6f6be0c2e0e3804037098c7df21a8eb1",
+   "cache": "cache/mixxx/res/translations/mixxx_sv.ts"
+  },
+  {
+   "path": "res/translations/mixxx_te.ts",
+   "bytes": 712772,
+   "role": "translation",
+   "sha256": "2c626e6d3b149f8882a6ed17b97ba5f61bde52412530219871c81d3cd796caa6",
+   "cache": "cache/mixxx/res/translations/mixxx_te.ts"
+  },
+  {
+   "path": "res/translations/mixxx_tr.ts",
+   "bytes": 721578,
+   "role": "translation",
+   "sha256": "a3ce9d5d90121659c8def3f813bd9d7c868ab5ebb01846bf262d14cdcd79e03b",
+   "cache": "cache/mixxx/res/translations/mixxx_tr.ts"
+  },
+  {
+   "path": "res/translations/mixxx_uk.ts",
+   "bytes": 728564,
+   "role": "translation",
+   "sha256": "f597418e8e5f33cc2c8bec2c1bcb835bda4632a7bb6eee89574c9b7018bf802b",
+   "cache": "cache/mixxx/res/translations/mixxx_uk.ts"
+  },
+  {
+   "path": "res/translations/mixxx_uz.ts",
+   "bytes": 712254,
+   "role": "translation",
+   "sha256": "24c83150a202ac105cea04333436edb6e1531a4b90adba76a5416a562ad973c2",
+   "cache": "cache/mixxx/res/translations/mixxx_uz.ts"
+  },
+  {
+   "path": "res/translations/mixxx_vi.ts",
+   "bytes": 757975,
+   "role": "translation",
+   "sha256": "78f0560e50b43d125a8c3b08e89d3439fc192a7987c1d40fef77989557cbabec",
+   "cache": "cache/mixxx/res/translations/mixxx_vi.ts"
+  },
+  {
+   "path": "res/translations/mixxx_zh.ts",
+   "bytes": 788375,
+   "role": "translation",
+   "sha256": "84ce6f0923a0c929706447221dffa9f5d54b00eb52bbf91b4b240bf79f11a099",
+   "cache": "cache/mixxx/res/translations/mixxx_zh.ts"
+  },
+  {
+   "path": "res/translations/mixxx_zh_CN.ts",
+   "bytes": 788068,
+   "role": "translation",
+   "sha256": "75ac1bcfaabaf42174738c52cb65c9801af191c504eeaee38321ce528246ace8",
+   "cache": "cache/mixxx/res/translations/mixxx_zh_CN.ts"
+  },
+  {
+   "path": "res/translations/mixxx_zh_HK.ts",
+   "bytes": 788430,
+   "role": "translation",
+   "sha256": "c7c02808807d0e4e1ed09ee92586c528936c91f9c1ce6845cace45bbbf31980e",
+   "cache": "cache/mixxx/res/translations/mixxx_zh_HK.ts"
+  },
+  {
+   "path": "res/translations/mixxx_zh_TW.ts",
+   "bytes": 788908,
+   "role": "translation",
+   "sha256": "018ae6a5ac5d58a4a42f6b01c6dac1a4654d894d334ff11583d52f2c0564c0db",
+   "cache": "cache/mixxx/res/translations/mixxx_zh_TW.ts"
+  }
+ ]
+}

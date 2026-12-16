@@ -1,0 +1,262 @@
+{
+ "target": "texstudio",
+ "repo": "texstudio-org/texstudio",
+ "ref": "4.9.10",
+ "dir": "translation",
+ "source": "",
+ "commit": "429bdae2e446c5cca42fcee3454965446a62c52c",
+ "files": [
+  {
+   "path": "translation/qt_cs.ts",
+   "bytes": 1046540,
+   "role": "translation",
+   "sha256": "0366b31db8382a1953a69e37f7ece0a10ac3abb0ccfa1ad36f4740f27fcce9f6",
+   "cache": "cache/texstudio/translation/qt_cs.ts"
+  },
+  {
+   "path": "translation/qt_ja.ts",
+   "bytes": 409903,
+   "role": "translation",
+   "sha256": "6211662944698a2e19b3dc180f077de23cccf9ffbaf3ec28f9489266c27eb5f6",
+   "cache": "cache/texstudio/translation/qt_ja.ts"
+  },
+  {
+   "path": "translation/texstudio_ar.ts",
+   "bytes": 541930,
+   "role": "translation",
+   "sha256": "5c1390535b7ef1d8a1d886973a94085b23853fca98c68ebba3b9ef5273ff2a1b",
+   "cache": "cache/texstudio/translation/texstudio_ar.ts"
+  },
+  {
+   "path": "translation/texstudio_br.ts",
+   "bytes": 596258,
+   "role": "translation",
+   "sha256": "6839104f39f7bfac2656df3476e5936b5b77c3ae05339d8e350a1063b5d305ac",
+   "cache": "cache/texstudio/translation/texstudio_br.ts"
+  },
+  {
+   "path": "translation/texstudio_ca.ts",
+   "bytes": 570440,
+   "role": "translation",
+   "sha256": "07417f47e907fa6f818b0cef57d77f03140ae7a82dfc0f1e370d2521159c0d16",
+   "cache": "cache/texstudio/translation/texstudio_ca.ts"
+  },
+  {
+   "path": "translation/texstudio_cs.ts",
+   "bytes": 606787,
+   "role": "translation",
+   "sha256": "fd1c633f4c57421e6e731496992667e9187bc2e88b1eb091405eb7d756ce95c6",
+   "cache": "cache/texstudio/translation/texstudio_cs.ts"
+  },
+  {
+   "path": "translation/texstudio_de.ts",
+   "bytes": 622559,
+   "role": "translation",
+   "sha256": "fcea857ac5abbfb80b6da2ad82f56745e3f7e6cde1a3b0721d42909da59da51f",
+   "cache": "cache/texstudio/translation/texstudio_de.ts"
+  },
+  {
+   "path": "translation/texstudio_de_CH.ts",
+   "bytes": 622277,
+   "role": "translation",
+   "sha256": "e8bf8f0ed20d39dd41063c057cf6b81658490e76cb2c4b7a49ece9a3a9cf0352",
+   "cache": "cache/texstudio/translation/texstudio_de_CH.ts"
+  },
+  {
+   "path": "translation/texstudio_el.ts",
+   "bytes": 705562,
+   "role": "translation",
+   "sha256": "6dc8ec83da23fe2f86e29b0a57a4beed74ab16223c83c0c220015aa5f6ce30e1",
+   "cache": "cache/texstudio/translation/texstudio_el.ts"
+  },
+  {
+   "path": "translation/texstudio_en.ts",
+   "bytes": 579953,
+   "role": "translation",
+   "sha256": "b9613c115947ebc8567df1239ea4f6e4a3a125a7f98b8f07835d716b63ec4886",
+   "cache": "cache/texstudio/translation/texstudio_en.ts"
+  },
+  {
+   "path": "translation/texstudio_es.ts",
+   "bytes": 627685,
+   "role": "translation",
+   "sha256": "9d568e17af50557c4a4d668d32ac4494fd1d10019b4b7a0ef37c379701621fb7",
+   "cache": "cache/texstudio/translation/texstudio_es.ts"
+  },
+  {
+   "path": "translation/texstudio_fa.ts",
+   "bytes": 558214,
+   "role": "translation",
+   "sha256": "6258ddc826d25f0294aa1caa2f6b2fb06eff9f7460e2ec88c5f1b89a2178dd34",
+   "cache": "cache/texstudio/translation/texstudio_fa.ts"
+  },
+  {
+   "path": "translation/texstudio_fr.ts",
+   "bytes": 636077,
+   "role": "translation",
+   "sha256": "325730a64f66ecbb9945f8dc4d3091154c53d3e45e626f21a5f772e43f735f67",
+   "cache": "cache/texstudio/translation/texstudio_fr.ts"
+  },
+  {
+   "path": "translation/texstudio_gsw.ts",
+   "bytes": 606525,
+   "role": "translation",
+   "sha256": "0d4fc16d1400b6c938238c25bd582fe15860d520eb6ee4beb120e222db040dee",
+   "cache": "cache/texstudio/translation/texstudio_gsw.ts"
+  },
+  {
+   "path": "translation/texstudio_hu.ts",
+   "bytes": 625639,
+   "role": "translation",
+   "sha256": "2cff4d12a643442aabb998e650b59f10980bd43001c2ce6f5527427789993a8b",
+   "cache": "cache/texstudio/translation/texstudio_hu.ts"
+  },
+  {
+   "path": "translation/texstudio_id_ID.ts",
+   "bytes": 564091,
+   "role": "translation",
+   "sha256": "77335f8e51a83c2766b9161c52ea1add0b6d8dc4c18a26f9a77b23bc2488782a",
+   "cache": "cache/texstudio/translation/texstudio_id_ID.ts"
+  },
+  {
+   "path": "translation/texstudio_ie.ts",
+   "bytes": 532487,
+   "role": "translation",
+   "sha256": "073366667baf1fa10f5186b59803b63aa8b8e6c591d15c0370d025b1bbb8579a",
+   "cache": "cache/texstudio/translation/texstudio_ie.ts"
+  },
+  {
+   "path": "translation/texstudio_it.ts",
+   "bytes": 626007,
+   "role": "translation",
+   "sha256": "5afec28717f8055ae62ae8f21417f09ef8fa8e9d74be8f1febe752399c10ab76",
+   "cache": "cache/texstudio/translation/texstudio_it.ts"
+  },
+  {
+   "path": "translation/texstudio_ja.ts",
+   "bytes": 605383,
+   "role": "translation",
+   "sha256": "3d55e43834c3e6a06a8269488c07e7031cb71d8b3b7c269957c336f48139ad6e",
+   "cache": "cache/texstudio/translation/texstudio_ja.ts"
+  },
+  {
+   "path": "translation/texstudio_ko.ts",
+   "bytes": 567060,
+   "role": "translation",
+   "sha256": "58a1c2b640fdbe120cc77a7aedfd70880053f9dcc1a5af3c8dc536e400701ee7",
+   "cache": "cache/texstudio/translation/texstudio_ko.ts"
+  },
+  {
+   "path": "translation/texstudio_nb_NO.ts",
+   "bytes": 532165,
+   "role": "translation",
+   "sha256": "cfa2b8d7ed53cb587d6f04a760fb56928b017b2e2f54f569d153dcdfc077a454",
+   "cache": "cache/texstudio/translation/texstudio_nb_NO.ts"
+  },
+  {
+   "path": "translation/texstudio_nl.ts",
+   "bytes": 620164,
+   "role": "translation",
+   "sha256": "1608693974ece6728a39272949ac4b8b663d51ca5dcfee418ba4259ba1d9bbfd",
+   "cache": "cache/texstudio/translation/texstudio_nl.ts"
+  },
+  {
+   "path": "translation/texstudio_pl.ts",
+   "bytes": 585846,
+   "role": "translation",
+   "sha256": "c163d196097645786f17bb3065c212a87765ec1b642578405d9da003526491dd",
+   "cache": "cache/texstudio/translation/texstudio_pl.ts"
+  },
+  {
+   "path": "translation/texstudio_pt.ts",
+   "bytes": 620164,
+   "role": "translation",
+   "sha256": "d4361204b1421e36a46d6e0276d867739f783599eea3c5236ed2fcb9ad0e1035",
+   "cache": "cache/texstudio/translation/texstudio_pt.ts"
+  },
+  {
+   "path": "translation/texstudio_pt_BR.ts",
+   "bytes": 620969,
+   "role": "translation",
+   "sha256": "378cc2c28e1241b8423ca27b0d382fd248e01d687bbbdf683e5f4e1b55224f70",
+   "cache": "cache/texstudio/translation/texstudio_pt_BR.ts"
+  },
+  {
+   "path": "translation/texstudio_ru.ts",
+   "bytes": 683542,
+   "role": "translation",
+   "sha256": "8916fe55150d65cba70b63f8bd63fac0345baa0205fa387c2e301278c49dbc19",
+   "cache": "cache/texstudio/translation/texstudio_ru.ts"
+  },
+  {
+   "path": "translation/texstudio_ru_RU.ts",
+   "bytes": 683890,
+   "role": "translation",
+   "sha256": "f2acb964859f5e30b3a501216ab91b84a7c7e8339740f77b278c39f417e619a6",
+   "cache": "cache/texstudio/translation/texstudio_ru_RU.ts"
+  },
+  {
+   "path": "translation/texstudio_si.ts",
+   "bytes": 668459,
+   "role": "translation",
+   "sha256": "c45b49383830f513abcda9954743f987425437b26ca10b67ebb1f40701dc0513",
+   "cache": "cache/texstudio/translation/texstudio_si.ts"
+  },
+  {
+   "path": "translation/texstudio_sk.ts",
+   "bytes": 605023,
+   "role": "translation",
+   "sha256": "6c919f9b16feeab69cbd87b0035d5dff81c3ddb4ca12f6eed8d8f8cae36ba03e",
+   "cache": "cache/texstudio/translation/texstudio_sk.ts"
+  },
+  {
+   "path": "translation/texstudio_sq.ts",
+   "bytes": 600285,
+   "role": "translation",
+   "sha256": "9f17690faca65a74101ed7c8f9035ca81c31e917ed9f82a32e681c78d1af2d17",
+   "cache": "cache/texstudio/translation/texstudio_sq.ts"
+  },
+  {
+   "path": "translation/texstudio_sv.ts",
+   "bytes": 575757,
+   "role": "translation",
+   "sha256": "b8436efe5a26bd0a52394b9106b4109f34dc6c8b2d9be4d881b070daaca536de",
+   "cache": "cache/texstudio/translation/texstudio_sv.ts"
+  },
+  {
+   "path": "translation/texstudio_tr_TR.ts",
+   "bytes": 623544,
+   "role": "translation",
+   "sha256": "5543b2cb24ea5d25632e22156705cd01d70bc72c23af50b381690968fbbc08c1",
+   "cache": "cache/texstudio/translation/texstudio_tr_TR.ts"
+  },
+  {
+   "path": "translation/texstudio_ug.ts",
+   "bytes": 633548,
+   "role": "translation",
+   "sha256": "35b52f9a56674ea619deb286bae2e64d0b8c6883477459111fac646d302f7972",
+   "cache": "cache/texstudio/translation/texstudio_ug.ts"
+  },
+  {
+   "path": "translation/texstudio_uk.ts",
+   "bytes": 679700,
+   "role": "translation",
+   "sha256": "4d8fb34be3e1b0e634a2719d4ad23d012a2af4801603fd851de932f997d66bd7",
+   "cache": "cache/texstudio/translation/texstudio_uk.ts"
+  },
+  {
+   "path": "translation/texstudio_vi.ts",
+   "bytes": 569532,
+   "role": "translation",
+   "sha256": "436be426b9fd8c4fd76c6fbc51205bdd6a8943490aff32d1f29fda47dc6fcd79",
+   "cache": "cache/texstudio/translation/texstudio_vi.ts"
+  },
+  {
+   "path": "translation/texstudio_zh_CN.ts",
+   "bytes": 583097,
+   "role": "translation",
+   "sha256": "1a63952ee78400f5c34ed1835a91bd7b783de571e49c2ccfc7f243a6beb286be",
+   "cache": "cache/texstudio/translation/texstudio_zh_CN.ts"
+  }
+ ]
+}

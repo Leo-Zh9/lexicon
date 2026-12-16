@@ -1,0 +1,4 @@
+locale,file,line,link,problem,english,translation,what Qt shows
+el_GR,data/i18n/hydrogen_el.ts,1035,https://github.com/hydrogen-music/hydrogen/blob/712c25f5bd42942edcb927cd3668f21991efbee2/data/i18n/hydrogen_el.ts#L1035,placeholder missing or mistyped,The file %1 exists.  Overwrite the existing file?,Το αρχείο % υπάρχει. Να επανωγραφεί;,Το αρχείο % υπάρχει. Να επανωγραφεί;
+pt-BR,data/i18n/hydrogen_pt_BR.ts,186,https://github.com/hydrogen-music/hydrogen/blob/712c25f5bd42942edcb927cd3668f21991efbee2/data/i18n/hydrogen_pt_BR.ts#L186,placeholder missing or mistyped,Samplerate: %1,Taxa de amostragem: 1%,Taxa de amostragem: 1%
+zh_CN,data/i18n/hydrogen_zh_CN.ts,2321,https://github.com/hydrogen-music/hydrogen/blob/712c25f5bd42942edcb927cd3668f21991efbee2/data/i18n/hydrogen_zh_CN.ts#L2321,placeholder missing or mistyped,Could not write to temporary directory %1.,无法写入到临时目录 ％1 。,无法写入到临时目录 ％1 。

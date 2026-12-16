@@ -1,0 +1,2 @@
+locale,file,line,link,problem,english,translation,what Qt shows
+es_419,src/duckstation-qt/translations/duckstation-qt_es.ts,17103,https://github.com/stenzek/duckstation/blob/ada62605141b8847e8d85d90ff978ba9c5228a1d/src/duckstation-qt/translations/duckstation-qt_es.ts#L17103,empty form,%n replacement textures found.,%n texturas de reemplazo encontradas. | ,0 replacement textures found. (n = 0)

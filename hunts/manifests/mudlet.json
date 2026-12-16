@@ -1,0 +1,185 @@
+{
+ "target": "mudlet",
+ "repo": "Mudlet/Mudlet",
+ "ref": "Mudlet-5.1.2",
+ "dir": "translations/translated",
+ "source": "",
+ "commit": "f1ea3859175d4600d69c5ad427dbf420c1515e71",
+ "files": [
+  {
+   "path": "translations/translated/mudlet_ar_EG.ts",
+   "bytes": 579118,
+   "role": "translation",
+   "sha256": "b575cbb582e2abf3cf68c992be7772b7351bffbf675f6f03e8e7ccfeeab1ab23",
+   "cache": "cache/mudlet/translations/translated/mudlet_ar_EG.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_ar_SA.ts",
+   "bytes": 1174976,
+   "role": "translation",
+   "sha256": "3f1b92ced954bf7cc88efc69205821de9e4ceb580d6d3945e775150d520935e5",
+   "cache": "cache/mudlet/translations/translated/mudlet_ar_SA.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_cs_CZ.ts",
+   "bytes": 1372037,
+   "role": "translation",
+   "sha256": "a20fb804110439f84bcbbdc81a2eb94abafff9469b929bc43b4185cfe74ab931",
+   "cache": "cache/mudlet/translations/translated/mudlet_cs_CZ.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_de_DE.ts",
+   "bytes": 1288212,
+   "role": "translation",
+   "sha256": "f71431bb97ef6fafbf3e10dca2167d48338c533bd1373b9f3e2db6c6529be0d6",
+   "cache": "cache/mudlet/translations/translated/mudlet_de_DE.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_el_GR.ts",
+   "bytes": 1167614,
+   "role": "translation",
+   "sha256": "27b196e7a4601535d0a3bb269da5a297313d5e098707504b8c932bee265ccc8e",
+   "cache": "cache/mudlet/translations/translated/mudlet_el_GR.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_en_GB.ts",
+   "bytes": 1253916,
+   "role": "translation",
+   "sha256": "520c5d1e9042c72afc449b27abeee9ac34b614e82955fcc6f253039010b923a6",
+   "cache": "cache/mudlet/translations/translated/mudlet_en_GB.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_en_PT.ts",
+   "bytes": 1167628,
+   "role": "translation",
+   "sha256": "c0890bd2c8683d5d46d55d61cd8d6c796ee710169dab321a885e80aa7054d0e4",
+   "cache": "cache/mudlet/translations/translated/mudlet_en_PT.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_en_US.ts",
+   "bytes": 20506,
+   "role": "translation",
+   "sha256": "edf2400b35d89806a4b9400f2ea021dbe31915f8508de8eec825ab1ce75bfe58",
+   "cache": "cache/mudlet/translations/translated/mudlet_en_US.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_en_XY.ts",
+   "bytes": 1167602,
+   "role": "translation",
+   "sha256": "fdee3b06575973c53b1c680b1baa09f83c2002cc0d0573c6bbe44500f8964216",
+   "cache": "cache/mudlet/translations/translated/mudlet_en_XY.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_es_ES.ts",
+   "bytes": 1368890,
+   "role": "translation",
+   "sha256": "8595fd04d0d91b66762f3d688eeac1557664a17c0721c1971c904e588a7201df",
+   "cache": "cache/mudlet/translations/translated/mudlet_es_ES.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_fi_FI.ts",
+   "bytes": 1169534,
+   "role": "translation",
+   "sha256": "6728b4d6b5445cdabd73187230538a97e4390b825045eafcebfb1224dab748ae",
+   "cache": "cache/mudlet/translations/translated/mudlet_fi_FI.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_fr_FR.ts",
+   "bytes": 1177344,
+   "role": "translation",
+   "sha256": "342cf24bea4f5a069f166d281e62bee12b4a7d68106b3a613513e8d1784bc5cb",
+   "cache": "cache/mudlet/translations/translated/mudlet_fr_FR.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_he_IL.ts",
+   "bytes": 1167603,
+   "role": "translation",
+   "sha256": "c8a1e5b2a36f346f9e7fc9b216872e0b3e051b4370514bdf4858fbe950a5b8b3",
+   "cache": "cache/mudlet/translations/translated/mudlet_he_IL.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_it_IT.ts",
+   "bytes": 1301223,
+   "role": "translation",
+   "sha256": "674d8a01abc46190a1cf0e3b868e302029c0a7771f411a66ed8a79b7e79c71bf",
+   "cache": "cache/mudlet/translations/translated/mudlet_it_IT.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_ko_KR.ts",
+   "bytes": 1292336,
+   "role": "translation",
+   "sha256": "1ad49c45af9b6c60147be5fbf087840352d183738a97fcb785657f4f4b1a9347",
+   "cache": "cache/mudlet/translations/translated/mudlet_ko_KR.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_nl_NL.ts",
+   "bytes": 1171227,
+   "role": "translation",
+   "sha256": "52a4446e8634fa6a0667c850b447a164cb9787dc4be8bd3e68a7ed9f9ee98f19",
+   "cache": "cache/mudlet/translations/translated/mudlet_nl_NL.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_pl_PL.ts",
+   "bytes": 1297832,
+   "role": "translation",
+   "sha256": "ce4e5632139eb413aa544f182a40669f1207080a5c9aec6d4ed5aa69fa09e90d",
+   "cache": "cache/mudlet/translations/translated/mudlet_pl_PL.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_pt_BR.ts",
+   "bytes": 1278777,
+   "role": "translation",
+   "sha256": "cc74b6f229f70597eef18938f846edbdf5f1edc7b4db297b76f706b991dbffa9",
+   "cache": "cache/mudlet/translations/translated/mudlet_pt_BR.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_pt_PT.ts",
+   "bytes": 1174506,
+   "role": "translation",
+   "sha256": "c11cc8c3f08e292f42734044923b5c00036e8519897b1dae85a3bb36b388aa05",
+   "cache": "cache/mudlet/translations/translated/mudlet_pt_PT.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_ru_RU.ts",
+   "bytes": 1333857,
+   "role": "translation",
+   "sha256": "0d13ba333609fce0960c51f504cf70ee9fcc59cc03556a0206cdeb5ef2bfc7b1",
+   "cache": "cache/mudlet/translations/translated/mudlet_ru_RU.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_sv_SE.ts",
+   "bytes": 1169161,
+   "role": "translation",
+   "sha256": "d256ac2aea0ceec6d28810835bfbaa9230bfe62d2d2e925ef5f5a95ff366a4e9",
+   "cache": "cache/mudlet/translations/translated/mudlet_sv_SE.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_tr_TR.ts",
+   "bytes": 1169544,
+   "role": "translation",
+   "sha256": "49dde8a03faab843631b02f77f181b35feebbd144d092c181f3a00cc6c71be3a",
+   "cache": "cache/mudlet/translations/translated/mudlet_tr_TR.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_yd_YD.ts",
+   "bytes": 570873,
+   "role": "translation",
+   "sha256": "0158e616af95a4bde74e96ca64d4959f0042b5bb3260ffb92d2b08b3a52cb295",
+   "cache": "cache/mudlet/translations/translated/mudlet_yd_YD.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_zh_CN.ts",
+   "bytes": 1235616,
+   "role": "translation",
+   "sha256": "5bc07930f94d76058956c2712b7da26116503f3bf9b5a5d53ad109b831164fda",
+   "cache": "cache/mudlet/translations/translated/mudlet_zh_CN.ts"
+  },
+  {
+   "path": "translations/translated/mudlet_zh_TW.ts",
+   "bytes": 1230286,
+   "role": "translation",
+   "sha256": "1227b353582adfd2dedd13ca90e3a0510498b7c8e562cf06322e76e00a3c3937",
+   "cache": "cache/mudlet/translations/translated/mudlet_zh_TW.ts"
+  }
+ ]
+}

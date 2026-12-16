@@ -1,0 +1,213 @@
+{
+ "target": "tiled",
+ "repo": "mapeditor/tiled",
+ "ref": "v1.12.2",
+ "dir": "translations",
+ "source": "",
+ "commit": "1fd984638f9898af920103799bcd68b467287295",
+ "files": [
+  {
+   "path": "translations/tiled_ar_DZ.ts",
+   "bytes": 298845,
+   "role": "translation",
+   "sha256": "a0505e46ae23111651fbfd32b9d989c60112d26e4e338ae7e7d78a07e10ade87",
+   "cache": "cache/tiled/translations/tiled_ar_DZ.ts"
+  },
+  {
+   "path": "translations/tiled_bg.ts",
+   "bytes": 334079,
+   "role": "translation",
+   "sha256": "236a2ec51d95c61e741d2c8cdc25db1d4d323ab1ee85ca2ab5d1442c4b05a025",
+   "cache": "cache/tiled/translations/tiled_bg.ts"
+  },
+  {
+   "path": "translations/tiled_cs.ts",
+   "bytes": 301432,
+   "role": "translation",
+   "sha256": "23d8f270ec8e911e3403a71c797f5b47c17b42c884f164d8f88298287288a46b",
+   "cache": "cache/tiled/translations/tiled_cs.ts"
+  },
+  {
+   "path": "translations/tiled_de.ts",
+   "bytes": 298329,
+   "role": "translation",
+   "sha256": "af271bd6517e7ab79d4273078eb7dc47ab4b14caddd5ea22b8e843e7fdca1f82",
+   "cache": "cache/tiled/translations/tiled_de.ts"
+  },
+  {
+   "path": "translations/tiled_en.ts",
+   "bytes": 284711,
+   "role": "translation",
+   "sha256": "18c459d9e98e8f9494563fa6456bc370c30d10d47c92db8f3d2541b8225fee75",
+   "cache": "cache/tiled/translations/tiled_en.ts"
+  },
+  {
+   "path": "translations/tiled_es.ts",
+   "bytes": 295813,
+   "role": "translation",
+   "sha256": "54c55241a9a34c8e8ebcf79cae04d412a930297ce9ffe853aae673cb80ee7526",
+   "cache": "cache/tiled/translations/tiled_es.ts"
+  },
+  {
+   "path": "translations/tiled_fi.ts",
+   "bytes": 294693,
+   "role": "translation",
+   "sha256": "8eb2241d4ad4499f742d9dfecd9e237d172b1ae186815e921468ceea9740b50e",
+   "cache": "cache/tiled/translations/tiled_fi.ts"
+  },
+  {
+   "path": "translations/tiled_fr.ts",
+   "bytes": 305799,
+   "role": "translation",
+   "sha256": "926901124c5017eca03e0ae505bc0ef8a6839a4dded5d077b54a12d04b80eb6e",
+   "cache": "cache/tiled/translations/tiled_fr.ts"
+  },
+  {
+   "path": "translations/tiled_he.ts",
+   "bytes": 294525,
+   "role": "translation",
+   "sha256": "ffe0987d05b99fcfdc9cab7c2d0fe3dfc57b853673ebb93aea5eb0df84fccdc7",
+   "cache": "cache/tiled/translations/tiled_he.ts"
+  },
+  {
+   "path": "translations/tiled_hi.ts",
+   "bytes": 281769,
+   "role": "translation",
+   "sha256": "db1e6be3a2317335ee5b1c4cc7397fd768c0ff19dd5a0ad9f3fb6ada55c7ea3e",
+   "cache": "cache/tiled/translations/tiled_hi.ts"
+  },
+  {
+   "path": "translations/tiled_hu.ts",
+   "bytes": 300790,
+   "role": "translation",
+   "sha256": "23fa16b5f58a0765523236af85ad76d1c8c5e41524f2adfcc5d878f618d57723",
+   "cache": "cache/tiled/translations/tiled_hu.ts"
+  },
+  {
+   "path": "translations/tiled_it.ts",
+   "bytes": 296543,
+   "role": "translation",
+   "sha256": "d000ddae1b1490972e8fb518099a30b29de269aaa1cc13f79dd1de05a8a70940",
+   "cache": "cache/tiled/translations/tiled_it.ts"
+  },
+  {
+   "path": "translations/tiled_ja.ts",
+   "bytes": 305643,
+   "role": "translation",
+   "sha256": "594d79bbfddc7d2f8adcc54ce58c932f6ffa113cb26917c629b28c65228cce74",
+   "cache": "cache/tiled/translations/tiled_ja.ts"
+  },
+  {
+   "path": "translations/tiled_ko.ts",
+   "bytes": 302784,
+   "role": "translation",
+   "sha256": "9f56fab453821e652905f03280f3f734fc18f81f8ccc4c7fccd0dae8609fd6e5",
+   "cache": "cache/tiled/translations/tiled_ko.ts"
+  },
+  {
+   "path": "translations/tiled_lv.ts",
+   "bytes": 287607,
+   "role": "translation",
+   "sha256": "84cdec3fbce3b0da3f5c187609d78975e2108cc5523725d94919d4555ea50cb9",
+   "cache": "cache/tiled/translations/tiled_lv.ts"
+  },
+  {
+   "path": "translations/tiled_mr.ts",
+   "bytes": 283263,
+   "role": "translation",
+   "sha256": "d6aa9f1692f51dd75f11ed0b718386e7f7edd86a2ce0ef46bbc5567667e23735",
+   "cache": "cache/tiled/translations/tiled_mr.ts"
+  },
+  {
+   "path": "translations/tiled_nb.ts",
+   "bytes": 296560,
+   "role": "translation",
+   "sha256": "9821cfdbaf12edcb1fc7f386b96510ec33be69e250fd37f6bd62bdd2cdef513b",
+   "cache": "cache/tiled/translations/tiled_nb.ts"
+  },
+  {
+   "path": "translations/tiled_nl.ts",
+   "bytes": 288128,
+   "role": "translation",
+   "sha256": "81244b2aa790b517969db72193bfb3ad52c6515ed233abf5639c74b429608288",
+   "cache": "cache/tiled/translations/tiled_nl.ts"
+  },
+  {
+   "path": "translations/tiled_pl.ts",
+   "bytes": 295689,
+   "role": "translation",
+   "sha256": "e979b031f01218fe4bb9bc415e8c7c2f5987b2da75833a271e501ad0ea28e816",
+   "cache": "cache/tiled/translations/tiled_pl.ts"
+  },
+  {
+   "path": "translations/tiled_pt.ts",
+   "bytes": 298919,
+   "role": "translation",
+   "sha256": "3460bf06a51afb589cac8bbb884c69a3655a4c22833c7bfa3f16565702ef1e3f",
+   "cache": "cache/tiled/translations/tiled_pt.ts"
+  },
+  {
+   "path": "translations/tiled_pt_PT.ts",
+   "bytes": 298573,
+   "role": "translation",
+   "sha256": "58b5eeb5e4dd1fe81bd8baf4801b9422248e4798a8e8d1689757584b5311b8ac",
+   "cache": "cache/tiled/translations/tiled_pt_PT.ts"
+  },
+  {
+   "path": "translations/tiled_ru.ts",
+   "bytes": 331430,
+   "role": "translation",
+   "sha256": "36c49dd83b5e9e98b49e0ad3d9cb70d55445487d97efea278100cc240f30a519",
+   "cache": "cache/tiled/translations/tiled_ru.ts"
+  },
+  {
+   "path": "translations/tiled_sv.ts",
+   "bytes": 295490,
+   "role": "translation",
+   "sha256": "390f513c85d70a2d1bdedc36375036bcdea93f67557efc1f93093c39c88e00d0",
+   "cache": "cache/tiled/translations/tiled_sv.ts"
+  },
+  {
+   "path": "translations/tiled_ta.ts",
+   "bytes": 364650,
+   "role": "translation",
+   "sha256": "25a4c0ea06a2de57b08f7f605253fddc4f2d1c2c21671119b53345b9e00cd0fa",
+   "cache": "cache/tiled/translations/tiled_ta.ts"
+  },
+  {
+   "path": "translations/tiled_th.ts",
+   "bytes": 324369,
+   "role": "translation",
+   "sha256": "d17c099c27ddb78a58251c7b061d9a47a12a8b481c9725fa3b5c87715f2bc7dc",
+   "cache": "cache/tiled/translations/tiled_th.ts"
+  },
+  {
+   "path": "translations/tiled_tr.ts",
+   "bytes": 293050,
+   "role": "translation",
+   "sha256": "dc1adfed8dc87a23d015ce4d6cb6ea3bcb4867cd1f27ec6dd2f4a5511add1f82",
+   "cache": "cache/tiled/translations/tiled_tr.ts"
+  },
+  {
+   "path": "translations/tiled_uk.ts",
+   "bytes": 303887,
+   "role": "translation",
+   "sha256": "453f357a255dfda4311177867ce81ed876000a03571662a20ce795466a0506fe",
+   "cache": "cache/tiled/translations/tiled_uk.ts"
+  },
+  {
+   "path": "translations/tiled_zh_CN.ts",
+   "bytes": 288262,
+   "role": "translation",
+   "sha256": "a21d4fefea4dd1840e7d3f53ec6ccd5a6fe837a0063017e67ea64e6fca3e083f",
+   "cache": "cache/tiled/translations/tiled_zh_CN.ts"
+  },
+  {
+   "path": "translations/tiled_zh_TW.ts",
+   "bytes": 283649,
+   "role": "translation",
+   "sha256": "6383c5ef28ae3ce2c2ffac3f21bcd3037d67015a04797f704a1c71b1fe0914a0",
+   "cache": "cache/tiled/translations/tiled_zh_TW.ts"
+  }
+ ]
+}

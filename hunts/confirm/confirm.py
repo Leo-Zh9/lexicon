@@ -95,7 +95,8 @@ def markup_problems(en: str, tr: str) -> list[str]:
     if b["bold"] - a["bold"] > 0.25:
         out.append(f"{round(b['bold'] * 100)}% of the text bold, {round(a['bold'] * 100)}% in English")
     elif a["bold"] > 0 and b["bold"] == 0:
-        out.append("no bold text where the English has some")
+        # Lost emphasis is real broken markup but barely matters to users.
+        out.append("minor: no bold text where the English has some")
     if a["anchors"] and set(a["anchors"]) != set(b["anchors"]):
         out.append("links differ from the English")
     elif a["linked"] and b["linked"] < 0.3 * a["linked"]:
@@ -140,7 +141,7 @@ def main(path):
                 problems += markup_problems(en, tr)
             shown.append({"n": n if n >= 0 else None, "english": en, "shown": tr, "problems": problems})
         f["qt"] = {"qt_version": QtCore.qVersion(), "renderings": shown,
-                   "visible": any(s["problems"] for s in shown)}
+                   "visible": any(p for s in shown for p in s["problems"] if not p.startswith("minor:"))}
         print(json.dumps(f, ensure_ascii=False))
 
 

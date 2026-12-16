@@ -1,9 +1,9 @@
 <!-- draft for keepassxreboot/keepassxc, template: bug_report.yml; fix path: Transifex -->
-**Title:** 103 translations in 2.8.0 show placeholders Qt can't fill (20 languages)
+**Title:** 102 translations in 2.8.0 show placeholders Qt can't fill (19 languages)
 
 ### Describe the bug
 
-In the translation files shipped with 2.8.0, 103 translated strings in 20 languages don't show what the English shows: 45 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 41 are plural messages with fewer forms than Qt uses for the language, so Qt shows the English text instead; 13 are plural forms that leave out or mistype the count; 3 have a placeholder the code never fills, so users see `%1` or `%n` as text; 1 also break rich-text tags.
+In the translation files shipped with 2.8.0, 102 translated strings in 19 languages don't show what the English shows: 45 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 41 are plural messages with fewer forms than Qt uses for the language, so Qt shows the English text instead; 13 are plural forms that leave out or mistype the count; 3 have a placeholder the code never fills, so users see `%1` or `%n` as text.
 
 ### What users see
 
@@ -35,16 +35,15 @@ In the translation files shipped with 2.8.0, 103 translated strings in 20 langua
 | id | 1 | [L6175](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_id.ts#L6175) |
 | kab | 1 | [L10397](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_kab.ts#L10397) |
 | nb | 1 | [L1819](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_nb.ts#L1819) |
-| pt_BR | 1 | [L1438](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_pt_BR.ts#L1438) |
 | pt_PT | 1 | [L8906](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_pt_PT.ts#L8906) |
 | ru | 1 | [L9490](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ru.ts#L9490) |
 | tr | 1 | [L9055](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_tr.ts#L9055) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 45 placeholder missing or mistyped; 41 too few plural forms, English shown; 13 plural form without the count; 3 placeholder the code never fills; 1 broken rich-text tags.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 45 placeholder missing or mistyped; 41 too few plural forms, English shown; 13 plural form without the count; 3 placeholder the code never fills.
 
 ### How I checked
 
-I compiled each shipped .ts file at 2.8.0 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 103 are still the same on `develop` as of ba978178.
+I compiled each shipped .ts file at 2.8.0 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 102 are still the same on `develop` as of ba978178.
 
 ### Fix
 
