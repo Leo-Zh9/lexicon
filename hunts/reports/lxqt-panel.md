@@ -1,4 +1,5 @@
 <!-- draft for lxqt/lxqt-panel, template: bug_report.md; fix path: LXQt Weblate -->
+<!-- AI policy: none -->
 **Title:** 1 translations in 2.5.1 show placeholders Qt can't fill (1 languages)
 
 ### Describe the bug

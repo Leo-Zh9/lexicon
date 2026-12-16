@@ -1,4 +1,5 @@
 <!-- draft for qbittorrent/qBittorrent, template: bug_report.yml; fix path: Transifex -->
+<!-- AI policy: human must submit -->
 **Title:** 73 translations in release-5.3.1 show placeholders Qt can't fill (25 languages)
 
 ### Describe the bug

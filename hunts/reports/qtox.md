@@ -1,4 +1,5 @@
 <!-- draft for qTox/qTox, template: (none); fix path: Weblate -->
+<!-- AI policy: none -->
 **Title:** 7 translations in v1.17.6 show placeholders Qt can't fill (4 languages)
 
 ### Describe the bug

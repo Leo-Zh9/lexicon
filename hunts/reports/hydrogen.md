@@ -1,4 +1,5 @@
 <!-- draft for hydrogen-music/hydrogen, template: bug_report.md; fix path: repository -->
+<!-- AI policy: none -->
 **Title:** 3 translations in 1.2.7 show placeholders Qt can't fill (3 languages)
 
 ### Describe the bug

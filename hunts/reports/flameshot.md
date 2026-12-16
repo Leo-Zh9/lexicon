@@ -1,4 +1,5 @@
 <!-- draft for flameshot-org/flameshot, template: bug-report.yaml; fix path: Hosted Weblate -->
+<!-- AI policy: none -->
 **Title:** 23 translations in v15.0.0 show placeholders Qt can't fill (6 languages)
 
 ### Describe the bug

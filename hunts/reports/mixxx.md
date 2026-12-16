@@ -1,4 +1,5 @@
 <!-- draft for mixxxdj/mixxx, template: bug.yaml; fix path: Transifex -->
+<!-- AI policy: human must submit -->
 **Title:** 104 translations in 2.5.6 show placeholders Qt can't fill (26 languages)
 
 ### Describe the bug

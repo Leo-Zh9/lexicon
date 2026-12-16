@@ -1,4 +1,5 @@
 <!-- draft for nextcloud/desktop, template: BUG_REPORT.yml; fix path: Transifex -->
+<!-- AI policy: disclosure required -->
 **Title:** 338 translations in v35.0.6 show placeholders Qt can't fill (34 languages)
 
 ### Describe the bug

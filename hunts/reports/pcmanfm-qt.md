@@ -1,4 +1,5 @@
 <!-- draft for lxqt/pcmanfm-qt, template: bug_report.md; fix path: LXQt Weblate -->
+<!-- AI policy: none -->
 **Title:** 7 translations in 2.5.0 show placeholders Qt can't fill (3 languages)
 
 ### Describe the bug

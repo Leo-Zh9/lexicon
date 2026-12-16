@@ -1,4 +1,5 @@
 <!-- draft for mapeditor/tiled, template: bug_report.yaml; fix path: Hosted Weblate -->
+<!-- AI policy: none -->
 **Title:** 43 translations in v1.12.2 show placeholders Qt can't fill (8 languages)
 
 ### Describe the bug

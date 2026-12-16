@@ -1,4 +1,5 @@
 <!-- draft for qgis/QGIS, template: 10_bug_report.yml; fix path: Transifex -->
+<!-- AI policy: forbidden -->
 **Title:** 2597 translations in final-3_44_16 show placeholders Qt can't fill (33 languages)
 
 ### Describe the bug

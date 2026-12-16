@@ -107,6 +107,7 @@ def example(r):
 
 def main():
     recheck = json.loads((ROOT / "recheck.json").read_text())
+    policies = json.loads((ROOT / "policies.json").read_text()) if (ROOT / "policies.json").exists() else {}
     out = ROOT / "reports"
     out.mkdir(exist_ok=True)
     summary = {}
@@ -140,6 +141,7 @@ def main():
         ex = [example(by_locale[l][0]) + (l,) for l in locales[:3]]
         lines = [
             f"<!-- draft for {repo}, template: {meta['template']}; fix path: {meta['platform']} -->",
+            f"<!-- AI policy: {policies.get(target, {}).get('verdict', 'unread')} -->",
             f"**Title:** {len(strings)} translations in {ref} show placeholders Qt can't fill ({len(by_locale)} languages)",
             "",
             "### Describe the bug",

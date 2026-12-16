@@ -1,4 +1,5 @@
 <!-- draft for musescore/MuseScore, template: bug-report.yml; fix path: Transifex -->
+<!-- AI policy: disclosure required -->
 **Title:** 59 translations in v4.7.8 show placeholders Qt can't fill (23 languages)
 
 ### Describe the bug
