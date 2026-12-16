@@ -58,7 +58,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 ## 7. CI
 
-- Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; build #3 passed every stage on commit `91776df` (log in `results/ci/jenkins-build-3.log`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Later commits were checked with the same tests run locally; a second Jenkins run on the final commit could not start because the shared Docker VM was out of disk. Reproduce: [docs/ci.md](ci.md).
+- Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; passed every stage on `91776df` and again on `d856546` (logs in `results/ci/`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Reproduce: [docs/ci.md](ci.md).
 
 - GitHub Actions (`.github/workflows/ci.yml`) runs vet, unit and integration tests against a MySQL service, fixture round trips, the WebAssembly build, the worker tests and a self-test of the translation-check action on every push; green on `633edbd`.
 
