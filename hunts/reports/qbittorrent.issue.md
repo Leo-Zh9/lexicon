@@ -20,7 +20,7 @@ Qt only fills `%` followed by a number, so `% 1` and `1%` stay on screen as type
 ### Steps to reproduce
 
 1. Tools → Options → Behavior → Language: Thai, then restart qBittorrent.
-2. Download a torrent with less than an hour left.
+2. Download a torrent with between 1 and 60 minutes left.
 3. The ETA column shows "% 1 นาที" instead of the minutes left (`misc.cpp`, `"%1m"`).
 4. With Language: Finnish and "torrent added" notifications on, adding a torrent shows `"% 1" lisättiin.` instead of its name.
 
@@ -56,7 +56,7 @@ Qt only fills `%` followed by a number, so `% 1` and `1%` stay on screen as type
 
 **uk** (2, `qbittorrent_uk.ts`): 10106, 10116
 
-**zh** (2, `qbittorrent_zh.ts`): 5955, 7918
+**zh** (2, `qbittorrent_zh_CN.ts`): 5955, 7918
 
 **ar** (1, `qbittorrent_ar.ts`): 9595
 
@@ -85,3 +85,5 @@ Found while bug hunting translation files with lexicon, a tool I built.
 ### Log(s) & preferences file(s)
 
 n/a (the strings are in the shipped translation files)
+
+

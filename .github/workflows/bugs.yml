@@ -1,0 +1,35 @@
+# Refreshes the "Bugs found" table from GitHub and the projects' translation
+# files, and commits only when it changed.
+name: bugs
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bugs
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update the table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/bugs.py
+      - name: Commit if changed
+        env:
+          GIT_AUTHOR_NAME: Leo Zhang
+          GIT_AUTHOR_EMAIL: 175641943+Leo-Zh9@users.noreply.github.com
+          GIT_COMMITTER_NAME: Leo Zhang
+          GIT_COMMITTER_EMAIL: 175641943+Leo-Zh9@users.noreply.github.com
+        run: |
+          if git diff --quiet -- README.md docs/EVIDENCE.md; then
+            echo "table unchanged"
+            exit 0
+          fi
+          git add README.md docs/EVIDENCE.md
+          git commit -m "update bugs table"
+          git push

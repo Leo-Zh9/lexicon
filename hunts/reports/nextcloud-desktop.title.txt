@@ -1,1 +1,1 @@
-Translated strings show "% 1" or "1%" instead of file names and numbers in 36 languages
+Translated strings show "% 1" or "1%" instead of file names and numbers in 34 languages

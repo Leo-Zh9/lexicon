@@ -83,3 +83,4 @@ All (the strings are in the shipped translation files)
 </details>
 
 Found while bug hunting translation files with lexicon, a tool I built.
+

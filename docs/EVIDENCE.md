@@ -67,8 +67,17 @@ What each capability is, where it lives, how it was measured and how to reproduc
 - **Capability:** the validator run over the `.ts` files open-source Qt applications ship in a release, each finding confirmed with Qt's own `lrelease` and `QTranslator`, rechecked on the default branch, checked against the code at the tag with lupdate, and turned into one draft report per project for its translation platform.
 - **Files:** `hunts/` (`fetch.py`, `confirm/confirm.py`, `recheck.py`, `live.py`, `drafts.py`, `issue_*.py`), `cmd/lexicon/hunt.go`, line tracking in `internal/l10n`.
 - **Result:** 24 projects, 1,154 files, 2,920,845 finished translations; 5,624 validator errors, 5,277 shown by Qt as visible to users (rich text laid out with `QTextDocument`; plural fallbacks where the translation was English already are not counted), 5,158 still on the default branch, 3,820 distinct strings reported after excluding strings the released code no longer uses, empty sources, harmless cases and lost-bold-only markup. Read by hand: 104, of which 98 real, 5 lost bold only, 1 false positive. Four false-positive classes found during the hunt were fixed with tests before counting.
-- **Filed:** [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715), 2026-12-15, open: 338 translations in 34 languages that the 35.0.6 code still uses show `% 1` or `1%` instead of a value. Every filed report and its status is in the README's "Bugs found" table.
-- **Limitations:** 42 rich-text findings render close to the English and are not reported; the first report is filed but not yet answered, so no maintainer has confirmed any of it. `live.py` relies on lupdate plus a text search: a message whose text survives elsewhere in the code counts as live, so those matches are read by hand before filing.
+- **Filed:** every report and its live status (refreshed daily by `scripts/bugs.py`):
+
+<!-- bugs:start -->
+| Project | Bug | Link | Filed | Status | Last activity |
+|---|---|---|---|---|---|
+| Nextcloud desktop client | 338 translations show "% 1" or "1%" instead of a file name, folder or number (Irish 212, Persian 33) | [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715) | 2026-12-15 | Awaiting response | none yet |
+| KeePassXC | 41 Khmer plural messages always show in English; 61 more strings show "1%", "% 1" or "٪n" instead of values | [keepassxreboot/keepassxc#14283](https://github.com/keepassxreboot/keepassxc/issues/14283) | 2026-12-15 | Awaiting response | none yet |
+| qBittorrent | 67 translations show "% 1" or "1%" instead of torrent names, paths and numbers; 6 have broken bold tags | [qbittorrent/qBittorrent#25564](https://github.com/qbittorrent/qBittorrent/issues/25564) | 2026-12-15 | Awaiting response | none yet |
+<!-- bugs:end -->
+
+- **Limitations:** 42 rich-text findings render close to the English and are not reported; no maintainer had confirmed any report when they were filed; the table above tracks their answers. `live.py` relies on lupdate plus a text search: a message whose text survives elsewhere in the code counts as live, so those matches are read by hand before filing.
 - **Reproduce:** `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `drafts.py` as in `hunts/README.md`.
 
 ## 9. Translation check for other projects' CI

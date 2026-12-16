@@ -43,7 +43,8 @@ def details(by, tag, prefix):
     out = [f"<details><summary>All affected strings by language (line numbers in the translation files at {tag})</summary>", ""]
     for l in sorted(by, key=lambda l: (-len(by[l]), l)):
         rs = sorted(by[l], key=lambda r: int(r["line"]))
-        out += [f"**{l}** ({len(rs)}, `{prefix}{l}.ts`): " + ", ".join(r["line"] for r in rs), ""]
+        files = sorted({r["file"].rsplit("/", 1)[-1] for r in rs})
+        out += [f"**{l}** ({len(rs)}, {', '.join(f'`{f}`' for f in files)}): " + ", ".join(r["line"] for r in rs), ""]
     return out + ["</details>"]
 
 
@@ -120,7 +121,7 @@ def qbittorrent():
         "Translations come from Transifex, so these need fixing there by each language team; editing the `.ts` files here would be undone by the next sync.", "",
         "### Steps to reproduce", "",
         "1. Tools → Options → Behavior → Language: Thai, then restart qBittorrent.",
-        '2. Download a torrent with less than an hour left.',
+        '2. Download a torrent with between 1 and 60 minutes left.',
         '3. The ETA column shows "% 1 นาที" instead of the minutes left (`misc.cpp`, `"%1m"`).',
         '4. With Language: Finnish and "torrent added" notifications on, adding a torrent shows `\"% 1\" lisättiin.` instead of its name.', "",
         "### Additional context", "",
@@ -132,8 +133,14 @@ def qbittorrent():
     return "qbittorrent", title, L
 
 
+FILED = {b["target"] for b in json.loads((ROOT.parent / "findings" / "bugs.json").read_text())}
+
 for target, title, L in (keepassxc(), qbittorrent()):
     body = "\n".join(L) + "\n"
+    if target in FILED:
+        # reports/<target>.issue.md holds the text as filed; never overwrite it.
+        (ROOT / "reports" / f"{target}.draft.md").write_text(f"{title}\n\n{body}")
+        continue
     (ROOT / "reports" / f"{target}.issue.md").write_text(body)
     (ROOT / "reports" / f"{target}.title.txt").write_text(title + "\n")
     print(target, "|", title, "|", len(body), "chars")

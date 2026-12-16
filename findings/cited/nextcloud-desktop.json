@@ -1,0 +1,3785 @@
+[
+{
+"path": "translations/client_bg.ts",
+"line": 2136,
+"locale": "bg_BG",
+"context": "OCC::BulkPropagatorJob",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"Файл% 1 не може да бъде качен, тъй като съществува друг файл със същото име, само че е в  различено дело"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 2379,
+"locale": "bg_BG",
+"context": "OCC::ClientSideEncryption",
+"source": "Please enter your end-to-end encryption passphrase:<br><br>Username: %2<br>Account: %3<br>",
+"comment": "",
+"forms": [
+"Моля, въведете паролата си за шифроване от край до край:<br><br> Потребител:% 2<br>Профил:% 3<br>"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 2398,
+"locale": "bg_BG",
+"context": "OCC::ConflictDialog",
+"source": "Conflicting versions of %1.",
+"comment": "",
+"forms": [
+"Конфликтни версии на% 1."
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 2596,
+"locale": "bg_BG",
+"context": "OCC::DiscoverySingleLocalDirectoryJob",
+"source": "Error while reading directory %1",
+"comment": "",
+"forms": [
+"Грешка при четене на директория% 1"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 3006,
+"locale": "bg_BG",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) are currently locked.",
+"comment": "",
+"forms": [
+"% 1 и% n други файлове в момента са заключени.",
+"% 1 и% n друг файл(ове) в момента са заключени."
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 3611,
+"locale": "bg_BG",
+"context": "OCC::FolderWizardSelectiveSync",
+"source": "Use virtual files instead of downloading content immediately %1",
+"comment": "",
+"forms": [
+"Използвайте виртуални файлове, вместо да изтегляте незабавно% 1 съдържание"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 5338,
+"locale": "bg_BG",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"Файл% 1 не може да бъде качен, тъй като съществува друг файл със същото име, само че е в  различено дело"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 5380,
+"locale": "bg_BG",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "Upload of %1 exceeds the quota for the folder",
+"comment": "",
+"forms": [
+"Качването на% 1 надвишава квотата за папката"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 6123,
+"locale": "bg_BG",
+"context": "OCC::SyncEngine",
+"source": "%1 (skipped due to earlier error, trying again in %2)",
+"comment": "",
+"forms": [
+"%1 (пропуснато поради по-ранна грешка, повторен опит в % 2)"
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 6144,
+"locale": "bg_BG",
+"context": "OCC::SyncEngine",
+"source": "Disk space is low: Downloads that would reduce free space below %1 were skipped.",
+"comment": "",
+"forms": [
+"Дисковото пространство е малко: Пропуснати са изтегляния, които биха намалили свободното място под% 1."
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 6920,
+"locale": "bg_BG",
+"context": "OCC::ownCloudGui",
+"source": "The server on account %1 runs an unsupported version %2. Using this client with unsupported server versions is untested and potentially dangerous. Proceed at your own risk.",
+"comment": "",
+"forms": [
+"Сървърът на профил% 1 изпълнява стара и неподдържана версия% 2. Използването на този клиент с неподдържани версии на сървъра е непроверено и потенциално опасно. Продължете на свой риск."
+]
+},
+{
+"path": "translations/client_bg.ts",
+"line": 8644,
+"locale": "bg_BG",
+"context": "utility",
+"source": "There was an error when launching the browser to go to URL %1. Maybe no default browser is configured?",
+"comment": "",
+"forms": [
+"При стартирането на браузъра за да се премине към URL% 1, възникна грешка. Може би няма конфигуриран браузър по подразбиране?"
+]
+},
+{
+"path": "translations/client_br.ts",
+"line": 393,
+"locale": "br",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 (%2 left)",
+"comment": "",
+"forms": [
+"O kemprenn ù1 (chom a ra 2%)"
+]
+},
+{
+"path": "translations/client_ca.ts",
+"line": 1210,
+"locale": "ca",
+"context": "OCC::AccountSettings",
+"source": "Enable virtual file support %1 …",
+"comment": "",
+"forms": [
+"Habilitar el suport de fitxer virtual % 1…"
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 2502,
+"locale": "el",
+"context": "OCC::ConflictSolver",
+"source": "Do you want to delete the file <i>%1</i> permanently?",
+"comment": "",
+"forms": [
+"Θέλετε να διαγράψετε μόνιμα το αρχείο <i>%</i>;"
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 3082,
+"locale": "el",
+"context": "OCC::Folder",
+"source": "Changes in synchronized folders could not be tracked reliably.\n\nThis means that the synchronization client might not upload local changes immediately and will instead only scan for local changes and upload them occasionally (every two hours by default).\n\n%1",
+"comment": "",
+"forms": [
+"Οι αλλαγές στους συγχρονισμένους φακέλους δεν ελέγχονται αξιόπιστα.\n\nΑυτό σημαίνει ότι η εφαρμογή δεν θα ανεβάσει τις τοπικές αλλαγές άμεσα, θα ελέγξει μόνο τις τοπικές αλλαγές και θα τις ανεβάσει περιοδικά (κάθε δύο ώρες από προεπιλογή)."
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 4395,
+"locale": "el",
+"context": "OCC::LogBrowser",
+"source": "The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.\nSince log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.\nIf enabled, logs will be written to %1",
+"comment": "",
+"forms": [
+"Ο πελάτης μπορεί να γράψει αρχεία καταγραφής εντοπισμού σφαλμάτων σε έναν προσωρινό φάκελο. Αυτά τα αρχεία καταγραφής είναι πολύ χρήσιμα για τη διάγνωση προβλημάτων. Επειδή τα αρχεία καταγραφής μπορεί να μεγαλώσουν σε μέγεθος, ο πελάτης θα ξεκινήσει ένα νέο  αρχείο για κάθε εκτέλεση συγχρονισμού και θα συμπιέσει τα παλαιότερα. \nΘα διαγράψει, επίσης, αρχεία καταγραφής μετά από μερικές ώρες για να αποφύγει την υπερβολική κατανάλωση χώρου στο δίσκο. Εάν είναι ενεργοποιημένο, τα αρχεία καταγραφής θα εγγραφούν στο % 1."
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 4640,
+"locale": "el",
+"context": "OCC::OCUpdater",
+"source": "%1 available. Restart application to start the update.",
+"comment": "",
+"forms": [
+"% 1 διαθέσιμο. Επανεκκινήστε την εφαρμογή για να ξεκινήσετε την ενημέρωση."
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 5288,
+"locale": "el",
+"context": "OCC::PropagateRemoteMove",
+"source": "Could not rename %1 to %2, error: %3",
+"comment": "",
+"forms": [
+"Δεν ήταν δυνατή η μετονομασία % 1 σε %2, σφάλμα: %3."
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 5333,
+"locale": "el",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"Το αρχείο % 1 δεν μπορεί να ανέβει επειδή υπάρχει ένα άλλο αρχείο με το ίδιο όνομα, που διαφέρει μόνο στη περίπτωση,"
+]
+},
+{
+"path": "translations/client_el.ts",
+"line": 6915,
+"locale": "el",
+"context": "OCC::ownCloudGui",
+"source": "The server on account %1 runs an unsupported version %2. Using this client with unsupported server versions is untested and potentially dangerous. Proceed at your own risk.",
+"comment": "",
+"forms": [
+"Ο διακομιστής στο λογαριασμό %1 εκτελεί μια μη υποστηριζόμενη έκδοση % 2. Η χρήση αυτού του προγράμματος-πελάτη με μη υποστηριζόμενες εκδόσεις διακομιστή δεν έχει δοκιμαστεί και είναι δυνητικά επικίνδυνη. Προχωρήστε με δική σας ευθύνη."
+]
+},
+{
+"path": "translations/client_eo.ts",
+"line": 6038,
+"locale": "eo",
+"context": "OCC::SslErrorDialog",
+"source": "Organization: %1",
+"comment": "",
+"forms": [
+"Organizaĵo:"
+]
+},
+{
+"path": "translations/client_es_AR.ts",
+"line": 6623,
+"locale": "es_AR",
+"context": "main.cpp",
+"source": "%1 requires on a working system tray. If you are running XFCE, please follow <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\">these instructions</a>. Otherwise, please install a system tray application such as 'trayer' and try again.",
+"comment": "",
+"forms": [
+"% 1 requiere una bandeja del sistema funcionando. Si estás usando XFCE, por favor leé <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\"> estas instrucciones</ a>. De lo contrario, instalá una aplicación de la bandeja del sistema, como 'trayer' e intentalo de nuevo."
+]
+},
+{
+"path": "translations/client_es_CL.ts",
+"line": 4297,
+"locale": "es_CL",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_CO.ts",
+"line": 4297,
+"locale": "es_CO",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_CR.ts",
+"line": 4297,
+"locale": "es_CR",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_DO.ts",
+"line": 4297,
+"locale": "es_DO",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_EC.ts",
+"line": 5050,
+"locale": "es_EC",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 9,
+"locale": "es_GT",
+"context": "ActivityItem",
+"source": "In %1",
+"comment": "",
+"forms": [
+"En 1%"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 81,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "%1 (%2, %3)",
+"comment": "",
+"forms": [
+"1% (2%, 3%)"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 86,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "Checking for changes in \"%1\"",
+"comment": "",
+"forms": [
+"Comprobando cambios en \"1%\""
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 91,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 of %2  (%3 left)",
+"comment": "",
+"forms": [
+"Sincronizando 1% de 2% (quedan 3%)"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 96,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 of %2",
+"comment": "",
+"forms": [
+"Sincronizando 1% de 2%"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 101,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 (%2 left)",
+"comment": "",
+"forms": [
+"Sincronizando 1% (quedan 2%)"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 106,
+"locale": "es_GT",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1",
+"comment": "",
+"forms": [
+"Sincronizando 1%"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 297,
+"locale": "es_GT",
+"context": "FileDetailsWindow",
+"source": "File details of %1 · %2",
+"comment": "",
+"forms": [
+"Detalles del archivo de 1% · 2%"
+]
+},
+{
+"path": "translations/client_es_GT.ts",
+"line": 4421,
+"locale": "es_GT",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_HN.ts",
+"line": 4297,
+"locale": "es_HN",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_MX.ts",
+"line": 5071,
+"locale": "es_MX",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_es_SV.ts",
+"line": 4297,
+"locale": "es_SV",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"El espacio disponible en disco es menos del 1%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 1331,
+"locale": "fa",
+"context": "OCC::AccountSettings",
+"source": "%1 in use",
+"comment": "",
+"forms": [
+"1% در استفاده"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 1414,
+"locale": "fa",
+"context": "OCC::AccountSettings",
+"source": "Server %1 is currently in maintenance mode.",
+"comment": "",
+"forms": [
+"سرور 1% اکنون در حالت تعمیر است."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 1419,
+"locale": "fa",
+"context": "OCC::AccountSettings",
+"source": "Signed out from %1.",
+"comment": "",
+"forms": [
+"از 1% خارج شد."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 1460,
+"locale": "fa",
+"context": "OCC::AccountSettings",
+"source": "<p>Do you really want to stop syncing the folder <i>%1</i>?</p><p><b>Note:</b> This will <b>not</b> delete any files.</p>",
+"comment": "",
+"forms": [
+"<p>آیا شما واقعا می خواهید همگام سازی پوشه <i>1%</i> را متوقف نمایید؟</p><p><b>توجه:</b>این هیچ فایلی را حذف <b>نخواهد</b> کرد. </p>"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 1465,
+"locale": "fa",
+"context": "OCC::AccountSettings",
+"source": "%1 of %2 in use",
+"comment": "",
+"forms": [
+"1% از 2% در استفاده"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2971,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) have been updated.",
+"comment": "",
+"forms": [
+" 1% و n% پرونده های دیگر به روز رسانی شده اند.",
+" 1% و n% پرونده های دیگر به روز رسانی شده اند."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2976,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 has been renamed to %2 and %n other file(s) have been renamed.",
+"comment": "",
+"forms": [
+"1% به 2% تغییر نام داده شده و n% پرونده های دیگر تغییر نام داده شده اند.",
+"1% به 2% تغییر نام داده شده و n% پرونده های دیگر تغییر نام داده شده اند."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2981,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 has been moved to %2 and %n other file(s) have been moved.",
+"comment": "",
+"forms": [
+"1% به 2% منتقل شده و n% پرونده های دیگر منتقل شده اند.",
+"1% به 2% منتقل شده و n% پرونده های دیگر منتقل شده اند."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2986,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 has and %n other file(s) have sync conflicts.",
+"comment": "",
+"forms": [
+"1% و n% سایر پرونده ها ناسازگاری همگام سازی دارند.",
+"1% و n% سایر پرونده ها ناسازگاری همگام سازی دارند."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2991,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 has a sync conflict. Please check the conflict file!",
+"comment": "",
+"forms": [
+"1% داراری ناسازگاری همگام سازی است. لطفا پرونده ناسازگار را بررسی نمایید."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 2996,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) could not be synced due to errors. See the log for details.",
+"comment": "",
+"forms": [
+"1% و n% سایر پرونده ها به دلیل خطاها نمی توانند همگام سازی شوند. برای جزییات log را مشاهده کنید.",
+"1% و n% سایر پرونده ها به دلیل خطاها نمی توانند همگام سازی شوند. برای جزییات log را مشاهده کنید."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3001,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "%1 could not be synced due to an error. See the log for details.",
+"comment": "",
+"forms": [
+"1% به دلیل خطاها نمی تواند همگام سازی شود. برای جزییات log را مشاهده کنید."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3026,
+"locale": "fa",
+"context": "OCC::Folder",
+"source": "A new folder larger than %1 MB has been added: %2.\n",
+"comment": "",
+"forms": [
+"یک پوشه جدید بزرگتر از 1% MB اضافه شده است: 2%.\n"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3484,
+"locale": "fa",
+"context": "OCC::FolderStatusModel",
+"source": "%5 left, %1 of %2, file %3 of %4",
+"comment": "",
+"forms": [
+"5% باقی ماند، 1% از 2%، پرونده 3% از 4%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3490,
+"locale": "fa",
+"context": "OCC::FolderStatusModel",
+"source": "%1 of %2, file %3 of %4",
+"comment": "",
+"forms": [
+"1% از 2%، پرونده 3% از 4%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3577,
+"locale": "fa",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Authentication failed accessing %1",
+"comment": "",
+"forms": [
+"تأیید اعتبار دسترسی به 1% شکست خورد"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3582,
+"locale": "fa",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Failed to create the folder on %1. Please check manually.",
+"comment": "",
+"forms": [
+"شکست در ساخت پوشه در 1%. لطفا به صورت دستی بررسی کنید."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 3587,
+"locale": "fa",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Failed to list a folder. Error: %1",
+"comment": "",
+"forms": [
+"شکست در فهرست کردن یک پوشه. خطا: 1%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 4485,
+"locale": "fa",
+"context": "OCC::NSISUpdater",
+"source": "<p>A new version of the %1 Client is available.</p><p><b>%2</b> is available for download. The installed version is %3.</p>",
+"comment": "",
+"forms": [
+"<p>یک نسخه جدید از مشتری 1% در دسترس است.</p> <p><b>2% </b> برای دانلود در دسترس است. نسخه نصب شده 3% است. </p>"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5127,
+"locale": "fa",
+"context": "OCC::PropagateItemJob",
+"source": "A file or folder was removed from a read only share, but restoring failed: %1",
+"comment": "",
+"forms": [
+"پرونده یا شاخه‌ای از هم‌رسانی فقط‌خواندنی برداشته شد، ولی بازگردانی شکست خورد: 1%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5135,
+"locale": "fa",
+"context": "OCC::PropagateLocalMkdir",
+"source": "could not delete file %1, error: %2",
+"comment": "",
+"forms": [
+"نمی توان پرونده 1% را حذف کرد: خطای 2%"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5175,
+"locale": "fa",
+"context": "OCC::PropagateLocalRemove",
+"source": "Could not remove %1 because of a local file name clash",
+"comment": "",
+"forms": [
+"1% بخاطر یک پرونده محلی به نام برخورد حذف نمی شود"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5244,
+"locale": "fa",
+"context": "OCC::PropagateRemoteDelete",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"کد HTTP اشتباه توسط سرور  برگردانده شد. 204 انتظار می رفت، اما \"1% 2%\" دریافت شد."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5265,
+"locale": "fa",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"کد HTTP اشتباه توسط سرور برگردانده شد. 201 انتظار می رفت، اما \"1% 2%\" دریافت شد."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5310,
+"locale": "fa",
+"context": "OCC::PropagateRemoteMove",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"کد HTTP اشتباه توسط سرور برگردانده شد. 201 انتظار می رفت، اما \"1% 2%\" دریافت شد."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5338,
+"locale": "fa",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"پرونده 1% بارگذاری نمی شود زیرا پرونده دیگری با نام مشابه، که تنها در وضعیت متفاوت است، وجود دارد"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5380,
+"locale": "fa",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "Upload of %1 exceeds the quota for the folder",
+"comment": "",
+"forms": [
+"بارگذاری از 1% بیش از سهمیه برای پوشه است"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 5420,
+"locale": "fa",
+"context": "OCC::PropagateUploadFileNG",
+"source": "Unexpected return code from server (%1)",
+"comment": "",
+"forms": [
+"کد بازگشت غیر منتظره از سرور (1%)"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 6003,
+"locale": "fa",
+"context": "OCC::SslButton",
+"source": "This connection is encrypted using %1 bit %2.\n",
+"comment": "",
+"forms": [
+"این اتصال با استفاده از 1% بیت 2% رمزگذاری شده است."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 6122,
+"locale": "fa",
+"context": "OCC::SyncEngine",
+"source": "%1 (skipped due to earlier error, trying again in %2)",
+"comment": "",
+"forms": [
+"1% (به علت خطای قبلی از بین رفته است، دوباره در 2% امتحان کنید)"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 6127,
+"locale": "fa",
+"context": "OCC::SyncEngine",
+"source": "Only %1 are available, need at least %2 to start",
+"comment": "Placeholders are postfixed with file sizes using Utility::octetsToString()",
+"forms": [
+"تنها 1% موجود است، حداقل 2% برای شروع مورد نیاز است"
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 6143,
+"locale": "fa",
+"context": "OCC::SyncEngine",
+"source": "Disk space is low: Downloads that would reduce free space below %1 were skipped.",
+"comment": "",
+"forms": [
+"فضای دیسک کم است: دانلودهایی که فضای آزاد را به کمتر از 1% کاهش می دهند رد می شوند."
+]
+},
+{
+"path": "translations/client_fa.ts",
+"line": 8643,
+"locale": "fa",
+"context": "utility",
+"source": "There was an error when launching the browser to go to URL %1. Maybe no default browser is configured?",
+"comment": "",
+"forms": [
+"در راه اندازی مرورگر برای رفتن به آدرس 1% خطایی وجود دارد. شاید مرورگر پیش فرض پیکربندی نشده است؟"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 142,
+"locale": "ga",
+"context": "ActivityItem",
+"source": "Open %1 locally",
+"comment": "",
+"forms": [
+"Oscail % 1 go háitiúil"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 147,
+"locale": "ga",
+"context": "ActivityItem",
+"source": "In %1",
+"comment": "",
+"forms": [
+"I % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 490,
+"locale": "ga",
+"context": "CloudProviderWrapper",
+"source": "Checking for changes in \"%1\"",
+"comment": "",
+"forms": [
+"Ag seiceáil le haghaidh athruithe i \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 495,
+"locale": "ga",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 of %2  (%3 left)",
+"comment": "",
+"forms": [
+"% 1 de % 2 á shioncronú (% 3 fágtha)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 500,
+"locale": "ga",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 of %2",
+"comment": "",
+"forms": [
+"% 1 de % 2 á shioncronú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 505,
+"locale": "ga",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1 (%2 left)",
+"comment": "",
+"forms": [
+"% 1 á shioncronú (% 2 fágtha)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 510,
+"locale": "ga",
+"context": "CloudProviderWrapper",
+"source": "Syncing %1",
+"comment": "",
+"forms": [
+"% 1 á shioncronú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 725,
+"locale": "ga",
+"context": "FileDetailsWindow",
+"source": "File details of %1 · %2",
+"comment": "",
+"forms": [
+"Sonraí comhaid % 1 · % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 742,
+"locale": "ga",
+"context": "FileSystem",
+"source": "Error removing \"%1\": %2",
+"comment": "",
+"forms": [
+"Earráid agus \"% 1\" á bhaint: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 747,
+"locale": "ga",
+"context": "FileSystem",
+"source": "Could not remove folder \"%1\"",
+"comment": "",
+"forms": [
+"Níorbh fhéidir fillteán \"% 1\" a bhaint"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 921,
+"locale": "ga",
+"context": "OCC::Account",
+"source": "File %1 is already locked by %2.",
+"comment": "",
+"forms": [
+"Tá comhad % 1 faoi ghlas cheana féin ag % 2."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 926,
+"locale": "ga",
+"context": "OCC::Account",
+"source": "Lock operation on %1 failed with error %2",
+"comment": "",
+"forms": [
+"Theip ar an oibríocht ghlasála ar % 1 le hearráid % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 931,
+"locale": "ga",
+"context": "OCC::Account",
+"source": "Unlock operation on %1 failed with error %2",
+"comment": "",
+"forms": [
+"Theip ar an oibríocht díghlasála ar % 1 le hearráid % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1211,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Enable virtual file support %1 …",
+"comment": "",
+"forms": [
+"Cumasaigh tacaíocht comhaid fhíorúla % 1 …"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1331,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "%1 in use",
+"comment": "",
+"forms": [
+"% 1 in úsáid"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1364,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "There are folders that have grown in size beyond %1MB: %2",
+"comment": "",
+"forms": [
+"Tá fillteáin ann a d'fhás i méid thar % 1MB: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1404,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Connected to %1.",
+"comment": "",
+"forms": [
+"Ceangailte le % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1409,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Server %1 is temporarily unavailable.",
+"comment": "",
+"forms": [
+"Níl freastalaí % 1 ar fáil faoi láthair."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1414,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Server %1 is currently in maintenance mode.",
+"comment": "",
+"forms": [
+"Tá freastalaí % 1 i mód cothabhála faoi láthair."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1419,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Signed out from %1.",
+"comment": "",
+"forms": [
+"Sínithe amach as % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1465,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "%1 of %2 in use",
+"comment": "",
+"forms": [
+"% 1 as % 2 in úsáid"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1471,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "%1 as %2",
+"comment": "",
+"forms": [
+"% 1 mar % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1477,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "The server version %1 is unsupported! Proceed at your own risk.",
+"comment": "",
+"forms": [
+"Ní thacaítear le leagan freastalaí % 1! Lean ar aghaidh ar do phriacal féin."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1482,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Server %1 is currently being redirected, or your connection is behind a captive portal.",
+"comment": "",
+"forms": [
+"Tá freastalaí % 1 á atreorú faoi láthair, nó tá do cheangal taobh thiar de thairseach faoi chuing."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1487,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Connecting to %1 …",
+"comment": "",
+"forms": [
+"Ag ceangal le % 1 …"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1492,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Unable to connect to %1.",
+"comment": "",
+"forms": [
+"Ní féidir ceangal le % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1497,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "Server configuration error: %1 at %2.",
+"comment": "",
+"forms": [
+"Earráid chumraíocht an fhreastalaí: % 1 ag % 2."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1507,
+"locale": "ga",
+"context": "OCC::AccountSettings",
+"source": "No %1 connection configured.",
+"comment": "",
+"forms": [
+"Níl ceangal % 1 cumraithe."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1515,
+"locale": "ga",
+"context": "OCC::AccountSetupFromCommandLineJob",
+"source": "The authenticated request to the server was redirected to \"%1\". The URL is bad, the server is misconfigured.",
+"comment": "",
+"forms": [
+"Atreoraíodh an t-iarratas fíordheimhnithe chuig an bhfreastalaí go \"% 1\". Tá an URL olc, tá an freastalaí míchumraithe."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1911,
+"locale": "ga",
+"context": "OCC::Application",
+"source": "Some settings were configured in %1 versions of this client and use features that are not available in this version.<br><br>Continuing will mean <b>%2 these settings</b>.<br><br>The current configuration file was already backed up to <i>%3</i>.",
+"comment": "",
+"forms": [
+"Cumraigh roinnt socruithe i leaganacha % 1 den chliant seo agus úsáideann siad gnéithe nach bhfuil ar fáil sa leagan seo.<br><br>Ciallaíonn leanúint ar aghaidh <b>%2 na socruithe seo</b>.<br><br>Bhí cúltaca ag an gcomhad cumraíochta reatha go  <i>%3</i>cheana féin."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1949,
+"locale": "ga",
+"context": "OCC::Application",
+"source": "%1 accounts",
+"comment": "number of accounts imported",
+"forms": [
+"% 1 cuntas"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1960,
+"locale": "ga",
+"context": "OCC::Application",
+"source": "%1 folders",
+"comment": "number of folders imported",
+"forms": [
+"% 1 fillteán"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1976,
+"locale": "ga",
+"context": "OCC::Application",
+"source": "Imported %1 and %2 from a legacy desktop client.\n%3",
+"comment": "number of accounts and folders imported. list of users.",
+"forms": [
+"Iompórtáladh % 1 agus % 2 ó chliant deisce oidhreachta.\n% 3"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 1989,
+"locale": "ga",
+"context": "OCC::Application",
+"source": "There was an error while accessing the configuration file at %1. Please make sure the file can be accessed by your system account.",
+"comment": "",
+"forms": [
+"Tharla earráid agus an comhad cumraíochta ag % 1 á rochtain. Cinntigh le do thoil gur féidir an comhad a rochtain ag do chuntas córais."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2080,
+"locale": "ga",
+"context": "OCC::AuthenticationDialog",
+"source": "Enter username and password for \"%1\" at %2.",
+"comment": "",
+"forms": [
+"Cuir isteach ainm úsáideora agus pasfhocal do \"% 1\" ag % 2."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2098,
+"locale": "ga",
+"context": "OCC::BasePropagateRemoteDeleteEncrypted",
+"source": "\"%1 Failed to unlock encrypted folder %2\".",
+"comment": "",
+"forms": [
+"msgstr \"Theip ar % 1 fillteán criptithe % 2 a dhíghlasáil.\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2104,
+"locale": "ga",
+"context": "OCC::BasePropagateRemoteDeleteEncrypted",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"Cód HTTP mícheart curtha ar ais ag an bhfreastalaí. Bhíothas ag súil le 204, ach fuarthas \"% 1 % 2\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2136,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"Ní féidir comhad % 1 a uaslódáil toisc go bhfuil comhad eile leis an ainm céanna, difriúil ar eagla na heagla"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2146,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "File %1 has invalid modified time. Do not upload to the server.",
+"comment": "",
+"forms": [
+"Tá am modhnaithe neamhbhailí i gcomhad % 1. Ná uaslódáil chuig an bhfreastalaí."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2151,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "File Removed (start upload) %1",
+"comment": "",
+"forms": [
+"Baineadh an Comhad (tús le huaslódáil) % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2156,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "File %1 has invalid modification time. Do not upload to the server.",
+"comment": "",
+"forms": [
+"Tá am modhnuithe neamhbhailí ag comhad % 1. Ná uaslódáil chuig an bhfreastalaí."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2172,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "Network error: %1",
+"comment": "",
+"forms": [
+"Earráid líonra: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2177,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2182,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2192,
+"locale": "ga",
+"context": "OCC::BulkPropagatorJob",
+"source": "Restoration failed: %1",
+"comment": "",
+"forms": [
+"Theip ar athchóiriú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2215,
+"locale": "ga",
+"context": "OCC::CaseClashConflictSolver",
+"source": "Failed to fetch permissions with error %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir ceadanna a fháil le hearráid % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2312,
+"locale": "ga",
+"context": "OCC::CaseClashFilenameDialog",
+"source": "The file \"%1\" could not be synced because of a case clash conflict with an existing file on this system.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an comhad \"% 1\" a shioncronú mar gheall ar chás coimhlinte le comhad reatha ar an gcóras seo."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2317,
+"locale": "ga",
+"context": "OCC::CaseClashFilenameDialog",
+"source": "%1 does not support equal file names with only letter casing differences.",
+"comment": "",
+"forms": [
+"Ní thacaíonn % 1 le hainmneacha comhaid comhionanna le difríochtaí cásála litreacha amháin."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2342,
+"locale": "ga",
+"context": "OCC::CaseClashFilenameDialog",
+"source": "Filename contains illegal characters: %1",
+"comment": "",
+"forms": [
+"Tá carachtair mhídhleathacha san ainm comhaid: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2398,
+"locale": "ga",
+"context": "OCC::ConflictDialog",
+"source": "Conflicting versions of %1.",
+"comment": "",
+"forms": [
+"Leaganacha coinbhleachta de % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2544,
+"locale": "ga",
+"context": "OCC::DiscoveryPhase",
+"source": "Error while canceling deletion of %1",
+"comment": "",
+"forms": [
+"Earráid agus scriosadh % 1 á chealú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2576,
+"locale": "ga",
+"context": "OCC::DiscoverySingleLocalDirectoryJob",
+"source": "Error while opening directory %1",
+"comment": "",
+"forms": [
+"Earráid agus eolaire % 1 á oscailt"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2586,
+"locale": "ga",
+"context": "OCC::DiscoverySingleLocalDirectoryJob",
+"source": "Directory not found: %1",
+"comment": "",
+"forms": [
+"Comhadlann gan aimsiú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2596,
+"locale": "ga",
+"context": "OCC::DiscoverySingleLocalDirectoryJob",
+"source": "Error while reading directory %1",
+"comment": "",
+"forms": [
+"Earráid agus eolaire % 1 á léamh"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2664,
+"locale": "ga",
+"context": "OCC::EditLocallyJob",
+"source": "Could not open %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 a oscailt"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2680,
+"locale": "ga",
+"context": "OCC::EditLocallyJob",
+"source": "File %1 already locked.",
+"comment": "",
+"forms": [
+"Comhad % 1 glasáilte cheana."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2685,
+"locale": "ga",
+"context": "OCC::EditLocallyJob",
+"source": "Lock will last for %1 minutes. You can also unlock this file manually once you are finished editing.",
+"comment": "",
+"forms": [
+"Mairfidh an glas ar feadh % 1 nóiméad. Is féidir leat an comhad seo a dhíghlasáil de láimh freisin nuair a bheidh an eagarthóireacht críochnaithe agat."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2691,
+"locale": "ga",
+"context": "OCC::EditLocallyJob",
+"source": "File %1 now locked.",
+"comment": "",
+"forms": [
+"Comhad % 1 faoi ghlas anois."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2696,
+"locale": "ga",
+"context": "OCC::EditLocallyJob",
+"source": "File %1 could not be locked.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir comhad % 1 a ghlasáil."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2837,
+"locale": "ga",
+"context": "OCC::FileDetails",
+"source": "%1 second(s) ago",
+"comment": "seconds elapsed since file last modified",
+"forms": [
+"% 1 soicind(i) ó shin",
+"% 1 soicind(i) ó shin",
+"% 1 soicind(i) ó shin",
+"% 1 soicind(i) ó shin",
+"% 1 soicind(i) ó shin"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2849,
+"locale": "ga",
+"context": "OCC::FileDetails",
+"source": "%1 hour(s) ago",
+"comment": "hours elapsed since file last modified",
+"forms": [
+"% 1 uair ó shin",
+"% 1 uair ó shin",
+"% 1 uair ó shin",
+"% 1 uair ó shin",
+"% 1 uair ó shin"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2855,
+"locale": "ga",
+"context": "OCC::FileDetails",
+"source": "%1 day(s) ago",
+"comment": "days elapsed since file last modified",
+"forms": [
+"% 1 lá(ethanta) ó shin",
+"% 1 lá(ethanta) ó shin",
+"% 1 lá(ethanta) ó shin",
+"% 1 lá(ethanta) ó shin",
+"% 1 lá(ethanta) ó shin"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2917,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been removed.",
+"comment": "%1 names a file.",
+"forms": [
+"Baineadh % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2923,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been updated.",
+"comment": "%1 names a file.",
+"forms": [
+"Nuashonraíodh % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2929,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been renamed to %2.",
+"comment": "%1 and %2 name files.",
+"forms": [
+"Athainmníodh % 1 go % 2."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2935,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been moved to %2.",
+"comment": "",
+"forms": [
+"Bogadh % 1 go % 2."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2960,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) have been added.",
+"comment": "",
+"forms": [
+"% 1 agus %n comhad(í) eile curtha leis.",
+"% 1 agus %n comhad(í) eile curtha leis.",
+"% 1 agus %n comhad(í) eile curtha leis.",
+"% 1 agus %n comhad(í) eile curtha leis.",
+"% 1 agus %n comhad(í) eile curtha leis."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2965,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been added.",
+"comment": "%1 names a file.",
+"forms": [
+"% 1 curtha leis."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2971,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) have been updated.",
+"comment": "",
+"forms": [
+"Nuashonraíodh % 1 agus %n comhad(í) eile.",
+"Nuashonraíodh % 1 agus %n comhad(í) eile.",
+"Nuashonraíodh % 1 agus %n comhad(í) eile.",
+"Nuashonraíodh % 1 agus %n comhad(í) eile.",
+"Nuashonraíodh % 1 agus %n comhad(í) eile."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2976,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been renamed to %2 and %n other file(s) have been renamed.",
+"comment": "",
+"forms": [
+"Athainmníodh % 1 go % 2 agus %n comhad(í) eile athainmnithe.",
+"Athainmníodh % 1 go % 2 agus %n comhad(í) eile athainmnithe.",
+"Athainmníodh % 1 go % 2 agus %n comhad(í) eile athainmnithe.",
+"Athainmníodh % 1 go % 2 agus %n comhad(í) eile athainmnithe.",
+"Athainmníodh % 1 go % 2 agus %n comhad(í) eile athainmnithe."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2981,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has been moved to %2 and %n other file(s) have been moved.",
+"comment": "",
+"forms": [
+"Bogadh % 1 go % 2 agus bogadh %n comhad eile.",
+"Bogadh % 1 go % 2 agus bogadh %n comhad eile.",
+"Bogadh % 1 go % 2 agus bogadh %n comhad eile.",
+"Bogadh % 1 go % 2 agus bogadh %n comhad eile.",
+"Bogadh % 1 go % 2 agus bogadh %n comhad eile."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2986,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has and %n other file(s) have sync conflicts.",
+"comment": "",
+"forms": [
+"Tá coinbhleachtaí sioncronaithe ag % 1 agus ag %n comhad eile.",
+"Tá coinbhleachtaí sioncronaithe ag % 1 agus ag %n comhad eile.",
+"Tá coinbhleachtaí sioncronaithe ag % 1 agus ag %n comhad eile.",
+"Tá coinbhleachtaí sioncronaithe ag % 1 agus ag %n comhad eile.",
+"Tá coinbhleachtaí sioncronaithe ag % 1 agus ag %n comhad eile."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2991,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 has a sync conflict. Please check the conflict file!",
+"comment": "",
+"forms": [
+"Tá coinbhleacht sioncronaithe ag % 1. Seiceáil an comhad coinbhleachta le do thoil!"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 2996,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) could not be synced due to errors. See the log for details.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 agus %n comhad eile a shioncronú de bharr earráidí. Féach ar an loga le haghaidh sonraí.",
+"Níorbh fhéidir % 1 agus %n comhad eile a shioncronú de bharr earráidí. Féach ar an loga le haghaidh sonraí.",
+"Níorbh fhéidir % 1 agus %n comhad eile a shioncronú de bharr earráidí. Féach ar an loga le haghaidh sonraí.",
+"Níorbh fhéidir % 1 agus %n comhad eile a shioncronú de bharr earráidí. Féach ar an loga le haghaidh sonraí.",
+"Níorbh fhéidir % 1 agus %n comhad eile a shioncronú de bharr earráidí. Féach ar an loga le haghaidh sonraí."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3001,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 could not be synced due to an error. See the log for details.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 a shioncronú de bharr earráide. Féach ar an loga le haghaidh sonraí."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3006,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) are currently locked.",
+"comment": "",
+"forms": [
+"Tá % 1 agus %n comhad(í) eile glasáilte faoi láthair.",
+"Tá % 1 agus %n comhad(í) eile glasáilte faoi láthair.",
+"Tá % 1 agus %n comhad(í) eile glasáilte faoi láthair.",
+"Tá % 1 agus %n comhad(í) eile glasáilte faoi láthair.",
+"Tá % 1 agus %n comhad(í) eile glasáilte faoi láthair."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3011,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "%1 is currently locked.",
+"comment": "",
+"forms": [
+"Tá % 1 faoi ghlas faoi láthair."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3026,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "A new folder larger than %1 MB has been added: %2.\n",
+"comment": "",
+"forms": [
+"Cuireadh fillteán nua níos mó ná % 1 MB leis: % 2.\n"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3045,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "A folder has surpassed the set folder size limit of %1MB: %2.\n%3",
+"comment": "",
+"forms": [
+"Sháraigh fillteán an teorainn mhéid fillteáin de % 1MB: % 2.\n% 3"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3062,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "The folder %1 has surpassed the set folder size limit of %2MB.",
+"comment": "",
+"forms": [
+"Sháraigh fillteán % 1 an teorainn méide fillteáin de % 2MB."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3072,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "The folder %1 was created but was excluded from synchronization previously. Data inside it will not be synchronized.",
+"comment": "",
+"forms": [
+"Cruthaíodh fillteán % 1 ach fágadh as an áireamh é ón sioncronú roimhe seo. Ní dhéanfar sonraí taobh istigh de a shioncronú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3077,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "The file %1 was created but was excluded from synchronization previously. It will not be synchronized.",
+"comment": "",
+"forms": [
+"Cruthaíodh comhad % 1 ach fágadh as an áireamh é ón sioncronú roimhe seo. Ní dhéanfar é a shioncronú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3082,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "Changes in synchronized folders could not be tracked reliably.\n\nThis means that the synchronization client might not upload local changes immediately and will instead only scan for local changes and upload them occasionally (every two hours by default).\n\n%1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir athruithe ar fhillteáin shioncrónaithe a rianú go hiontaofa.\n\nCiallaíonn sé seo go bhféadfadh sé nach ndéanfaidh an cliant sioncrónaithe athruithe áitiúla a uaslódáil láithreach agus ina ionad sin ní dhéanfaidh sé scanadh ach le haghaidh athruithe áitiúla agus iad a uaslódáil ó am go chéile (gach dhá uair an chloig de réir réamhshocraithe).\n\n% 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3095,
+"locale": "ga",
+"context": "OCC::Folder",
+"source": "Virtual file download failed with code \"%1\", status \"%2\" and error message \"%3\"",
+"comment": "",
+"forms": [
+"Theip ar íosluchtú an chomhaid fhíorúil le cód \"% 1\", stádas \"% 2\" agus teachtaireacht earráide \"% 3\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3174,
+"locale": "ga",
+"context": "OCC::FolderMan",
+"source": "An old sync journal \"%1\" was found, but could not be removed. Please make sure that no application is currently using it.",
+"comment": "",
+"forms": [
+"Fuarthas sean dialann sioncronaithe \"% 1\", ach níorbh fhéidir é a bhaint. Cinntigh le do thoil nach bhfuil aon fheidhmchlár á úsáid faoi láthair."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3320,
+"locale": "ga",
+"context": "OCC::FolderMan",
+"source": "%1 (Sync is paused)",
+"comment": "",
+"forms": [
+"% 1 (Tá an sioncronú curtha ar sos)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3402,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "Checking for changes in remote \"%1\"",
+"comment": "",
+"forms": [
+"Ag seiceáil le haghaidh athruithe i gcian\"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3407,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "Checking for changes in local \"%1\"",
+"comment": "",
+"forms": [
+"Ag seiceáil le haghaidh athruithe i logánta \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3423,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "Download %1/s",
+"comment": "",
+"forms": [
+"Íoslódáil % 1/s"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3429,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "File %1 of %2",
+"comment": "",
+"forms": [
+"Comhad % 1 de % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3455,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "Upload %1/s",
+"comment": "",
+"forms": [
+"Uaslódáil % 1/s"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3466,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "%1 %2 (%3 of %4)",
+"comment": "",
+"forms": [
+"% 1 % 2 (% 3 de % 4)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3478,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "A few seconds left, %1 of %2, file %3 of %4",
+"comment": "",
+"forms": [
+"Cúpla soicind fágtha, % 1 de % 2, comhad % 3 de % 4"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3484,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "%5 left, %1 of %2, file %3 of %4",
+"comment": "",
+"forms": [
+"D'fhág % 5, % 1 de % 2, comhad % 3 de % 4"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3490,
+"locale": "ga",
+"context": "OCC::FolderStatusModel",
+"source": "%1 of %2, file %3 of %4",
+"comment": "",
+"forms": [
+"% 1 de % 2, comhad % 3 de % 4"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3567,
+"locale": "ga",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Enter the name of the new folder to be created below \"%1\":",
+"comment": "",
+"forms": [
+"Cuir isteach ainm an fhillteáin nua atá le cruthú thíos \"% 1\":"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3572,
+"locale": "ga",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Folder was successfully created on %1.",
+"comment": "",
+"forms": [
+"D'éirigh le cruthú fillteán ar % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3577,
+"locale": "ga",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Authentication failed accessing %1",
+"comment": "",
+"forms": [
+"Theip ar fhíordheimhniú % 1 a rochtain"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3582,
+"locale": "ga",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Failed to create the folder on %1. Please check manually.",
+"comment": "",
+"forms": [
+"Theip ar chruthú an fhillteáin ar % 1. Seiceáil le do thoil de láimh."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3587,
+"locale": "ga",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Failed to list a folder. Error: %1",
+"comment": "",
+"forms": [
+"Theip ar liosta fillteán. Earráid: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3611,
+"locale": "ga",
+"context": "OCC::FolderWizardSelectiveSync",
+"source": "Use virtual files instead of downloading content immediately %1",
+"comment": "",
+"forms": [
+"Úsáid comhaid fhíorúla in ionad ábhar a íosluchtú láithreach % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3818,
+"locale": "ga",
+"context": "OCC::GetOrCreatePublicLinkShare",
+"source": "Could not retrieve or create the public link share. Error:\n\n%1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an sciar den nasc poiblí a aisghabháil ná a chruthú. Earráid:\n\n% 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 3966,
+"locale": "ga",
+"context": "OCC::HttpCredentialsGui",
+"source": "Reading from keychain failed with error: \"%1\"",
+"comment": "",
+"forms": [
+"Theip ar léamhó eochairshlabhra le hearráid: \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4034,
+"locale": "ga",
+"context": "OCC::IgnoreListEditor",
+"source": "This entry is provided by the system at \"%1\" and cannot be modified in this view.",
+"comment": "",
+"forms": [
+"Soláthraíonn an córas ag \"% 1\" an iontráil seo agus ní féidir é a athrú san amharc seo."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4095,
+"locale": "ga",
+"context": "OCC::IgnoreListTableWidget",
+"source": "Cannot write changes to \"%1\".",
+"comment": "",
+"forms": [
+"Ní féidir athruithe a scríobh ar \"% 1\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4267,
+"locale": "ga",
+"context": "OCC::InvalidFilenameDialog",
+"source": "The file \"%1\" could not be synced because the name contains characters which are not allowed on this system.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir comhad \"% 1\" a shioncronú toisc go bhfuil carachtair san ainm nach bhfuil ceadaithe ar an gcóras seo."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4312,
+"locale": "ga",
+"context": "OCC::InvalidFilenameDialog",
+"source": "Failed to fetch permissions with error %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir ceadanna a fháil le hearráid % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4337,
+"locale": "ga",
+"context": "OCC::InvalidFilenameDialog",
+"source": "Filename contains illegal characters: %1",
+"comment": "",
+"forms": [
+"Tá carachtair mhídhleathacha san ainm comhaid: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4352,
+"locale": "ga",
+"context": "OCC::InvalidFilenameDialog",
+"source": "Could not rename local file. %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an comhad áitiúil a athainmniú. % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4401,
+"locale": "ga",
+"context": "OCC::LogBrowser",
+"source": "The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.\nSince log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.\nIf enabled, logs will be written to %1",
+"comment": "",
+"forms": [
+"Is féidir leis an gcliant logaí dífhabhtaithe a scríobh chuig fillteán sealadach. Tá na logaí seo an-chabhrach chun fadhbanna a dhiagnóisiú.\nÓs rud é gur féidir le comhaid logála a bheith mór, cuirfidh an cliant tús le ceann nua do gach rith sioncronaithe agus comhbhrú na cinn níos sine. Scriosfaidh sé comhaid logála freisin tar éis cúpla uair an chloig chun an iomarca spáis diosca a sheachaint.\nMá tá sé cumasaithe, scríobhfar logaí chuig % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4634,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "New %1 update ready",
+"comment": "",
+"forms": [
+"Nuashonrú nua % 1 réidh"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4639,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "A new update for %1 is about to be installed. The updater may ask for additional privileges during the process. Your computer may reboot to complete the installation.",
+"comment": "",
+"forms": [
+"Tá nuashonrú nua do % 1 ar tí a bheith suiteáilte. Féadfaidh an nuashonróir pribhléidí breise a iarraidh le linn an phróisis. Is féidir do ríomhaire a atosú chun an tsuiteáil a chríochnú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4644,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "Downloading %1 …",
+"comment": "",
+"forms": [
+"% 1 á íosluchtú…"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4649,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "%1 available. Restart application to start the update.",
+"comment": "",
+"forms": [
+"% 1 ar fáil. Atosaigh an feidhmchlár chun an nuashonrú a thosú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4659,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "Could not download update. Please open %1 to download the update manually.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an nuashonrú a íoslódáil. Oscail % 1 chun an nuashonrú a íoslódáil de láimh le do thoil."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4664,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "New %1 is available. Please open <a href='%2'>%2</a> to download the update.",
+"comment": "",
+"forms": [
+"Tá % 1 nua ar fáil. Oscail 1%<a href='%2'>%2</a> chun an nuashonrú a íoslódáil le do thoil."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4669,
+"locale": "ga",
+"context": "OCC::OCUpdater",
+"source": "New %1 is available. Please open %2 to download the update.",
+"comment": "",
+"forms": [
+"Tá % 1 nua ar fáil. Oscail % 2 chun an nuashonrú a íoslódáil le do thoil."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4754,
+"locale": "ga",
+"context": "OCC::OwncloudPropagator",
+"source": "Impossible to get modification time for file in conflict %1",
+"comment": "",
+"forms": [
+"Ní féidir am mionathraithe a fháil don chomhad i gcoimhlint % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4961,
+"locale": "ga",
+"context": "OCC::ProcessDirectoryJob",
+"source": "Could not upload file, because it is open in \"%1\".",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an comhad a uaslódáil toisc go bhfuil sé oscailte i \"% 1\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 4971,
+"locale": "ga",
+"context": "OCC::ProcessDirectoryJob",
+"source": "Error while deleting file record %1 from the database",
+"comment": "",
+"forms": [
+"Earráid agus taifead comhaid % 1 á scriosadh ón mbunachar sonraí"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5025,
+"locale": "ga",
+"context": "OCC::PropagateDirectory",
+"source": "The folder %1 cannot be made read-only: %2",
+"comment": "",
+"forms": [
+"Ní féidir fillteán % 1 a dhéanamh inléite amháin: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5041,
+"locale": "ga",
+"context": "OCC::PropagateDirectory",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5059,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "File %1 cannot be downloaded because encryption information is missing.",
+"comment": "",
+"forms": [
+"Ní féidir comhad % 1 a íoslódáil toisc go bhfuil faisnéis chriptiúcháin in easnamh."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5064,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "Could not delete file record %1 from local DB",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid % 1 a scriosadh ó DB logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5075,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "Free space on disk is less than %1",
+"comment": "",
+"forms": [
+"Tá spás saor ar diosca níos lú ná % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5090,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "The downloaded file is empty, but the server said it should have been %1.",
+"comment": "",
+"forms": [
+"Tá an comhad íosluchtaithe folamh, ach dúirt an freastalaí gur cheart gur % 1 a bhí ann."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5095,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "File %1 has invalid modified time reported by server. Do not save it.",
+"comment": "",
+"forms": [
+"Tá am modhnaithe neamhbhailí tuairiscithe ag an bhfreastalaí i gcomhad % 1. Ná sábháil é."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5101,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "File %1 downloaded but it resulted in a local file name clash!",
+"comment": "",
+"forms": [
+"Íoslódáilte comhad % 1 ach bhí clash ainm comhaid logánta mar thoradh air!"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5106,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5111,
+"locale": "ga",
+"context": "OCC::PropagateDownloadFile",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5131,
+"locale": "ga",
+"context": "OCC::PropagateItemJob",
+"source": "A file or folder was removed from a read only share, but restoring failed: %1",
+"comment": "",
+"forms": [
+"Baineadh comhad nó fillteán de chomhroinnt inléite amháin, ach theip ar aischur: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5139,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "could not delete file %1, error: %2",
+"comment": "",
+"forms": [
+"Níorbh fhéidir comhad % 1 a scriosadh, earráid: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5144,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "Folder %1 cannot be created because of a local file or folder name clash!",
+"comment": "",
+"forms": [
+"Ní féidir fillteán % 1 a chruthú mar gheall ar choimhlint ainm comhaid logánta nó fillteáin!"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5149,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "Could not create folder %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir fillteán % 1 a chruthú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5154,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "The folder %1 cannot be made read-only: %2",
+"comment": "",
+"forms": [
+"Ní féidir fillteán % 1 a dhéanamh inléite amháin: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5166,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5171,
+"locale": "ga",
+"context": "OCC::PropagateLocalMkdir",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5179,
+"locale": "ga",
+"context": "OCC::PropagateLocalRemove",
+"source": "Could not remove %1 because of a local file name clash",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 a bhaint mar gheall ar chlais ainm comhaid logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5190,
+"locale": "ga",
+"context": "OCC::PropagateLocalRemove",
+"source": "Could not delete file record %1 from local DB",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid % 1 a scriosadh ó DB logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5198,
+"locale": "ga",
+"context": "OCC::PropagateLocalRename",
+"source": "Folder %1 cannot be renamed because of a local file or folder name clash!",
+"comment": "",
+"forms": [
+"Ní féidir fillteán % 1 a athainmniú mar gheall ar choimhlint ainm comhaid logánta nó fillteáin!"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5203,
+"locale": "ga",
+"context": "OCC::PropagateLocalRename",
+"source": "File %1 downloaded but it resulted in a local file name clash!",
+"comment": "",
+"forms": [
+"Íoslódáilte comhad % 1 ach bhí clash ainm comhaid logánta mar thoradh air!"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5220,
+"locale": "ga",
+"context": "OCC::PropagateLocalRename",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5225,
+"locale": "ga",
+"context": "OCC::PropagateLocalRename",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5240,
+"locale": "ga",
+"context": "OCC::PropagateLocalRename",
+"source": "Could not delete file record %1 from local DB",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid % 1 a scriosadh ó DB logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5248,
+"locale": "ga",
+"context": "OCC::PropagateRemoteDelete",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"Cód HTTP mícheart curtha ar ais ag an bhfreastalaí. Bhíothas ag súil le 204, ach fuarthas \"% 1 % 2\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5253,
+"locale": "ga",
+"context": "OCC::PropagateRemoteDelete",
+"source": "Could not delete file record %1 from local DB",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid % 1 a scriosadh ó DB logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5261,
+"locale": "ga",
+"context": "OCC::PropagateRemoteDeleteEncryptedRootFolder",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"Cód HTTP mícheart curtha ar ais ag an bhfreastalaí. Bhíothas ag súil le 204, ach fuarthas \"% 1 % 2\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5269,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"Cód HTTP mícheart curtha ar ais ag an bhfreastalaí. Bhíothas ag súil le 201, ach fuarthas \"% 1 % 2\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5279,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Failed to encrypt a folder %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir fillteán % 1 a chriptiú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5284,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Error writing metadata to the database: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á scríobh chuig an mbunachar sonraí: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5289,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5297,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMove",
+"source": "Could not rename %1 to %2, error: %3",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 a athainmniú go % 2, earráid: % 3"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5302,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMove",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5308,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMove",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5314,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMove",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"Cód HTTP mícheart curtha ar ais ag an bhfreastalaí. Bhíothas ag súil le 201, ach fuarthas \"% 1 % 2\"."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5324,
+"locale": "ga",
+"context": "OCC::PropagateRemoteMove",
+"source": "Could not delete file record %1 from local DB",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid % 1 a scriosadh ó DB logánta"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5342,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"Ní féidir comhad % 1 a uaslódáil toisc go bhfuil comhad eile leis an ainm céanna, difriúil ar eagla na heagla"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5347,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File %1 has invalid modification time. Do not upload to the server.",
+"comment": "",
+"forms": [
+"Tá am modhnuithe neamhbhailí ag comhad % 1. Ná uaslódáil chuig an bhfreastalaí."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5374,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "Error updating metadata: %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5379,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "The file %1 is currently in use",
+"comment": "",
+"forms": [
+"Tá comhad % 1 in úsáid faoi láthair"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5384,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "Upload of %1 exceeds the quota for the folder",
+"comment": "",
+"forms": [
+"Sáraíonn uaslódáil % 1 cuóta an fhillteáin"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5395,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileCommon",
+"source": "File Removed (start upload) %1",
+"comment": "",
+"forms": [
+"Baineadh an Comhad (tús le huaslódáil) % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5424,
+"locale": "ga",
+"context": "OCC::PropagateUploadFileNG",
+"source": "Unexpected return code from server (%1)",
+"comment": "",
+"forms": [
+"Cód aischuir gan choinne ón bhfreastalaí (% 1)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5566,
+"locale": "ga",
+"context": "OCC::SettingsDialog",
+"source": "%1 Settings",
+"comment": "",
+"forms": [
+"% 1 Socruithe"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5647,
+"locale": "ga",
+"context": "OCC::ShareModel",
+"source": "Could not find local folder for %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir fillteán logánta le haghaidh % 1 a aimsiú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5780,
+"locale": "ga",
+"context": "OCC::SocketApi",
+"source": "Failed to encrypt folder at \"%1\"",
+"comment": "",
+"forms": [
+"Theip ar an bhfillteán a chriptiú ag \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5785,
+"locale": "ga",
+"context": "OCC::SocketApi",
+"source": "The account %1 does not have end-to-end encryption configured. Please configure this in your account settings to enable folder encryption.",
+"comment": "",
+"forms": [
+"Níl criptiú ceann go ceann cumraithe ag cuntas % 1. Cumraigh é seo i socruithe do chuntais chun criptiú fillteán a chumasú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5795,
+"locale": "ga",
+"context": "OCC::SocketApi",
+"source": "Could not encrypt the following folder: \"%1\".\n\nServer replied with error: %2",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an fillteán seo a leanas a chriptiú: \"% 1\".\n\nD'fhreagair an freastalaí le hearráid: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5809,
+"locale": "ga",
+"context": "OCC::SocketApi",
+"source": "The following folder was encrypted successfully: \"%1\"",
+"comment": "",
+"forms": [
+"D'éirigh leis an bhfillteán seo a leanas a chriptiú: \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5856,
+"locale": "ga",
+"context": "OCC::SocketApi",
+"source": "Locked by %1",
+"comment": "",
+"forms": [
+"Faoi ghlas le % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 5995,
+"locale": "ga",
+"context": "OCC::SslButton",
+"source": "%1 (self-signed)",
+"comment": "",
+"forms": [
+"% 1 (féinsínithe)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6007,
+"locale": "ga",
+"context": "OCC::SslButton",
+"source": "This connection is encrypted using %1 bit %2.\n",
+"comment": "",
+"forms": [
+"Tá an ceangal seo criptithe le % 1 giotán % 2.\n"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6014,
+"locale": "ga",
+"context": "OCC::SslButton",
+"source": "Server version: %1",
+"comment": "",
+"forms": [
+"Leagan an fhreastalaí: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6114,
+"locale": "ga",
+"context": "OCC::SslErrorDialog",
+"source": "Expiration Date: %1",
+"comment": "",
+"forms": [
+"Dáta Éaga: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6127,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "%1 (skipped due to earlier error, trying again in %2)",
+"comment": "",
+"forms": [
+"% 1 (scipeáladh mar gheall ar earráid níos luaithe, ag iarraidh arís i % 2)"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6132,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Only %1 are available, need at least %2 to start",
+"comment": "Placeholders are postfixed with file sizes using Utility::octetsToString()",
+"forms": [
+"Níl ach % 1 ar fáil, teastaíonn % 2 ar a laghad chun tosú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6148,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Disk space is low: Downloads that would reduce free space below %1 were skipped.",
+"comment": "",
+"forms": [
+"Tá spás diosca íseal: Ní raibh íosluchtú déanta a laghdódh spás saor faoi % 1."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6163,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Could not update file: %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir an comhad a nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6168,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Could not update virtual file metadata: %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir meiteashonraí comhaid fhíorúla a nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6173,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Could not update file metadata: %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir meiteashonraí comhaid a nuashonrú: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6178,
+"locale": "ga",
+"context": "OCC::SyncEngine",
+"source": "Could not set file record to local DB: %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir taifead comhaid a shocrú go DB logánta: % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6288,
+"locale": "ga",
+"context": "OCC::SyncStatusSummary",
+"source": "%1 of %2 · %3 left",
+"comment": "",
+"forms": [
+"% 1 de % 2 · % 3 fágtha"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6294,
+"locale": "ga",
+"context": "OCC::SyncStatusSummary",
+"source": "%1 of %2",
+"comment": "",
+"forms": [
+"% 1 as % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6300,
+"locale": "ga",
+"context": "OCC::SyncStatusSummary",
+"source": "Syncing file %1 of %2",
+"comment": "",
+"forms": [
+"Comhad % 1 de % 2 á shioncronú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6355,
+"locale": "ga",
+"context": "OCC::Systray",
+"source": "Exit %1",
+"comment": "",
+"forms": [
+"Scoir % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6551,
+"locale": "ga",
+"context": "OCC::UpdateE2eeFolderUsersMetadataJob",
+"source": "Error updating metadata for a folder %1",
+"comment": "",
+"forms": [
+"Earráid agus meiteashonraí á nuashonrú d'fhillteán % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6564,
+"locale": "ga",
+"context": "OCC::UpdateE2eeFolderUsersMetadataJob",
+"source": "Could not fetch public key for user %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir eochair phoiblí a fháil d'úsáideoir % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6569,
+"locale": "ga",
+"context": "OCC::UpdateE2eeFolderUsersMetadataJob",
+"source": "Could not find root encrypted folder for folder %1",
+"comment": "",
+"forms": [
+"Níorbh fhéidir fillteán fréimhe criptithe a aimsiú don fhillteán % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6574,
+"locale": "ga",
+"context": "OCC::UpdateE2eeFolderUsersMetadataJob",
+"source": "Could not add or remove user %1 to access folder %2",
+"comment": "",
+"forms": [
+"Níorbh fhéidir úsáideoir % 1 a chur leis nó a bhaint chun fillteán % 2 a rochtain"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6865,
+"locale": "ga",
+"context": "OCC::VfsDownloadErrorDialog",
+"source": "Error downloading %1",
+"comment": "",
+"forms": [
+"Earráid agus % 1 á íosluchtú"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6870,
+"locale": "ga",
+"context": "OCC::VfsDownloadErrorDialog",
+"source": "%1 could not be downloaded.",
+"comment": "",
+"forms": [
+"Níorbh fhéidir % 1 a íosluchtú."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6896,
+"locale": "ga",
+"context": "OCC::WebFlowCredentials",
+"source": "You have been logged out of your account %1 at %2. Please login again.",
+"comment": "",
+"forms": [
+"Logáladh amach as do chuntas % 1 ag % 2 thú. Logáil isteach arís le do thoil."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6914,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "Disconnected from %1",
+"comment": "",
+"forms": [
+"Dícheangailte ó % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6924,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "The server on account %1 runs an unsupported version %2. Using this client with unsupported server versions is untested and potentially dangerous. Proceed at your own risk.",
+"comment": "",
+"forms": [
+"Ritheann an freastalaí ar chuntas % 1 leagan % 2 nach dtacaítear leis. Tá úsáid an chliaint seo le leaganacha freastalaí nach dtacaítear leo gan tástáil agus d'fhéadfadh sé a bheith contúirteach. Lean ar aghaidh ar do phriacal féin."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6945,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "macOS VFS for %1: Sync is running.",
+"comment": "",
+"forms": [
+"macOS VFS le haghaidh % 1: Tá Sync ag rith."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6950,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "macOS VFS for %1: Last sync was successful.",
+"comment": "",
+"forms": [
+"macOS VFS le haghaidh % 1: D'éirigh leis an sioncronú deireanach."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6955,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "macOS VFS for %1: A problem was encountered.",
+"comment": "",
+"forms": [
+"macOS VFS le haghaidh % 1: Thángthas ar fhadhb."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6965,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "Checking for changes in remote \"%1\"",
+"comment": "",
+"forms": [
+"Ag seiceáil le haghaidh athruithe i gcian\"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6970,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "Checking for changes in local \"%1\"",
+"comment": "",
+"forms": [
+"Ag seiceáil le haghaidh athruithe i logánta \"% 1\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 6995,
+"locale": "ga",
+"context": "OCC::ownCloudGui",
+"source": "Account %1: %2",
+"comment": "",
+"forms": [
+"Cuntas % 1: % 2"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7094,
+"locale": "ga",
+"context": "QObject",
+"source": "%nd",
+"comment": "delay in days after an activity",
+"forms": [
+"%nd",
+"%nd",
+"%nd",
+"%nd",
+"% nd"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7177,
+"locale": "ga",
+"context": "QObject",
+"source": "You renamed %1",
+"comment": "",
+"forms": [
+"D'athainmnigh tú % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7182,
+"locale": "ga",
+"context": "QObject",
+"source": "You deleted %1",
+"comment": "",
+"forms": [
+"Scrios tú % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7187,
+"locale": "ga",
+"context": "QObject",
+"source": "You created %1",
+"comment": "",
+"forms": [
+"Chruthaigh tú % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7192,
+"locale": "ga",
+"context": "QObject",
+"source": "You changed %1",
+"comment": "",
+"forms": [
+"D'athraigh tú % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 7197,
+"locale": "ga",
+"context": "QObject",
+"source": "Synced %1",
+"comment": "",
+"forms": [
+"Sioncronaithe % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8251,
+"locale": "ga",
+"context": "UnifiedSearchResultSectionItem",
+"source": "Search results section %1",
+"comment": "",
+"forms": [
+"Cuid torthaí cuardaigh % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8426,
+"locale": "ga",
+"context": "ValidateChecksumHeader",
+"source": "The checksum header contained an unknown checksum type \"%1\"",
+"comment": "",
+"forms": [
+"Bhí cineál seiceála anaithnid \"% 1\" sa cheanntásc seiceála"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8431,
+"locale": "ga",
+"context": "ValidateChecksumHeader",
+"source": "The downloaded file does not match the checksum, it will be resumed. \"%1\" != \"%2\"",
+"comment": "",
+"forms": [
+"Ní mheaitseálann an comhad íoslódála leis an tseiceáil, déanfar é a atosú. \"%1\" != \"% 2\""
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8453,
+"locale": "ga",
+"context": "main.cpp",
+"source": "%1 requires on a working system tray. If you are running XFCE, please follow <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\">these instructions</a>. Otherwise, please install a system tray application such as \"trayer\" and try again.",
+"comment": "",
+"forms": [
+"Teastaíonn % 1 ar thráidire córais oibre. Má tá XFCE á rith agat, lean na <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\">treoracha seo</a>. Seachas sin, suiteáil feidhmchlár tráidire córais ar nós \"tráidire\" agus bain triail eile as."
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8505,
+"locale": "ga",
+"context": "progress",
+"source": "Moved to %1",
+"comment": "",
+"forms": [
+"Bogtha go % 1"
+]
+},
+{
+"path": "translations/client_ga.ts",
+"line": 8648,
+"locale": "ga",
+"context": "utility",
+"source": "There was an error when launching the browser to go to URL %1. Maybe no default browser is configured?",
+"comment": "",
+"forms": [
+"Tharla earráid agus an brabhsálaí á sheoladh chun dul go URL % 1. B'fhéidir nach bhfuil aon bhrabhsálaí réamhshocraithe cumraithe?"
+]
+},
+{
+"path": "translations/client_gl.ts",
+"line": 1482,
+"locale": "gl",
+"context": "OCC::AccountSettings",
+"source": "Server %1 is currently being redirected, or your connection is behind a captive portal.",
+"comment": "",
+"forms": [
+"O servidor % 1 está a ser redirixido ou a súa conexión está detrás dun portal cativo."
+]
+},
+{
+"path": "translations/client_gl.ts",
+"line": 1976,
+"locale": "gl",
+"context": "OCC::Application",
+"source": "Imported %1 and %2 from a legacy desktop client.\n%3",
+"comment": "number of accounts and folders imported. list of users.",
+"forms": [
+"Importáronse % 1 e % 2 dun cliente de escritorio estilo antigo.\n% 3"
+]
+},
+{
+"path": "translations/client_gl.ts",
+"line": 5280,
+"locale": "gl",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Error writing metadata to the database: %1",
+"comment": "",
+"forms": [
+"Produciuse un erro ao escribir os metadatos na base de datos"
+]
+},
+{
+"path": "translations/client_hu.ts",
+"line": 3582,
+"locale": "hu_HU",
+"context": "OCC::FolderWizardRemotePath",
+"source": "Failed to create the folder on %1. Please check manually.",
+"comment": "",
+"forms": [
+"A mappa létrehozása sikertelen itt: 1. Ellenőrizze kézzel."
+]
+},
+{
+"path": "translations/client_hu.ts",
+"line": 6123,
+"locale": "hu_HU",
+"context": "OCC::SyncEngine",
+"source": "%1 (skipped due to earlier error, trying again in %2)",
+"comment": "",
+"forms": [
+"%1 (egy korábbi hiba miatt kihagyva, újrapróbálkozás %s múlva)"
+]
+},
+{
+"path": "translations/client_it.ts",
+"line": 2996,
+"locale": "it",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) could not be synced due to errors. See the log for details.",
+"comment": "",
+"forms": [
+"1% e %n altro file non sono stati sincronizzati a causa di errori. Controlla il log per i dettagli.",
+"1% e %n altri file non sono stati sincronizzati a causa di errori. Controlla il log per i dettagli.",
+"1% e %n altri file non sono stati sincronizzati a causa di errori. Controlla il log per i dettagli."
+]
+},
+{
+"path": "translations/client_ja.ts",
+"line": 6099,
+"locale": "ja_JP",
+"context": "OCC::SslErrorDialog",
+"source": "Fingerprint (SHA-512): <tt>%1</tt>",
+"comment": "",
+"forms": [
+"Fingerprint (SHA-512): <tt>% 1</tt>"
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 2136,
+"locale": "ko",
+"context": "OCC::BulkPropagatorJob",
+"source": "File %1 cannot be uploaded because another file with the same name, differing only in case, exists",
+"comment": "",
+"forms": [
+"파일% 1은 대소문자만 다른 같은 이름의 파일이 있기 때문에 업로드할 수 없습니다."
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 2586,
+"locale": "ko",
+"context": "OCC::DiscoverySingleLocalDirectoryJob",
+"source": "Directory not found: %1",
+"comment": "",
+"forms": [
+"디렉토리를 찾을 수 없음: &1"
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 5245,
+"locale": "ko",
+"context": "OCC::PropagateRemoteDelete",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"서버에서 잘못된 HTTP 코드를 반환했습니다. 204가 받아지는 대신 \"1 %2\"을 받았습니다."
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 5258,
+"locale": "ko",
+"context": "OCC::PropagateRemoteDeleteEncryptedRootFolder",
+"source": "Wrong HTTP code returned by server. Expected 204, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"서버에서 잘못된 HTTP 코드를 반환했습니다. 204가 받아지는 대신 \"1 %2\"을 받았습니다."
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 5266,
+"locale": "ko",
+"context": "OCC::PropagateRemoteMkdir",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"서버에서 잘못된 HTTP 코드를 반환했습니다. 201가 받아지는 대신 \"1 %2\"을 받았습니다."
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 5311,
+"locale": "ko",
+"context": "OCC::PropagateRemoteMove",
+"source": "Wrong HTTP code returned by server. Expected 201, but received \"%1 %2\".",
+"comment": "",
+"forms": [
+"서버에서 잘못된 HTTP 코드를 반환했습니다. 201가 받아지는 대신 \"1 %2\"을 받았습니다."
+]
+},
+{
+"path": "translations/client_ko.ts",
+"line": 8450,
+"locale": "ko",
+"context": "main.cpp",
+"source": "%1 requires on a working system tray. If you are running XFCE, please follow <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\">these instructions</a>. Otherwise, please install a system tray application such as \"trayer\" and try again.",
+"comment": "",
+"forms": [
+"작업 트레이에 % 1이 필요합니다. XFCE를 실행중인 경우 <a href=\"http://docs.xfce.org/xfce/xfce4-panel/systray\">다음 지침</a>을 따르십시오. 그렇지 않으면 '트레이어'와 같은 시스템 트레이 응용 프로그램을 설치하고 다시 시도하십시오."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 1207,
+"locale": "mk",
+"context": "OCC::AccountSettings",
+"source": "Enable virtual file support %1 …",
+"comment": "",
+"forms": [
+"Овозможи поддршка за виртуални датотеки ..."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2826,
+"locale": "mk",
+"context": "OCC::FileDetails",
+"source": "%1 second(s) ago",
+"comment": "seconds elapsed since file last modified",
+"forms": [
+"пред %1 секунда",
+"пред %1 секунди"
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2832,
+"locale": "mk",
+"context": "OCC::FileDetails",
+"source": "%1 minute(s) ago",
+"comment": "minutes elapsed since file last modified",
+"forms": [
+"пред %1 минута",
+"пред %1 минути"
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2838,
+"locale": "mk",
+"context": "OCC::FileDetails",
+"source": "%1 hour(s) ago",
+"comment": "hours elapsed since file last modified",
+"forms": [
+"пред %1 час",
+"пред %1 часа"
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2844,
+"locale": "mk",
+"context": "OCC::FileDetails",
+"source": "%1 day(s) ago",
+"comment": "days elapsed since file last modified",
+"forms": [
+"пред %1 ден",
+"пред %1 дена"
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2949,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) have been added.",
+"comment": "",
+"forms": [
+"%1 и %n друга датотека е додадена.",
+"%1 и %n други датотеки се додадени."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2960,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) have been updated.",
+"comment": "",
+"forms": [
+"%1 и %n друга датотека се прикачени.",
+"%1 и %n други датотеки се прикачени."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2965,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 has been renamed to %2 and %n other file(s) have been renamed.",
+"comment": "",
+"forms": [
+"Датотеката %1 е преименувана во %2 и %n друга датотека се преименувани.",
+"Датотеката %1 е преименувана во %2 и %n други датотеки се преименувани."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2970,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 has been moved to %2 and %n other file(s) have been moved.",
+"comment": "",
+"forms": [
+"Датотеката %1 е преместена во %2 и %n друга датотека се преместени.",
+"Датотеката %1 е преместена во %2 и %n други датотеки се преместени."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2975,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 has and %n other file(s) have sync conflicts.",
+"comment": "",
+"forms": [
+"Датотеката %1 и %n друга датотека наидоа на конфликт при сонхронизација.",
+"Датотеката %1 и %n други датотеки наидоа на конфликт при сонхронизација."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2985,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) could not be synced due to errors. See the log for details.",
+"comment": "",
+"forms": [
+"Датотеката %1 и %n друга датотека неможат да бидат синхронизирани поради грешки. Прегледај го дневникот со записи за детали.",
+"Датотеката %1 и %n други датотеки неможат да бидат синхронизирани поради грешки. Прегледај го дневникот со записи за детали."
+]
+},
+{
+"path": "translations/client_mk.ts",
+"line": 2995,
+"locale": "mk",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) are currently locked.",
+"comment": "",
+"forms": [
+"Датотеката %1 и %n друга датотека се моментално заклучени.",
+"Датотеката %1 и %n други датотеки се моментално заклучени."
+]
+},
+{
+"path": "translations/client_nb_NO.ts",
+"line": 3401,
+"locale": "nb_NO",
+"context": "OCC::FolderStatusModel",
+"source": "Checking for changes in remote \"%1\"",
+"comment": "",
+"forms": [
+"Ser etter endringer i fjernkontrollen \"% 1\""
+]
+},
+{
+"path": "translations/client_nb_NO.ts",
+"line": 3965,
+"locale": "nb_NO",
+"context": "OCC::HttpCredentialsGui",
+"source": "Reading from keychain failed with error: \"%1\"",
+"comment": "",
+"forms": [
+"Lesing fra nøkkelring mislyktes med feil: \"% 1\""
+]
+},
+{
+"path": "translations/client_nb_NO.ts",
+"line": 5775,
+"locale": "nb_NO",
+"context": "OCC::SocketApi",
+"source": "Failed to encrypt folder at \"%1\"",
+"comment": "",
+"forms": [
+"Kunne ikke kryptere mappen \"% 1\""
+]
+},
+{
+"path": "translations/client_nb_NO.ts",
+"line": 5804,
+"locale": "nb_NO",
+"context": "OCC::SocketApi",
+"source": "The following folder was encrypted successfully: \"%1\"",
+"comment": "",
+"forms": [
+"Følgende mappe ble kryptert: \"% 1\""
+]
+},
+{
+"path": "translations/client_nb_NO.ts",
+"line": 6960,
+"locale": "nb_NO",
+"context": "OCC::ownCloudGui",
+"source": "Checking for changes in remote \"%1\"",
+"comment": "",
+"forms": [
+"Ser etter endringer i fjernkontrollen \"% 1\""
+]
+},
+{
+"path": "translations/client_oc.ts",
+"line": 2824,
+"locale": "oc",
+"context": "OCC::FileDetails",
+"source": "%1 second(s) ago",
+"comment": "seconds elapsed since file last modified",
+"forms": [
+"fa %s segonda",
+"fa %s segondas"
+]
+},
+{
+"path": "translations/client_oc.ts",
+"line": 2952,
+"locale": "oc",
+"context": "OCC::Folder",
+"source": "%1 has been added.",
+"comment": "%1 names a file.",
+"forms": [
+"%s es estat apondut"
+]
+},
+{
+"path": "translations/client_pl.ts",
+"line": 1492,
+"locale": "pl",
+"context": "OCC::AccountSettings",
+"source": "Unable to connect to %1.",
+"comment": "",
+"forms": [
+"Nie można połączyć się z %@"
+]
+},
+{
+"path": "translations/client_pt.ts",
+"line": 3072,
+"locale": "pt_PT",
+"context": "OCC::Folder",
+"source": "The folder %1 was created but was excluded from synchronization previously. Data inside it will not be synchronized.",
+"comment": "",
+"forms": [
+"A pasta% 1 foi criada, mas foi excluída da sincronização anteriormente. Os dados dentro dela não serão sincronizados."
+]
+},
+{
+"path": "translations/client_pt.ts",
+"line": 3077,
+"locale": "pt_PT",
+"context": "OCC::Folder",
+"source": "The file %1 was created but was excluded from synchronization previously. It will not be synchronized.",
+"comment": "",
+"forms": [
+"A pasta% 1 foi criada, mas foi excluída da sincronização anteriormente. Não será sincronizada."
+]
+},
+{
+"path": "translations/client_sc.ts",
+"line": 2991,
+"locale": "sc",
+"context": "OCC::Folder",
+"source": "%1 and %n other file(s) could not be synced due to errors. See the log for details.",
+"comment": "",
+"forms": [
+"1% e %n àteros archìvios non sunt istados sincronizados pro errores. Controlla su log pro is detàllios.",
+"1% e %n àteros archìvios non sunt istados sincronizados pro errores. Controlla su log pro is detàllios."
+]
+},
+{
+"path": "translations/client_th.ts",
+"line": 1202,
+"locale": "th_TH",
+"context": "OCC::AccountSettings",
+"source": "Disable virtual file support …",
+"comment": "",
+"forms": [
+"ปิดใช้งานการสนับสนุนไฟล์เสมือน %1 …"
+]
+},
+{
+"path": "translations/client_tr.ts",
+"line": 3082,
+"locale": "tr",
+"context": "OCC::Folder",
+"source": "Changes in synchronized folders could not be tracked reliably.\n\nThis means that the synchronization client might not upload local changes immediately and will instead only scan for local changes and upload them occasionally (every two hours by default).\n\n%1",
+"comment": "",
+"forms": [
+"Eşitlenen klasörlerdeki değişiklikler güvenli şekilde izlenemiyor.\n\nBunun sonucunda eşitleme istemcisi yerel değişiklikleri anında yükleyemez. Onun yerine yalnızca yerel değişiklikleri tarar ve aralıklarla yükler (varsayılan olarak iki saatte bir)."
+]
+},
+{
+"path": "translations/client_tr.ts",
+"line": 4277,
+"locale": "tr",
+"context": "OCC::InvalidFilenameDialog",
+"source": "The following characters are not allowed: %1",
+"comment": "",
+"forms": [
+"Şu karakterlere izin verilmiyor: %s"
+]
+},
+{
+"path": "translations/client_tr.ts",
+"line": 5173,
+"locale": "tr",
+"context": "OCC::PropagateLocalRemove",
+"source": "Could not remove %1 because of a local file name clash",
+"comment": "",
+"forms": [
+"Yerel bir dosya adı ile çakışması nedeniyle %1 dosyası %2 olarak adlandırılamadı"
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 984,
+"locale": "ug",
+"context": "OCC::AccountSettings",
+"source": "Unchecked folders will be <b>removed</b> from your local file system and will not be synchronized to this computer anymore",
+"comment": "",
+"forms": [
+"تەكشۈرۈلمىگەن ھۆججەت قىسقۇچلار يەرلىك ھۆججەت سىستېمىسىڭىزدىن <b> ئۆچۈرۈلىدۇ </ b> بولۇپ ، بۇ كومپيۇتېرغا ماسقەدەملەنمەيدۇ"
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 1909,
+"locale": "ug",
+"context": "OCC::Application",
+"source": "Some settings were configured in %1 versions of this client and use features that are not available in this version.<br><br>Continuing will mean <b>%2 these settings</b>.<br><br>The current configuration file was already backed up to <i>%3</i>.",
+"comment": "",
+"forms": [
+"بەزى تەڭشەكلەر بۇ خېرىدارنىڭ %1 نەشرىدە تەڭشەلگەن بولۇپ ، بۇ نەشرىدە يوق ئىقتىدارلارنى ئىشلىتىدۇ. <br> <br> داۋاملاشتۇرۇش <b> %2 بۇ تەڭشەكلەرنى كۆرسىتىدۇ </ b>. <br> نۆۋەتتىكى سەپلىمە ھۆججىتى ئاللىبۇرۇن <i> %3 </i> گە زاپاسلانغان."
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 8350,
+"locale": "ug",
+"context": "Utility",
+"source": "%L1 GB",
+"comment": "",
+"forms": [
+"% L1 GB"
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 8355,
+"locale": "ug",
+"context": "Utility",
+"source": "%L1 MB",
+"comment": "",
+"forms": [
+"% L1 MB"
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 8360,
+"locale": "ug",
+"context": "Utility",
+"source": "%L1 KB",
+"comment": "",
+"forms": [
+"% L1 KB"
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 8365,
+"locale": "ug",
+"context": "Utility",
+"source": "%L1 B",
+"comment": "",
+"forms": [
+"% L1 B."
+]
+},
+{
+"path": "translations/client_ug.ts",
+"line": 8370,
+"locale": "ug",
+"context": "Utility",
+"source": "%L1 TB",
+"comment": "",
+"forms": [
+"% L1 TB"
+]
+},
+{
+"path": "translations/client_uk.ts",
+"line": 6141,
+"locale": "uk",
+"context": "OCC::SyncEngine",
+"source": "Disk space is low: Downloads that would reduce free space below %1 were skipped.",
+"comment": "",
+"forms": [
+"Закінчується місце на диску. Звантаження, які можуть зменшити вільне місце до 1% буде пропущено."
+]
+},
+{
+"path": "translations/client_uk.ts",
+"line": 8454,
+"locale": "uk",
+"context": "nextcloudTheme::aboutInfo()",
+"source": "<p><small>Built from Git revision <a href=\"%1\">%2</a> on %3, %4 using Qt %5, %6</small></p>",
+"comment": "",
+"forms": [
+"<p><small>Зібрано з ревізії Git %2</a> на %3, %4 з використанням Qt %5, %6</small></p>"
+]
+},
+{
+"path": "translations/client_zh_CN.ts",
+"line": 1228,
+"locale": "zh_CN",
+"context": "OCC::AccountSettings",
+"source": "<p>Could not add the folder sync connection for <i>%1</i>.</p>",
+"comment": "",
+"forms": [
+"无法为 %2 添加文件夹同步连接（%1）。"
+]
+},
+{
+"path": "translations/client_zh_HK.ts",
+"line": 1964,
+"locale": "zh_HK",
+"context": "OCC::Application",
+"source": "%1 folders",
+"comment": "number of folders imported",
+"forms": [
+"%n 個資料夾"
+]
+},
+{
+"path": "translations/client_zh_HK.ts",
+"line": 3064,
+"locale": "zh_HK",
+"context": "OCC::Folder",
+"source": "The folder %1 has surpassed the set folder size limit of %2MB.",
+"comment": "",
+"forms": [
+"資料夾已超出設置的資料夾大小限制 %2MB。"
+]
+}
+]

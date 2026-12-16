@@ -1,0 +1,35 @@
+[
+ {
+  "project": "Nextcloud desktop client",
+  "repo": "nextcloud/desktop",
+  "number": 11715,
+  "description": "338 translations show \"% 1\" or \"1%\" instead of a file name, folder or number (Irish 212, Persian 33)",
+  "filed": "2026-12-15",
+  "languages": 34,
+  "count": 338,
+  "target": "nextcloud-desktop",
+  "branch": "master"
+ },
+ {
+  "project": "KeePassXC",
+  "repo": "keepassxreboot/keepassxc",
+  "number": 14283,
+  "description": "41 Khmer plural messages always show in English; 61 more strings show \"1%\", \"% 1\" or \"٪n\" instead of values",
+  "filed": "2026-12-15",
+  "languages": 19,
+  "count": 102,
+  "target": "keepassxc",
+  "branch": "develop"
+ },
+ {
+  "project": "qBittorrent",
+  "repo": "qbittorrent/qBittorrent",
+  "number": 25564,
+  "description": "67 translations show \"% 1\" or \"1%\" instead of torrent names, paths and numbers; 6 have broken bold tags",
+  "filed": "2026-12-15",
+  "languages": 25,
+  "count": 73,
+  "target": "qbittorrent",
+  "branch": "master"
+ }
+]
