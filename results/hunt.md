@@ -1,6 +1,6 @@
 # Bug hunt: translations shipped by open-source Qt apps
 
-Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`. Drafts: `hunts/reports/`. Nothing has been filed.
+Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`, `hunts/live.json`. Drafts: `hunts/reports/`. Filed reports: the README's "Bugs found" table.
 
 ## Scanned
 
@@ -9,18 +9,18 @@ Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/
 <!-- table:start -->
 | project | release | files | finished translations | validator errors | shown by Qt | still on default branch | reported strings | languages | fix path |
 |---|---|---|---|---|---|---|---|---|---|
-| QGIS | final-3_44_16 | 42 | 1,192,629 | 3,674 | 3,525 | 3,434 | 2,606 | 33 | Transifex |
-| Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 545 | 545 | 370 | 36 | Transifex |
-| FreeCAD | 26.3 | 51 | 111,295 | 319 | 315 | 314 | 251 | 19 | Crowdin |
+| QGIS | final-3_44_16 | 42 | 1,192,629 | 3,674 | 3,525 | 3,434 | 2,597 | 33 | Transifex |
+| Nextcloud desktop client | v35.0.6 | 63 | 73,527 | 555 | 518 | 545 | 338 | 34 | Transifex |
+| FreeCAD | 26.3 | 51 | 111,295 | 319 | 315 | 314 | 229 | 18 | Crowdin |
 | KeePassXC | 2.8.0 | 47 | 103,142 | 164 | 159 | 159 | 102 | 19 | Transifex |
 | Mixxx | 2.5.6 | 78 | 104,294 | 141 | 133 | 125 | 107 | 27 | Transifex |
-| MuseScore | v4.7.8 | 141 | 417,684 | 124 | 111 | 111 | 66 | 25 | Transifex |
+| MuseScore | v4.7.8 | 141 | 417,684 | 124 | 111 | 111 | 59 | 23 | Transifex |
 | qBittorrent | release-5.3.1 | 60 | 124,872 | 114 | 107 | 86 | 73 | 25 | Transifex |
 | Shotcut | v26.11.15 | 42 | 133,643 | 110 | 100 | 100 | 75 | 17 | Transifex |
 | Mumble | v1.5.939 | 44 | 58,208 | 97 | 88 | 83 | 68 | 13 | Hosted Weblate |
-| PCSX2 | v2.8.2 | 44 | 137,068 | 73 | 38 | 38 | 35 | 16 | Crowdin |
+| PCSX2 | v2.8.2 | 44 | 137,068 | 73 | 38 | 38 | 34 | 15 | Crowdin |
 | Tiled | v1.12.2 | 29 | 24,081 | 49 | 47 | 47 | 43 | 8 | Hosted Weblate |
-| Flameshot | v15.0.0 | 49 | 16,842 | 34 | 34 | 34 | 25 | 6 | Hosted Weblate |
+| Flameshot | v15.0.0 | 49 | 16,842 | 34 | 34 | 34 | 23 | 6 | Hosted Weblate |
 | Nheko | v0.12.1 | 33 | 14,238 | 34 | 20 | 18 | 15 | 11 | Weblate (weblate.nheko.im) |
 | TeXstudio | 4.9.10 | 35 | 74,086 | 33 | 14 | 14 | 13 | 8 | repository |
 | Mudlet | Mudlet-5.1.2 | 25 | 31,255 | 31 | 14 | 14 | 14 | 6 | Crowdin |
@@ -33,7 +33,7 @@ Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/
 | DuckStation | latest | 23 | 138,635 | 2 | 1 | 1 | 1 | 1 | repository |
 | LXQt runner | 2.5.0 | 58 | 1,191 | 1 | 1 | 1 | 1 | 1 | LXQt Weblate |
 | lxqt-config | 2.5.1 | 53 | 48 | 0 | 0 | 0 | 0 | 0 | Weblate |
-| **all (24 projects)** | | **1,154** | **2,920,845** | **5,624** | **5,304** | **5,158** | **3,893** | | |
+| **all (24 projects)** | | **1,154** | **2,920,845** | **5,624** | **5,277** | **5,158** | **3,820** | | |
 <!-- table:end -->
 
 - *Shown by Qt*: each file compiled with Qt 6.12.1's `lrelease`, the message looked up through `QTranslator` the way `tr()` does, `arg()` values filled; the finding counts when the result shows a raw marker (`%1`, `% 1`, `1%`, `٪1`, `$1`, `%n`), loses a value the English shows, loses the count, or falls back to the English text. Rich-text findings count when `QTextDocument`, the engine Qt labels use, lays the translation out with at least a quarter more of it in bold than the English, or with the link text mostly gone. A translation that only lost its bold is recorded as minor and not reported.
@@ -67,9 +67,13 @@ Two more kinds of finding, not counted above because they are not about a single
   - empty translations of empty sources (187 on FreeCAD);
   - plural translations that add `%n` where the English leaves the count out (14 on qTox).
 - An earlier KeePassXC-only run labelled every finding by hand (`validation.md`): 97% real.
+- An independent check of the filed Nextcloud report found two more classes, now excluded everywhere:
+  - translations whose message the released code no longer uses (5 of Nextcloud's 371; 42 dead and 13 undecided across all projects, found with `live.py`);
+  - plural messages that fall back to English where the translation was English already (25 Lao and 2 Macedonian strings in Nextcloud), so users see no difference.
+- QGIS was confirmed before the English-copy rule existed (its files were deleted to save disk), so its count may still include a few such strings.
 
-The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that Transifex has warned their translators about broken placeholders for a few years, yet 371 strings in 36 languages still ship with them; Mumble and Flameshot run on Weblate, whose Qt format check is opt-in per component.
+The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that Transifex has warned their translators about broken placeholders for a few years, yet 338 strings in 34 languages that the client still uses ship with them; Mumble and Flameshot run on Weblate, whose Qt format check is opt-in per component.
 
 ## Drafts
 
-One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). None is filed.
+One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). Nextcloud's is filed as nextcloud/desktop#11715; the rest are drafts.

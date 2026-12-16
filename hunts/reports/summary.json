@@ -30,13 +30,13 @@
   "repo": "nextcloud/desktop",
   "ref": "v35.0.6",
   "platform": "Transifex",
-  "findings": 540,
-  "strings": 370,
-  "languages": 36,
+  "findings": 507,
+  "strings": 338,
+  "languages": 34,
   "kinds": {
-   "plural_count_missing": 3,
-   "placeholder_missing": 324,
-   "plural_forms": 38,
+   "placeholder_missing": 321,
+   "plural_count_missing": 1,
+   "plural_forms": 11,
    "placeholder_extra": 3,
    "markup_unbalanced": 2
   }
@@ -45,11 +45,11 @@
   "repo": "musescore/MuseScore",
   "ref": "v4.7.8",
   "platform": "Transifex",
-  "findings": 111,
-  "strings": 66,
-  "languages": 25,
+  "findings": 104,
+  "strings": 59,
+  "languages": 23,
   "kinds": {
-   "placeholder_missing": 35,
+   "placeholder_missing": 28,
    "placeholder_extra": 16,
    "plural_count_missing": 15
   }
@@ -71,11 +71,11 @@
   "repo": "flameshot-org/flameshot",
   "ref": "v15.0.0",
   "platform": "Hosted Weblate",
-  "findings": 34,
-  "strings": 25,
+  "findings": 32,
+  "strings": 23,
   "languages": 6,
   "kinds": {
-   "placeholder_missing": 25
+   "placeholder_missing": 23
   }
  },
  "shotcut": {
@@ -94,11 +94,11 @@
   "repo": "FreeCAD/FreeCAD",
   "ref": "26.3",
   "platform": "Crowdin",
-  "findings": 297,
-  "strings": 251,
-  "languages": 19,
+  "findings": 275,
+  "strings": 229,
+  "languages": 18,
   "kinds": {
-   "placeholder_missing": 241,
+   "placeholder_missing": 219,
    "markup_unbalanced": 8,
    "plural_forms": 1,
    "placeholder_extra": 1
@@ -108,14 +108,14 @@
   "repo": "qgis/QGIS",
   "ref": "final-3_44_16",
   "platform": "Transifex",
-  "findings": 3434,
-  "strings": 2606,
+  "findings": 3421,
+  "strings": 2597,
   "languages": 33,
   "kinds": {
-   "placeholder_missing": 2460,
+   "placeholder_missing": 2454,
    "placeholder_extra": 54,
    "plural_count_missing": 70,
-   "markup_unbalanced": 22
+   "markup_unbalanced": 19
   }
  },
  "mixxx": {
@@ -135,13 +135,13 @@
   "repo": "PCSX2/pcsx2",
   "ref": "v2.8.2",
   "platform": "Crowdin",
-  "findings": 38,
-  "strings": 35,
-  "languages": 16,
+  "findings": 37,
+  "strings": 34,
+  "languages": 15,
   "kinds": {
    "placeholder_missing": 10,
    "markup_unbalanced": 8,
-   "placeholder_extra": 16,
+   "placeholder_extra": 15,
    "plural_count_missing": 1
   }
  },

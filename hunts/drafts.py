@@ -83,10 +83,18 @@ DESCRIBE = {
 }
 
 
-def reportable(r, still):
+def not_live(target):
+    """Findings whose message the code at the tag no longer uses, or that
+    live.py could not place (see live.py)."""
+    path = ROOT / "live.json"
+    t = json.loads(path.read_text()).get(target, {}) if path.exists() else {}
+    return set(t.get("dead", [])) | set(t.get("unsure", []))
+
+
+def reportable(r, still, dead=frozenset()):
     harmless = (r.get("numerus") and r["issue"]["rule"] == "placeholder_missing" and any("%n" in f for f in r["forms"])
                 and "%1" in r["source"] and "%n" not in r["source"])
-    return r["qt"]["visible"] and r["url"] in still and r["source"].strip() and not harmless
+    return r["qt"]["visible"] and r["url"] in still and r["url"] not in dead and r["source"].strip() and not harmless
 
 
 def example(r):
@@ -102,7 +110,8 @@ def main():
     summary = {}
     for target, meta in PROJECTS.items():
         still = set(recheck[target]["still_on_branch"])
-        rows = [r for r in map(json.loads, open(ROOT / "confirmed" / f"{target}.jsonl")) if reportable(r, still)]
+        dead = not_live(target)
+        rows = [r for r in map(json.loads, open(ROOT / "confirmed" / f"{target}.jsonl")) if reportable(r, still, dead)]
         if not rows:
             continue
         # One entry per translated string (a plural message can fail in

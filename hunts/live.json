@@ -1,0 +1,409 @@
+{
+ "keepassxc": {
+  "repo": "keepassxreboot/keepassxc",
+  "ref": "2.8.0",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2501,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 159
+ },
+ "nextcloud-desktop": {
+  "repo": "nextcloud/desktop",
+  "ref": "v35.0.6",
+  "lupdate": "6.12.1",
+  "messages_in_code": 1501,
+  "dead": [
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_af.ts#L4311",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_af.ts#L4316",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_es_AR.ts#L651",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_ga.ts#L6434",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_ga.ts#L6439"
+  ],
+  "unsure": [],
+  "text_only": [
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_es_AR.ts#L6623",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_ga.ts#L8453",
+   "https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_ko.ts#L8450"
+  ],
+  "checked": 518
+ },
+ "copyq": {
+  "repo": "hluk/CopyQ",
+  "ref": "v17.0.0",
+  "lupdate": "6.12.1",
+  "messages_in_code": 758,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 7
+ },
+ "duckstation": {
+  "repo": "stenzek/duckstation",
+  "ref": "latest",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2482,
+  "dead": [],
+  "unsure": [],
+  "text_only": [
+   "https://github.com/stenzek/duckstation/blob/ada62605141b8847e8d85d90ff978ba9c5228a1d/src/duckstation-qt/translations/duckstation-qt_es.ts#L17103"
+  ],
+  "checked": 1
+ },
+ "flameshot": {
+  "repo": "flameshot-org/flameshot",
+  "ref": "v15.0.0",
+  "lupdate": "6.12.1",
+  "messages_in_code": 439,
+  "dead": [
+   "https://github.com/flameshot-org/flameshot/blob/f4f2e4e879f0e9b4cb7efb59f6b3f44ed05b1843/data/translations/Internationalization_el.ts#L3276",
+   "https://github.com/flameshot-org/flameshot/blob/f4f2e4e879f0e9b4cb7efb59f6b3f44ed05b1843/data/translations/Internationalization_ta.ts#L2413"
+  ],
+  "unsure": [],
+  "text_only": [
+   "https://github.com/flameshot-org/flameshot/blob/f4f2e4e879f0e9b4cb7efb59f6b3f44ed05b1843/data/translations/Internationalization_el.ts#L3203",
+   "https://github.com/flameshot-org/flameshot/blob/f4f2e4e879f0e9b4cb7efb59f6b3f44ed05b1843/data/translations/Internationalization_el.ts#L3320"
+  ],
+  "checked": 34
+ },
+ "freecad": {
+  "repo": "FreeCAD/FreeCAD",
+  "ref": "26.3",
+  "lupdate": "6.12.1",
+  "messages_in_code": 13355,
+  "dead": [
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_fil.ts#L6577",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1794",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1955",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L2043",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L5720",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L6818",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L6830",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L7343",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L8403",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L8467",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L8517",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_kab.ts#L1687",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L2553",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L6625",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L7694",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L7708"
+  ],
+  "unsure": [
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_he.ts#L7768",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_he.ts#L7788",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L7562",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L7582",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L7587",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L9014"
+  ],
+  "text_only": [
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_he.ts#L6136",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_he.ts#L9593",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1447",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1457",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1467",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L1477",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L6115",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L6223",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L6807",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L7997",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L8309",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L9868",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_id.ts#L9955",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_pt-PT.ts#L1210",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_ta.ts#L6137",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_ta.ts#L9600",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L1431",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L1441",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L1451",
+   "https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_vi.ts#L1461"
+  ],
+  "checked": 315
+ },
+ "hydrogen": {
+  "repo": "hydrogen-music/hydrogen",
+  "ref": "1.2.7",
+  "lupdate": "6.12.1",
+  "messages_in_code": 1216,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 4
+ },
+ "lxqt-panel": {
+  "repo": "lxqt/lxqt-panel",
+  "ref": "2.5.1",
+  "lupdate": "6.12.1",
+  "messages_in_code": 595,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 1
+ },
+ "lxqt-runner": {
+  "repo": "lxqt/lxqt-runner",
+  "ref": "2.5.0",
+  "lupdate": "6.12.1",
+  "messages_in_code": 28,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 1
+ },
+ "mixxx": {
+  "repo": "mixxxdj/mixxx",
+  "ref": "2.5.6",
+  "lupdate": "6.12.1",
+  "messages_in_code": 3134,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 133
+ },
+ "mudlet": {
+  "repo": "Mudlet/Mudlet",
+  "ref": "Mudlet-5.1.2",
+  "lupdate": "6.12.1",
+  "messages_in_code": 4045,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 14
+ },
+ "mumble": {
+  "repo": "mumble-voip/mumble",
+  "ref": "v1.5.939",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2314,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 88
+ },
+ "musescore": {
+  "repo": "musescore/MuseScore",
+  "ref": "v4.7.8",
+  "lupdate": "6.12.1",
+  "messages_in_code": 4109,
+  "dead": [
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sl.ts#L36287"
+  ],
+  "unsure": [
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ar_SD.ts#L10732",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_fa.ts#L10732",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_fa.ts#L28354",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sl.ts#L5370",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sr.ts#L10732",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sr.ts#L28354"
+  ],
+  "text_only": [
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_af.ts#L10879",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_af.ts#L34080",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_af.ts#L5968",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_be.ts#L10823",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_cs.ts#L36228",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_cs.ts#L36235",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_cs.ts#L36243",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_da.ts#L11526",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_da.ts#L35261",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_da.ts#L35523",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_da.ts#L36225",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_de.ts#L10573",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_de.ts#L35528",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_de.ts#L36484",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_eu.ts#L30781",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_fo.ts#L11000",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_gl.ts#L37325",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_gl.ts#L37565",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_gl.ts#L37581",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_he.ts#L21341",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_he.ts#L21351",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_he.ts#L21361",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_he.ts#L21366",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_he.ts#L5985",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_hu.ts#L10832",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_hu.ts#L10972",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_it.ts#L36509",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ja.ts#L10753",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_nl.ts#L21345",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_nl.ts#L21355",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_nl.ts#L35524",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_nl.ts#L35732",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt.ts#L10753",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt.ts#L36500",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L10756",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L33698",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L34873",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L34883",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L35579",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_pt_BR.ts#L36507",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ro.ts#L28648",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L10975",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L21347",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L21357",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L21367",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L21372",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L35142",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_ru.ts#L35278",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sk.ts#L21349",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sk.ts#L30859",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sl.ts#L26908",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sl.ts#L35751",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sl.ts#L35757",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sv.ts#L36478",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_sv_SE.ts#L36478",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_zh_CN.ts#L11586",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_zh_CN.ts#L23100",
+   "https://github.com/musescore/MuseScore/blob/f40e076428f6d549a05bb20cba7ac155c449a057/share/locale/musescore_zh_CN.ts#L36479"
+  ],
+  "checked": 111
+ },
+ "nheko": {
+  "repo": "Nheko-Reborn/nheko",
+  "ref": "v0.12.1",
+  "lupdate": "6.12.1",
+  "messages_in_code": 1074,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 20
+ },
+ "pcmanfm-qt": {
+  "repo": "lxqt/pcmanfm-qt",
+  "ref": "2.5.0",
+  "lupdate": "6.12.1",
+  "messages_in_code": 489,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 7
+ },
+ "pcsx2": {
+  "repo": "PCSX2/pcsx2",
+  "ref": "v2.8.2",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2936,
+  "dead": [],
+  "unsure": [
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_sv-SE.ts#L25594"
+  ],
+  "text_only": [
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_fi-FI.ts#L19810",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_fi-FI.ts#L9275",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts#L10095",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts#L10100",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts#L10105",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts#L7975",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_hu-HU.ts#L9275",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_id-ID.ts#L12306",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_id-ID.ts#L7970",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_it-IT.ts#L11941",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_it-IT.ts#L11946",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_it-IT.ts#L7975",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_ja-JP.ts#L7960",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_pl-PL.ts#L9299",
+   "https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_pt-BR.ts#L9273"
+  ],
+  "checked": 38
+ },
+ "qbittorrent": {
+  "repo": "qbittorrent/qBittorrent",
+  "ref": "release-5.3.1",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2625,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 107
+ },
+ "qgis": {
+  "repo": "qgis/QGIS",
+  "ref": "final-3_44_16",
+  "lupdate": "6.12.1",
+  "messages_in_code": 27657,
+  "dead": [
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_de.ts#L44205",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_de.ts#L92652",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_de.ts#L92664",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ko.ts#L92418",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ko.ts#L92430",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44245",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44250",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44255",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44260",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L92714",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L93690",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L93754",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L93798",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L94026",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L94066"
+  ],
+  "unsure": [],
+  "text_only": [
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44234",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L44240",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_ta.ts#L85305",
+   "https://github.com/qgis/QGIS/blob/5a646c3dd81c90c01833ea00419321b705ddb47a/i18n/qgis_zh-Hans.ts#L21203"
+  ],
+  "checked": 3525
+ },
+ "qtox": {
+  "repo": "qTox/qTox",
+  "ref": "v1.17.6",
+  "lupdate": "6.12.1",
+  "messages_in_code": 661,
+  "dead": [
+   "https://github.com/qTox/qTox/blob/54345d1085628950af4176e6b4873513db0de4f3/translations/fr.ts#L2161",
+   "https://github.com/qTox/qTox/blob/54345d1085628950af4176e6b4873513db0de4f3/translations/fr.ts#L365",
+   "https://github.com/qTox/qTox/blob/54345d1085628950af4176e6b4873513db0de4f3/translations/it.ts#L2161"
+  ],
+  "unsure": [],
+  "text_only": [
+   "https://github.com/qTox/qTox/blob/54345d1085628950af4176e6b4873513db0de4f3/translations/hr.ts#L449",
+   "https://github.com/qTox/qTox/blob/54345d1085628950af4176e6b4873513db0de4f3/translations/sv.ts#L448"
+  ],
+  "checked": 28
+ },
+ "shotcut": {
+  "repo": "mltframework/shotcut",
+  "ref": "v26.11.15",
+  "lupdate": "6.12.1",
+  "messages_in_code": 4292,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 100
+ },
+ "sigil": {
+  "repo": "Sigil-Ebook/Sigil",
+  "ref": "2.8.6",
+  "lupdate": "6.12.1",
+  "messages_in_code": 4386,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 5
+ },
+ "texstudio": {
+  "repo": "texstudio-org/texstudio",
+  "ref": "4.9.10",
+  "lupdate": "6.12.1",
+  "messages_in_code": 2757,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 14
+ },
+ "tiled": {
+  "repo": "mapeditor/tiled",
+  "ref": "v1.12.2",
+  "lupdate": "6.12.1",
+  "messages_in_code": 1570,
+  "dead": [],
+  "unsure": [],
+  "text_only": [],
+  "checked": 47
+ }
+}

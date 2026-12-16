@@ -51,6 +51,14 @@ def translator(manifest_target: str, path: str) -> QtCore.QTranslator:
     return _loaded[key]
 
 
+def dice(a: str, b: str) -> float:
+    """Trigram overlap, to tell an English copy ("%1 seconds ago" for
+    "%1 second(s) ago") from a translation."""
+    ta = {a.lower()[i:i + 3] for i in range(len(a) - 2)}
+    tb = {b.lower()[i:i + 3] for i in range(len(b) - 2)}
+    return 2 * len(ta & tb) / (len(ta) + len(tb)) if ta and tb else float(a.strip() == b.strip())
+
+
 def arg_fill(text: str, n_args: int) -> str:
     """QString::arg(), called once per argument in order."""
     for i in range(n_args):
@@ -135,7 +143,10 @@ def main(path):
                     problems.append(f"drops argument {VALUES.index(v) + 1}")
             if n >= 0 and str(n) in en and str(n) not in tr and n not in (0, 1, 2):
                 problems.append(f"no count for n={n}")
-            if tr == en and f["forms"] and tr not in f["forms"]:
+            # Falling back to English hides nothing when the translation was
+            # English to begin with (copied or lightly reworded).
+            copy = all(all(c.isascii() for c in fm if c.isalpha()) and dice(fm, f["source"]) >= 0.6 for fm in f["forms"])
+            if tr == en and f["forms"] and tr not in f["forms"] and not copy:
                 problems.append("falls back to English")
             if f["issue"]["rule"] == "markup_unbalanced":
                 problems += markup_problems(en, tr)

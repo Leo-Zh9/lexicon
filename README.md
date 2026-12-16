@@ -10,23 +10,23 @@ Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and m
 
 ## What it found in shipped translations
 
-I pointed the validator at the translation files 24 open-source Qt applications ship in a release: 1,154 files, 2,920,845 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 3,893 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. Of 104 findings I read by hand, 98 were real, 5 only lost bold text (no longer reported) and 1 was a false positive. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
+I pointed the validator at the translation files 24 open-source Qt applications ship in a release: 1,154 files, 2,920,845 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does, and rich text was laid out with `QTextDocument`. 3,820 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, are still used by the released code (checked with `lupdate` against the source at the tag), and were still the same on each project's default branch. Of 104 findings I read by hand, 98 were real, 5 only lost bold text (no longer reported) and 1 was a false positive. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
 
 <!-- table:start -->
 | project | release | strings | languages |
 |---|---|---|---|
-| QGIS | final-3_44_16 | 2,606 | 33 |
-| Nextcloud desktop client | v35.0.6 | 370 | 36 |
-| FreeCAD | 26.3 | 251 | 19 |
+| QGIS | final-3_44_16 | 2,597 | 33 |
+| Nextcloud desktop client | v35.0.6 | 338 | 34 |
+| FreeCAD | 26.3 | 229 | 18 |
 | KeePassXC | 2.8.0 | 102 | 19 |
 | Mixxx | 2.5.6 | 107 | 27 |
-| MuseScore | v4.7.8 | 66 | 25 |
+| MuseScore | v4.7.8 | 59 | 23 |
 | qBittorrent | release-5.3.1 | 73 | 25 |
 | Shotcut | v26.11.15 | 75 | 17 |
 | Mumble | v1.5.939 | 68 | 13 |
-| PCSX2 | v2.8.2 | 35 | 16 |
+| PCSX2 | v2.8.2 | 34 | 15 |
 | Tiled | v1.12.2 | 43 | 8 |
-| Flameshot | v15.0.0 | 25 | 6 |
+| Flameshot | v15.0.0 | 23 | 6 |
 | Nheko | v0.12.1 | 15 | 11 |
 | TeXstudio | 4.9.10 | 13 | 8 |
 | Mudlet | Mudlet-5.1.2 | 14 | 6 |
@@ -40,7 +40,15 @@ I pointed the validator at the translation files 24 open-source Qt applications 
 | LXQt runner | 2.5.0 | 1 | 1 |
 <!-- table:end -->
 
-These projects fix translations on Transifex, Weblate or Crowdin rather than in pull requests; one draft report per project is in [hunts/reports](hunts/reports). None is filed yet.
+These projects fix translations on Transifex, Weblate or Crowdin rather than in pull requests; one draft report per project is in [hunts/reports](hunts/reports). Before a report is filed I check each string against the code at the tag (the code still uses it, the language can be selected, and users would see the difference) and test the examples by hand.
+
+## Bugs found
+
+Reports I have filed, one row per report. Counts are strings that the released code still uses, that look wrong on screen, and that were unchanged on the default branch when filed.
+
+| project | what users see | report | filed | status |
+|---|---|---|---|---|
+| Nextcloud desktop client | 338 translations in 34 languages show `% 1` or `1%` instead of a file name, folder or number (Irish 212, Persian 33) | [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715) | 2026-12-15 | open |
 
 ## What it measured on real releases
 

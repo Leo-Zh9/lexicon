@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from drafts import KIND, PROJECTS, example, reportable  # noqa: E402
+from drafts import KIND, PROJECTS, example, not_live, reportable  # noqa: E402
 
 
 def main():
@@ -20,9 +20,10 @@ def main():
         s = summary[name]
         rows = [json.loads(l) for l in open(ROOT / "confirmed" / f"{name}.jsonl")]
         still = set(recheck.get(name, {}).get("still_on_branch", []))
+        dead = not_live(name)
         keep = {}
         for r in rows:
-            if reportable(r, still):
+            if reportable(r, still, dead):
                 keep.setdefault((r["path"], r["line"]), r)
         strings = []
         for r in sorted(keep.values(), key=lambda r: (r["locale"], r["line"])):

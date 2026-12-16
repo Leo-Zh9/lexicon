@@ -38,12 +38,12 @@ def table(picks):
     return out
 
 
-def details(by, tag, rows_filter=None):
-    out = [f"<details><summary>All affected strings by language (links to the line in {tag})</summary>", ""]
+def details(by, tag, prefix):
+    """Line numbers per language, collapsed; one entry per file, no links."""
+    out = [f"<details><summary>All affected strings by language (line numbers in the translation files at {tag})</summary>", ""]
     for l in sorted(by, key=lambda l: (-len(by[l]), l)):
-        rs = sorted((r for r in by[l] if rows_filter is None or rows_filter(r)), key=lambda r: int(r["line"]))
-        if rs:
-            out += [f"**{l}** ({len(rs)}): " + ", ".join(f"[L{r['line']}]({r['link']})" for r in rs), ""]
+        rs = sorted(by[l], key=lambda r: int(r["line"]))
+        out += [f"**{l}** ({len(rs)}, `{prefix}{l}.ts`): " + ", ".join(r["line"] for r in rs), ""]
     return out + ["</details>"]
 
 
@@ -66,23 +66,25 @@ def keepassxc():
         "### Have you searched for an existing issue?", "",
         "- [x] Yes, I tried searching and reviewed the pinned issues", "",
         "### Brief Summary", "",
-        "I compiled each 2.8.0 `.ts` file with Qt's lrelease and looked the strings up through QTranslator, the way KeePassXC loads them. Two problems:", "",
-        f"1. **Khmer: {len(km)} plural messages always show in English.** Qt's plural rules (`numerus.cpp` in qttools) give Khmer two forms, like English. "
-        "Transifex follows CLDR, which gives Khmer one, so `keepassxc_km.ts` has a single `<numerusform>` per message and Qt ignores the translation at every count. "
-        "The Khmer team can't fix this on Transifex, which only offers one form. Khmer doesn't change words for number, so copying the one form into a second when the files are pulled would fix all of them.",
-        f"2. **{len(rest)} strings in {len(rest_by)} languages have placeholders Qt can't fill** ({top}, …). Users see `1%`, `% 1`, `$1` or `٪n` instead of the file name or number. These need fixing on Transifex by each language team.", "",
+        f"Two problems in the 2.8.0 translations, both still on `develop`:", "",
+        f"1. **Khmer: {len(km)} translated plural messages show in English.** Qt's plural rules (`numerus.cpp` in qttools) give Khmer two forms, like English. "
+        "Transifex follows CLDR, which gives Khmer one, so `keepassxc_km.ts` has one `<numerusform>` per message and Qt ignores the translation at every count. "
+        "The Khmer team can't fix this on Transifex, since it only offers one form. Khmer doesn't inflect for number, so copying the form into a second one when the files are pulled would fix them.",
+        f"2. **{len(rest)} strings in {len(rest_by)} languages show a placeholder as typed, or drop the value** ({top}, …). "
+        "Qt only fills `%` followed by a number (or `%n` in plurals), so `% 1`, `1%`, `$1` and the Arabic `٪n` stay on screen as typed. These need fixing on Transifex.", "",
         *table(picks), "",
+        "Every string listed is still used by the 2.8.0 code, and every language here is in the language list.", "",
         "### Steps to Reproduce", "",
         "1. Settings → General → Basic Settings → Language: Khmer, then restart KeePassXC.",
-        "2. Open a database, select an entry and press Delete.",
-        '3. The confirmation reads "Do you really want to move 1 entry(s) to the recycle bin?" in English, though `keepassxc_km.ts` has a Khmer translation for it. The TOTP dialog\'s "Expires in **n** second(s)" is English too.',
+        "2. Open a database, select two entries and press Delete.",
+        '3. The confirmation reads "Do you really want to move 2 entry(s) to the recycle bin?" in English, though `keepassxc_km.ts` translates it. The TOTP dialog\'s "Expires in **n** second(s)" is English too.',
         '4. With Language: Slovak, the same TOTP dialog reads "Uplynie v **% n** sekunda (s)" instead of the seconds left.', "",
         "### Expected Versus Actual Behavior", "",
-        "Expected: the translated text with the file name or number filled in. Actual: English (Khmer), or the placeholder shown as text (the other languages).", "",
+        "Expected: the translated text with the number or name filled in. Actual: English (Khmer), or the placeholder as typed (the other languages).", "",
         "### KeePassXC Debug Information", "",
-        "```text", f"KeePassXC 2.8.0. The same strings are unchanged on develop at {head}.", "Checked with Qt 6.12.1 lrelease and QTranslator.", "```", "",
+        "```text", f"KeePassXC 2.8.0; the strings are unchanged on develop at {head}.", "Checked by compiling the shipped .ts files with lrelease and looking them up with QTranslator (Qt 6.12.1).", "```", "",
         "### Operating System", "", "All (the strings are in the shipped translation files)", "",
-        *details(by, "2.8.0"), "",
+        *details(by, "2.8.0", "keepassxc_"), "",
         CREDIT,
     ]
     return "keepassxc", title, L
@@ -121,7 +123,7 @@ def qbittorrent():
         '3. The ETA column shows "% 1 นาที" instead of the minutes left (`misc.cpp`, `"%1m"`).',
         '4. With Language: Finnish and "torrent added" notifications on, adding a torrent shows `\"% 1\" lisättiin.` instead of its name.', "",
         "### Additional context", "",
-        *details(by, "release-5.3.1"), "",
+        *details(by, "release-5.3.1", "qbittorrent_"), "",
         CREDIT, "",
         "### Log(s) & preferences file(s)", "",
         "n/a (the strings are in the shipped translation files)",

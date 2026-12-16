@@ -4,10 +4,10 @@
 
 ### Brief Summary
 
-I compiled each 2.8.0 `.ts` file with Qt's lrelease and looked the strings up through QTranslator, the way KeePassXC loads them. Two problems:
+Two problems in the 2.8.0 translations, both still on `develop`:
 
-1. **Khmer: 41 plural messages always show in English.** Qt's plural rules (`numerus.cpp` in qttools) give Khmer two forms, like English. Transifex follows CLDR, which gives Khmer one, so `keepassxc_km.ts` has a single `<numerusform>` per message and Qt ignores the translation at every count. The Khmer team can't fix this on Transifex, which only offers one form. Khmer doesn't change words for number, so copying the one form into a second when the files are pulled would fix all of them.
-2. **61 strings in 19 languages have placeholders Qt can't fill** (ar 17, th 10, sl 5, fi 4, …). Users see `1%`, `% 1`, `$1` or `٪n` instead of the file name or number. These need fixing on Transifex by each language team.
+1. **Khmer: 41 translated plural messages show in English.** Qt's plural rules (`numerus.cpp` in qttools) give Khmer two forms, like English. Transifex follows CLDR, which gives Khmer one, so `keepassxc_km.ts` has one `<numerusform>` per message and Qt ignores the translation at every count. The Khmer team can't fix this on Transifex, since it only offers one form. Khmer doesn't inflect for number, so copying the form into a second one when the files are pulled would fix them.
+2. **61 strings in 19 languages show a placeholder as typed, or drop the value** (ar 17, th 10, sl 5, fi 4, …). Qt only fills `%` followed by a number (or `%n` in plurals), so `% 1`, `1%`, `$1` and the Arabic `٪n` stay on screen as typed. These need fixing on Transifex.
 
 | language | English | what is shown |
 |---|---|---|
@@ -16,67 +16,69 @@ I compiled each 2.8.0 `.ts` file with Qt's lrelease and looked the strings up th
 | th | Imported from %1 | นำเข้า จาก 1% |
 | fr | Failed to parse CSV file: %1 | Échec d’analyse du fichier CSV : $1 |
 
+Every string listed is still used by the 2.8.0 code, and every language here is in the language list.
+
 ### Steps to Reproduce
 
 1. Settings → General → Basic Settings → Language: Khmer, then restart KeePassXC.
-2. Open a database, select an entry and press Delete.
-3. The confirmation reads "Do you really want to move 1 entry(s) to the recycle bin?" in English, though `keepassxc_km.ts` has a Khmer translation for it. The TOTP dialog's "Expires in **n** second(s)" is English too.
+2. Open a database, select two entries and press Delete.
+3. The confirmation reads "Do you really want to move 2 entry(s) to the recycle bin?" in English, though `keepassxc_km.ts` translates it. The TOTP dialog's "Expires in **n** second(s)" is English too.
 4. With Language: Slovak, the same TOTP dialog reads "Uplynie v **% n** sekunda (s)" instead of the seconds left.
 
 ### Expected Versus Actual Behavior
 
-Expected: the translated text with the file name or number filled in. Actual: English (Khmer), or the placeholder shown as text (the other languages).
+Expected: the translated text with the number or name filled in. Actual: English (Khmer), or the placeholder as typed (the other languages).
 
 ### KeePassXC Debug Information
 
 ```text
-KeePassXC 2.8.0. The same strings are unchanged on develop at ba978178b.
-Checked with Qt 6.12.1 lrelease and QTranslator.
+KeePassXC 2.8.0; the strings are unchanged on develop at ba978178b.
+Checked by compiling the shipped .ts files with lrelease and looking them up with QTranslator (Qt 6.12.1).
 ```
 
 ### Operating System
 
 All (the strings are in the shipped translation files)
 
-<details><summary>All affected strings by language (links to the line in 2.8.0)</summary>
+<details><summary>All affected strings by language (line numbers in the translation files at 2.8.0)</summary>
 
-**km** (43): [L195](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L195), [L1064](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L1064), [L1576](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L1576), [L1604](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L1604), [L1609](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L1609), [L1986](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L1986), [L2004](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L2004), [L2227](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L2227), [L2509](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L2509), [L2777](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L2777), [L3140](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3140), [L3144](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3144), [L3148](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3148), [L3152](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3152), [L3947](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3947), [L3955](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3955), [L3959](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L3959), [L4170](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L4170), [L4208](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L4208), [L4666](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L4666), [L6109](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L6109), [L6121](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L6121), [L6149](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L6149), [L7746](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L7746), [L7896](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L7896), [L8755](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8755), [L8775](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8775), [L8839](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8839), [L8843](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8843), [L8847](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8847), [L8851](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8851), [L8855](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8855), [L8859](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8859), [L8951](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8951), [L8991](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8991), [L8996](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L8996), [L9005](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9005), [L9009](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9009), [L9607](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9607), [L9702](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9702), [L9805](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9805), [L9852](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L9852), [L10433](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_km.ts#L10433)
+**km** (43, `keepassxc_km.ts`): 195, 1064, 1576, 1604, 1609, 1986, 2004, 2227, 2509, 2777, 3140, 3144, 3148, 3152, 3947, 3955, 3959, 4170, 4208, 4666, 6109, 6121, 6149, 7746, 7896, 8755, 8775, 8839, 8843, 8847, 8851, 8855, 8859, 8951, 8991, 8996, 9005, 9009, 9607, 9702, 9805, 9852, 10433
 
-**ar** (17): [L1575](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L1575), [L1604](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L1604), [L1994](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L1994), [L2012](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L2012), [L2517](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L2517), [L2924](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L2924), [L2948](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L2948), [L2952](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L2952), [L3963](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L3963), [L4682](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L4682), [L7763](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L7763), [L7913](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L7913), [L8791](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L8791), [L8859](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L8859), [L8871](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L8871), [L8967](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L8967), [L10449](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ar.ts#L10449)
+**ar** (17, `keepassxc_ar.ts`): 1575, 1604, 1994, 2012, 2517, 2924, 2948, 2952, 3963, 4682, 7763, 7913, 8791, 8859, 8871, 8967, 10449
 
-**th** (10): [L804](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L804), [L812](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L812), [L3945](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L3945), [L4182](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L4182), [L5602](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L5602), [L10336](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L10336), [L10340](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L10340), [L10344](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L10344), [L10750](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L10750), [L10754](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_th.ts#L10754)
+**th** (10, `keepassxc_th.ts`): 804, 812, 3945, 4182, 5602, 10336, 10340, 10344, 10750, 10754
 
-**sl** (5): [L2252](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sl.ts#L2252), [L3472](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sl.ts#L3472), [L6611](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sl.ts#L6611), [L8387](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sl.ts#L8387), [L8457](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sl.ts#L8457)
+**sl** (5, `keepassxc_sl.ts`): 2252, 3472, 6611, 8387, 8457
 
-**fi** (4): [L2518](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fi.ts#L2518), [L2616](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fi.ts#L2616), [L4692](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fi.ts#L4692), [L8825](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fi.ts#L8825)
+**fi** (4, `keepassxc_fi.ts`): 2518, 2616, 4692, 8825
 
-**es** (3): [L1154](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_es.ts#L1154), [L1937](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_es.ts#L1937), [L8263](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_es.ts#L8263)
+**es** (3, `keepassxc_es.ts`): 1154, 1937, 8263
 
-**hu** (3): [L988](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_hu.ts#L988), [L2710](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_hu.ts#L2710), [L8034](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_hu.ts#L8034)
+**hu** (3, `keepassxc_hu.ts`): 988, 2710, 8034
 
-**lt** (3): [L4040](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_lt.ts#L4040), [L8856](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_lt.ts#L8856), [L10347](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_lt.ts#L10347)
+**lt** (3, `keepassxc_lt.ts`): 4040, 8856, 10347
 
-**my** (3): [L7779](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_my.ts#L7779), [L7803](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_my.ts#L7803), [L7811](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_my.ts#L7811)
+**my** (3, `keepassxc_my.ts`): 7779, 7803, 7811
 
-**sk** (2): [L7749](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sk.ts#L7749), [L10431](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_sk.ts#L10431)
+**sk** (2, `keepassxc_sk.ts`): 7749, 10431
 
-**fr** (1): [L1596](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fr.ts#L1596)
+**fr** (1, `keepassxc_fr.ts`): 1596
 
-**fr_CA** (1): [L1596](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_fr_CA.ts#L1596)
+**fr_CA** (1, `keepassxc_fr_CA.ts`): 1596
 
-**he** (1): [L3168](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_he.ts#L3168)
+**he** (1, `keepassxc_he.ts`): 3168
 
-**id** (1): [L6175](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_id.ts#L6175)
+**id** (1, `keepassxc_id.ts`): 6175
 
-**kab** (1): [L10397](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_kab.ts#L10397)
+**kab** (1, `keepassxc_kab.ts`): 10397
 
-**nb** (1): [L1819](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_nb.ts#L1819)
+**nb** (1, `keepassxc_nb.ts`): 1819
 
-**pt_PT** (1): [L8906](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_pt_PT.ts#L8906)
+**pt_PT** (1, `keepassxc_pt_PT.ts`): 8906
 
-**ru** (1): [L9490](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ru.ts#L9490)
+**ru** (1, `keepassxc_ru.ts`): 9490
 
-**tr** (1): [L9055](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_tr.ts#L9055)
+**tr** (1, `keepassxc_tr.ts`): 9055
 
 </details>
 

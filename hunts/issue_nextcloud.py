@@ -1,5 +1,10 @@
 """Builds the Nextcloud desktop issue (title and body in the project's bug
-form) from hunts/reports/nextcloud-desktop.csv."""
+form) from hunts/reports/nextcloud-desktop.csv.
+
+Filed as nextcloud/desktop#11715 and edited there after an independent
+audit; reports/nextcloud-desktop.issue.md is the text as filed. This script
+writes the original draft to nextcloud-desktop.draft.md so it never
+overwrites that record."""
 
 import csv
 import json
@@ -56,6 +61,5 @@ for l in locs:
     rs = sorted(by[l], key=lambda r: int(r["line"]))
     L += [f"**{l}** ({len(rs)}): " + ", ".join(f"[L{r['line']}]({r['link']})" for r in rs), ""]
 L += ["</details>", "", "Found while bug hunting translation files with lexicon, a tool I built."]
-(ROOT / "reports" / "nextcloud-desktop.issue.md").write_text("\n".join(L) + "\n")
-(ROOT / "reports" / "nextcloud-desktop.title.txt").write_text(title + "\n")
+(ROOT / "reports" / "nextcloud-desktop.draft.md").write_text("\n".join(L) + "\n")
 print(title, len("\n".join(L)), "chars")

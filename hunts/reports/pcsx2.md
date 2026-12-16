@@ -1,9 +1,9 @@
 <!-- draft for PCSX2/pcsx2, template: app_bug_report.yaml; fix path: Crowdin -->
-**Title:** 35 translations in v2.8.2 show placeholders Qt can't fill (16 languages)
+**Title:** 34 translations in v2.8.2 show placeholders Qt can't fill (15 languages)
 
 ### Describe the bug
 
-In the translation files shipped with v2.8.2, 35 translated strings in 16 languages don't show what the English shows: 16 have a placeholder the code never fills, so users see `%1` or `%n` as text; 10 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 8 also break rich-text tags; 1 are plural forms that leave out or mistype the count.
+In the translation files shipped with v2.8.2, 34 translated strings in 15 languages don't show what the English shows: 15 have a placeholder the code never fills, so users see `%1` or `%n` as text; 10 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 8 also break rich-text tags; 1 are plural forms that leave out or mistype the count.
 
 ### What users see
 
@@ -34,13 +34,12 @@ In the translation files shipped with v2.8.2, 35 translated strings in 16 langua
 | pt_PT | 1 | [L19646](https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_pt-PT.ts#L19646) |
 | ro_RO | 1 | [L2108](https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_ro-RO.ts#L2108) |
 | sr_SP | 1 | [L23668](https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_sr-SP.ts#L23668) |
-| sv_SE | 1 | [L25594](https://github.com/PCSX2/pcsx2/blob/fd9d310ccbb6b8b62c976da8886a3c8fd3a10ff3/pcsx2-qt/Translations/pcsx2-qt_sv-SE.ts#L25594) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 16 placeholder the code never fills; 10 placeholder missing or mistyped; 8 broken rich-text tags; 1 plural form without the count.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 15 placeholder the code never fills; 10 placeholder missing or mistyped; 8 broken rich-text tags; 1 plural form without the count.
 
 ### How I checked
 
-I compiled each shipped .ts file at v2.8.2 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 35 are still the same on `master` as of 6025d928.
+I compiled each shipped .ts file at v2.8.2 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 34 are still the same on `master` as of 6025d928.
 
 ### Fix
 
