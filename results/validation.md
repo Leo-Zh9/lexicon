@@ -30,7 +30,7 @@ What the real ones are:
 - 42 Khmer plural messages with one form where Qt's rule for Khmer has two. For any count other than one Qt has no form to show.
 - 29 plural forms without the count, mostly `٪n` in Arabic.
 - 11 extra placeholders shown literally, e.g. Russian "permanently delete %n entry(s)?" translated with `"%1"`.
-- 4 broken rich text: German drops `</strong>` so the rest of the dialog is bold; Brazilian Portuguese opens no `<b>`; Arabic moves the link text out of its `<a>`.
+- 4 broken rich text: Brazilian Portuguese closes a `<b>` it never opens, so "Erro:" loses its bold; Arabic moves the link text out of its `<a>`; Galician moves the bold to the wrong sentence; German leaves `</strong>` off at the very end, which Qt renders the same as the English (checked later by rendering both with `QTextDocument`, see `hunt.md`), so that one is real in the file but not visible.
 
 Firefox for iOS had no errors in any of the 12 locales, consistent with Mozilla's own checks in Pontoon.
 

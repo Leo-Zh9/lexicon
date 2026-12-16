@@ -18,7 +18,10 @@ import sys
 import tempfile
 from pathlib import Path
 
-from PySide6 import QtCore
+import os
+
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+from PySide6 import QtCore, QtGui  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 LRELEASE = Path(QtCore.__file__).parent / "lrelease"
@@ -26,7 +29,7 @@ MARK = re.compile(r"%L?([1-9][0-9]?)")
 COUNTS = [0, 1, 2, 3, 5, 11, 21, 101]
 VALUES = ["«A»", "«B»", "«C»", "«D»", "«E»", "«F»", "«G»", "«H»", "«I»"]
 
-app = QtCore.QCoreApplication([])
+app = QtGui.QGuiApplication([])
 _loaded: dict[str, QtCore.QTranslator] = {}
 _tmp = Path(tempfile.mkdtemp(prefix="lexicon-qm-"))
 
@@ -57,6 +60,49 @@ def arg_fill(text: str, n_args: int) -> str:
         low = min(nums)
         text = re.sub(rf"%L?{low}(?![0-9])", VALUES[i], text)
     return text
+
+
+def rich(text: str) -> dict:
+    """Lays rich text out the way a QLabel does and measures what shows:
+    the share of characters in bold, the linked texts, and any tags left
+    as visible text."""
+    doc = QtGui.QTextDocument()
+    doc.setHtml(text)
+    plain = doc.toPlainText()
+    bold = linked = 0
+    anchors = []
+    block = doc.begin()
+    while block.isValid():
+        it = block.begin()
+        while not it.atEnd():
+            frag = it.fragment()
+            fmt = frag.charFormat()
+            n = len(frag.text())
+            if fmt.fontWeight() >= QtGui.QFont.Weight.Bold:
+                bold += n
+            if fmt.isAnchor():
+                linked += n
+                anchors.append(fmt.anchorHref())
+            it += 1
+        block = block.next()
+    total = max(1, len(plain))
+    return {"bold": bold / total, "linked": linked / total, "anchors": anchors, "tags_as_text": "<" in plain and ">" in plain}
+
+
+def markup_problems(en: str, tr: str) -> list[str]:
+    a, b = rich(en), rich(tr)
+    out = []
+    if b["bold"] - a["bold"] > 0.25:
+        out.append(f"{round(b['bold'] * 100)}% of the text bold, {round(a['bold'] * 100)}% in English")
+    elif a["bold"] > 0 and b["bold"] == 0:
+        out.append("no bold text where the English has some")
+    if a["anchors"] and set(a["anchors"]) != set(b["anchors"]):
+        out.append("links differ from the English")
+    elif a["linked"] and b["linked"] < 0.3 * a["linked"]:
+        out.append("link text mostly gone")
+    if b["tags_as_text"] and not a["tags_as_text"]:
+        out.append("tags shown as text")
+    return out
 
 
 def render(context, source, comment, n):
@@ -90,6 +136,8 @@ def main(path):
                 problems.append(f"no count for n={n}")
             if tr == en and f["forms"] and tr not in f["forms"]:
                 problems.append("falls back to English")
+            if f["issue"]["rule"] == "markup_unbalanced":
+                problems += markup_problems(en, tr)
             shown.append({"n": n if n >= 0 else None, "english": en, "shown": tr, "problems": problems})
         f["qt"] = {"qt_version": QtCore.qVersion(), "renderings": shown,
                    "visible": any(s["problems"] for s in shown)}
