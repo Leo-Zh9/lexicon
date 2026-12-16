@@ -167,7 +167,9 @@
       table.innerHTML = '<thead><tr><th>Lang</th><th>Problem</th><th>English</th><th>What users see</th><th>Line</th></tr></thead><tbody></tbody>';
       const draw = () => {
         const q = search.value.trim().toLowerCase();
-        const rows = p.strings.filter(s => !q || s.locale.toLowerCase() === q || (s.english + s.shown).toLowerCase().includes(q));
+        // A language code filters by language; anything else searches the text.
+        const isLocale = p.strings.some(s => s.locale.toLowerCase() === q);
+        const rows = p.strings.filter(s => !q || (isLocale ? s.locale.toLowerCase() === q : (s.english + s.shown).toLowerCase().includes(q)));
         table.tBodies[0].replaceChildren(...rows.map(s => {
           const tr = el('tr');
           const link = el('a', 'mono', 'L' + s.line);
