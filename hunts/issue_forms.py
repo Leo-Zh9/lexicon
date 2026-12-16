@@ -197,9 +197,39 @@ def shotcut():
     return "shotcut", title, L
 
 
+def tiled():
+    rows, by = load("tiled")
+    head = RECHECK["tiled"]["head"][:9]
+    title = "Adding a second image layer hangs Tiled in Thai; Tamil undo texts show \"%N\""
+    picks = [example(rows, "ta", "Duplicate %n Object(s)"), example(rows, "th", "Image Layer %1"),
+             example(rows, "it", "Move %n Object(s) to Layer"), example(rows, "fi", "Unsupported map orientation")]
+    L = [
+        "### Describe the bug", "",
+        "With the interface in Thai, adding a second image layer freezes Tiled. `MapDocument::newLayerName` loops on `tr(\"Image Layer %1\").arg(++number)` until the name is unused, "
+        "but the Thai translation of \"Image Layer %1\" (`tiled_th.ts`, line 4786) has no `%1`. `arg()` then returns the same name every time and the loop never ends once one image layer exists. "
+        "stderr fills with `QString::arg: Argument missing` (about 4 million lines in 15 seconds) and the window stops responding.", "",
+        "A guard in the loop (stop when the candidate doesn't change, or fall back to the untranslated pattern) would keep a translation from hanging the app. The Thai string itself needs `%1` on Weblate.", "",
+        f"The same check found {len(rows)} translated strings in {len(by)} languages with a placeholder Qt can't fill. Most are Tamil plural messages that write `%N`; Qt only replaces lowercase `%n`, so users see \"%N\" in undo texts such as \"Duplicate %n Object(s)\".", "",
+        *table(picks), "",
+        "### Steps to reproduce", "",
+        "1. Edit → Preferences → Interface → Language: Thai, restart Tiled, open any map.",
+        "2. Layer → New → Image Layer. The layer is named \"เลเยอร์รูปภาพ\" with no number.",
+        "3. Layer → New → Image Layer again. Tiled stops responding.",
+        "4. With Language: Tamil, select two objects and duplicate them (Ctrl+D). The Edit menu's undo item reads \"செயல்தவிர் %N பொருள்களை நகல்\".", "",
+        "Screenshots: the frozen window in Thai and the Edit menu in Tamil (attached).", "",
+        "### Expected behavior", "",
+        "A second image layer is added (\"Image Layer 2\" in English), and undo texts show the number of objects.", "",
+        "### OS version", "", "Linux (Ubuntu 24.04); the loop and the translation files are the same on every platform", "",
+        "### Tiled version", "", f"1.12.2, official AppImage. The loop and the Thai string are unchanged on master at {head}.", "",
+        *details(by, "1.12.2", "tiled_"), "",
+        CREDIT,
+    ]
+    return "tiled", title, L
+
+
 FILED = {b["target"] for b in json.loads((ROOT.parent / "findings" / "bugs.json").read_text())}
 
-for target, title, L in (keepassxc(), qbittorrent(), mixxx(), shotcut()):
+for target, title, L in (keepassxc(), qbittorrent(), mixxx(), shotcut(), tiled()):
     body = "\n".join(L) + "\n"
     if target in FILED:
         # reports/<target>.issue.md holds the text as filed; never overwrite it.
