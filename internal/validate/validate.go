@@ -183,7 +183,8 @@ func percentNumbers(text string) map[string]string {
 
 // percentLiteral reports whether the source writes number as a percentage.
 func percentLiteral(source, number string) bool {
-	return regexp.MustCompile(`(^|[^%0-9])` + number + ` ?%`).MatchString(source)
+	// Also a range: "80/90%" is written "%80/90" in Turkish.
+	return regexp.MustCompile(`(^|[^%0-9])` + number + `( ?%|[/–-][0-9]+ ?%)`).MatchString(source)
 }
 
 func checkPlaceholders(style string, src []l10n.Placeholder, source, text string, form int, countOptional, numerus bool, add addFn) {

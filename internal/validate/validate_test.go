@@ -60,6 +60,7 @@ func TestValid(t *testing.T) {
 		{Format: l10n.FormatTS, Locale: "de", Source: "<empty URL>", Forms: []string{"<leere URL>"}},
 		{Format: l10n.FormatTS, Locale: "tr", Source: "More than 10% are reused.", Forms: []string{"%10 oranında fazlası."}},
 		{Format: l10n.FormatTS, Locale: "tr", Source: "Zoom 100%", Forms: []string{"%100 yakınlaştır"}},
+		{Format: l10n.FormatTS, Locale: "tr", Source: "80/90% Safe Areas", Forms: []string{"%80/90 güvenli bölge"}},
 		{Format: l10n.FormatTS, Locale: "de", Source: "", Forms: []string{" "}},
 		{Format: l10n.FormatTS, Locale: "fr", Source: "Unread message(s)", Numerus: true, Forms: []string{"%n message non lu", "%n messages non lus"}},
 		{Format: l10n.FormatTS, Locale: "uz@Latn", Source: "Open", Forms: []string{"Ochish"}},

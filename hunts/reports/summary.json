@@ -82,12 +82,12 @@
   "repo": "mltframework/shotcut",
   "ref": "v26.11.15",
   "platform": "Transifex",
-  "findings": 100,
-  "strings": 75,
-  "languages": 17,
+  "findings": 99,
+  "strings": 74,
+  "languages": 16,
   "kinds": {
    "placeholder_missing": 70,
-   "placeholder_extra": 5
+   "placeholder_extra": 4
   }
  },
  "freecad": {

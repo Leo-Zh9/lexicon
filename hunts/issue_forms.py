@@ -167,9 +167,39 @@ def mixxx():
     return "mixxx", title, L
 
 
+def shotcut():
+    rows, by = load("shotcut")
+    head = RECHECK["shotcut"]["head"][:9]
+    top = ", ".join(f"{l} {len(v)}" for l, v in sorted(by.items(), key=lambda kv: -len(kv[1]))[:5])
+    title = f"{len(rows)} translated strings in {len(by)} languages show \"% 1\" or \"1%\" instead of names and numbers"
+    picks = [example(rows, "he_IL", "Append playlist item"), example(rows, "fr", "Add marker: %1"),
+             example(rows, "ga", "Track: %1, Clip: %2"), example(rows, "zh_TW", "Tone: %1Hz")]
+    L = [
+        "**OS and Version (please complete the following information):**",
+        " - Operating System: Linux (Ubuntu 24.04); the strings are in the shipped translation files, so every platform is affected",
+        f" - Shotcut Version: 26.11.15, official AppImage (the strings are unchanged on master at {head})", "",
+        "**Describe the bug**", "",
+        f"{len(rows)} translated strings in {len(by)} languages ({top}, …) have a placeholder Qt can't fill, so users see `% 1`, `1%` or similar instead of the clip, marker or number. "
+        "Qt only fills `%` followed by a number, so these stay on screen as typed. Every string listed is still used by the 26.11.15 code, and every language here ships in the release.", "",
+        *table(picks), "",
+        "«A» stands for the value Shotcut fills in.", "",
+        "**Steps To Reproduce**",
+        "1. Settings → Language: Hebrew, restart Shotcut.",
+        "2. Open any media file and click \"+\" under the playlist to append it.",
+        "3. View → History: the entry reads \"הוסף פריט רשימת השמעה% 1\" (Append playlist item % 1).",
+        "4. With Language: French, append a clip to the timeline and add a marker: History reads \"Ajout du marqueur: 1%\" instead of the marker's name.", "",
+        "**Expected behavior**", "", "The item number or marker name in place of `% 1` and `1%`, as in English.", "",
+        "**Screenshots**", "", "History panel in Hebrew and in French (attached).", "",
+        "The translations come from Transifex, so they need fixing there.", "",
+        *details(by, "26.11.15", "shotcut_"), "",
+        CREDIT,
+    ]
+    return "shotcut", title, L
+
+
 FILED = {b["target"] for b in json.loads((ROOT.parent / "findings" / "bugs.json").read_text())}
 
-for target, title, L in (keepassxc(), qbittorrent(), mixxx()):
+for target, title, L in (keepassxc(), qbittorrent(), mixxx(), shotcut()):
     body = "\n".join(L) + "\n"
     if target in FILED:
         # reports/<target>.issue.md holds the text as filed; never overwrite it.

@@ -309,12 +309,12 @@
  "shotcut": {
   "by_rule": {
    "markup_unbalanced": 10,
-   "placeholder_extra": 10,
+   "placeholder_extra": 9,
    "placeholder_missing": 85,
    "plural_count_missing": 5
   },
   "commit": "a95318e778bb1552118c0e7087012b24cae7bddc",
-  "errors": 110,
+  "errors": 109,
   "files_rejected": {},
   "files_scanned": 42,
   "files_skipped_too_large": 0,

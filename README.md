@@ -36,7 +36,7 @@ I pointed the validator at the translation files 24 open-source Qt applications 
 | Mixxx | 2.5.6 | 104 | 26 |
 | MuseScore | v4.7.8 | 59 | 23 |
 | qBittorrent | release-5.3.1 | 73 | 25 |
-| Shotcut | v26.11.15 | 75 | 17 |
+| Shotcut | v26.11.15 | 74 | 16 |
 | Mumble | v1.5.939 | 68 | 13 |
 | PCSX2 | v2.8.2 | 34 | 15 |
 | Tiled | v1.12.2 | 43 | 8 |

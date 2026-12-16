@@ -1,9 +1,9 @@
 <!-- draft for mltframework/shotcut, template: bug_report.md; fix path: Transifex -->
-**Title:** 75 translations in v26.11.15 show placeholders Qt can't fill (17 languages)
+**Title:** 74 translations in v26.11.15 show placeholders Qt can't fill (16 languages)
 
 ### Describe the bug
 
-In the translation files shipped with v26.11.15, 75 translated strings in 17 languages don't show what the English shows: 70 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 5 have a placeholder the code never fills, so users see `%1` or `%n` as text.
+In the translation files shipped with v26.11.15, 74 translated strings in 16 languages don't show what the English shows: 70 have a placeholder written so Qt can't fill it (`% 1`, `1%`, `٪1`, `$1`) or left out, so users see that text or miss the value; 4 have a placeholder the code never fills, so users see `%1` or `%n` as text.
 
 ### What users see
 
@@ -33,15 +33,14 @@ In the translation files shipped with v26.11.15, 75 translated strings in 17 lan
 | eu | 1 | [L7289](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_eu.ts#L7289) |
 | it_IT | 1 | [L2760](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_it.ts#L2760) |
 | th | 1 | [L3530](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_th.ts#L3530) |
-| tr_TR | 1 | [L8243](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_tr.ts#L8243) |
 | zh-Hans | 1 | [L1390](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_zh-Hans.ts#L1390) |
 | zh_TW | 1 | [L12680](https://github.com/mltframework/shotcut/blob/a95318e778bb1552118c0e7087012b24cae7bddc/translations/shotcut_zh_TW.ts#L12680) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 70 placeholder missing or mistyped; 5 placeholder the code never fills.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 70 placeholder missing or mistyped; 4 placeholder the code never fills.
 
 ### How I checked
 
-I compiled each shipped .ts file at v26.11.15 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 75 are still the same on `master` as of 93296914.
+I compiled each shipped .ts file at v26.11.15 with Qt's lrelease (Qt 6.12) and looked every listed string up through QTranslator the way `tr()` does, then filled `arg()` values. Each one shows a raw marker, loses a value, or falls back to English. All 74 are still the same on `master` as of 93296914.
 
 ### Fix
 
