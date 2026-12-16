@@ -47,6 +47,11 @@ These projects fix translations on Transifex, Weblate or Crowdin rather than in 
 Every report I have filed from the hunt. Counts are strings that the released code still uses, that look wrong on screen, and that were unchanged on the default branch when filed. A daily job (`scripts/bugs.py`, [.github/workflows/bugs.yml](.github/workflows/bugs.yml)) refreshes the status from GitHub and from the projects' translation files.
 
 <!-- bugs:start -->
+| Project | Bug | Link | Filed | Status | Last activity |
+|---|---|---|---|---|---|
+| Nextcloud desktop client | 338 translations show "% 1" or "1%" instead of a file name, folder or number (Irish 212, Persian 33) | [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715) | 2026-12-15 | Awaiting response | none yet |
+| KeePassXC | 41 Khmer plural messages always show in English; 61 more strings show "1%", "% 1" or "٪n" instead of values | [keepassxreboot/keepassxc#14283](https://github.com/keepassxreboot/keepassxc/issues/14283) | 2026-12-15 | Awaiting response | none yet |
+| qBittorrent | 67 translations show "% 1" or "1%" instead of torrent names, paths and numbers; 6 have broken bold tags | [qbittorrent/qBittorrent#25564](https://github.com/qbittorrent/qBittorrent/issues/25564) | 2026-12-15 | Awaiting response | none yet |
 <!-- bugs:end -->
 
 GitHub doesn't show whether a maintainer has read an issue, so "Awaiting response" and "Maintainer replied" stand in for that. "Fixed upstream" counts cited strings whose translation on the default branch now keeps its placeholders, or that were removed. The reports are in [findings/bugs.json](findings/bugs.json).
