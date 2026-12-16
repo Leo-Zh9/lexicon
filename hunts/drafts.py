@@ -39,7 +39,7 @@ KIND = {
     "placeholder_missing": "placeholder missing or mistyped",
     "placeholder_extra": "placeholder the code never fills",
     "plural_count_missing": "plural form without the count",
-    "plural_forms": "too few plural forms",
+    "plural_forms": "too few plural forms, English shown",
     "markup_unbalanced": "broken rich-text tags",
     "empty_form": "empty form",
 }

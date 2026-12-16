@@ -39,7 +39,7 @@ In the translation files shipped with 2.8.0, 102 translated strings in 19 langua
 | ru | 1 | [L9490](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_ru.ts#L9490) |
 | tr | 1 | [L9055](https://github.com/keepassxreboot/keepassxc/blob/1c2f23ef5914c0f442a00533def1689857afb5a7/share/translations/keepassxc_tr.ts#L9055) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 45 placeholder missing or mistyped; 41 too few plural forms; 13 plural form without the count; 3 placeholder the code never fills.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 45 placeholder missing or mistyped; 41 too few plural forms, English shown; 13 plural form without the count; 3 placeholder the code never fills.
 
 ### How I checked
 

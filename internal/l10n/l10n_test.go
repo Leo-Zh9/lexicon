@@ -134,3 +134,20 @@ func TestPluralRules(t *testing.T) {
 		t.Error("French singular covers 0 and 1, so it needs %n")
 	}
 }
+
+func TestDiff(t *testing.T) {
+	a, _ := ParseTS(read(t, "ts/demo_en.ts"))
+	b, _ := ParseTS(read(t, "ts/demo_en_v2.ts"))
+	changes, removed := Diff(a, b)
+	got := map[string]int{}
+	sim := 0
+	for _, c := range changes {
+		got[c.Kind]++
+		if c.BySimilarity {
+			sim++
+		}
+	}
+	if got[ChangeUnchanged] != 3 || got[ChangeModified] != 2 || got[ChangeAdded] != 1 || len(removed) != 1 || sim != 1 {
+		t.Errorf("diff: %v removed=%d similar=%d", got, len(removed), sim)
+	}
+}

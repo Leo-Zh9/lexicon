@@ -56,7 +56,7 @@ In the translation files shipped with v35.0.6, 368 translated strings in 36 lang
 | th_TH | 1 | [L1202](https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_th.ts#L1202) |
 | zh_CN | 1 | [L1228](https://github.com/nextcloud/desktop/blob/24f5fe9fa587905ce19f46b54b1f6a61615c384c/translations/client_zh_CN.ts#L1228) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 324 placeholder missing or mistyped; 38 too few plural forms; 3 plural form without the count; 3 placeholder the code never fills.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 324 placeholder missing or mistyped; 38 too few plural forms, English shown; 3 plural form without the count; 3 placeholder the code never fills.
 
 ### How I checked
 

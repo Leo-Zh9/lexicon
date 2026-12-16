@@ -469,7 +469,7 @@ func linkSimilar(units []*l10n.Unit, kinds []string, prevRev []int64, removed []
 			if used[j] {
 				continue
 			}
-			if sc := similarity(u.Source, removed[j].source); sc > bestScore {
+			if sc := l10n.Similarity(u.Source, removed[j].source); sc > bestScore {
 				best, bestScore = j, sc
 			}
 		}
@@ -482,33 +482,6 @@ func linkSimilar(units []*l10n.Unit, kinds []string, prevRev []int64, removed []
 			rep.Removed--
 		}
 	}
-}
-
-// similarity is the Dice coefficient over character trigrams.
-func similarity(a, b string) float64 {
-	grams := func(s string) map[string]int {
-		r := []rune(" " + strings.ToLower(s) + " ")
-		m := map[string]int{}
-		for i := 0; i+3 <= len(r); i++ {
-			m[string(r[i:i+3])]++
-		}
-		return m
-	}
-	ga, gb := grams(a), grams(b)
-	inter, na, nb := 0, 0, 0
-	for k, v := range ga {
-		na += v
-		if w, ok := gb[k]; ok {
-			inter += min(v, w)
-		}
-	}
-	for _, v := range gb {
-		nb += v
-	}
-	if na+nb == 0 {
-		return 0
-	}
-	return 2 * float64(inter) / float64(na+nb)
 }
 
 type revKey struct {

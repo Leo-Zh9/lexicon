@@ -12,3 +12,6 @@ node_modules/
 release-report.json
 hunts/cache/
 hunts/confirm/.venv/
+site/lexicon.wasm
+site/wasm_exec.js
+.claude/

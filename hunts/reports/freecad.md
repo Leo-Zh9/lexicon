@@ -39,7 +39,7 @@ In the translation files shipped with 26.3, 243 translated strings in 19 languag
 | ru | 1 | [L5832](https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_ru.ts#L5832) |
 | zh-TW | 1 | [L6314](https://github.com/FreeCAD/FreeCAD/blob/bdfd04f951df2520c80ef7229a83e37b1d89d4a2/src/Gui/Language/FreeCAD_zh-TW.ts#L6314) |
 
-The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 241 placeholder missing or mistyped; 1 too few plural forms; 1 placeholder the code never fills.
+The attached CSV lists every string with its file, line, English text, translation and what Qt shows. 241 placeholder missing or mistyped; 1 too few plural forms, English shown; 1 placeholder the code never fills.
 
 ### How I checked
 

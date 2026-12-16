@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lexicon · check your translations</title>
+<meta name="description" content="Check Qt .ts and XLIFF translation files for broken placeholders, plural forms and markup, and diff two releases. Runs in your browser; files are not uploaded.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">lexicon</a>
+  <nav>
+    <a href="#check">Check</a>
+    <a href="#projects">Real projects</a>
+    <a href="https://github.com/Leo-Zh9/lexicon">Source</a>
+  </nav>
+</header>
+
+<main>
+  <section id="check" class="hero">
+    <h1>Check your translations</h1>
+    <p class="lead">Drop a Qt <code>.ts</code> or XLIFF 1.2 file to find placeholders Qt or iOS can't fill, missing plural forms and broken markup. Add the previous release of the same file to see which strings are new, changed or reusable.</p>
+    <p class="note">Files are read in this page and never uploaded. The checks are the same Go code as the lexicon server, compiled to WebAssembly.</p>
+
+    <div class="drops">
+      <label class="drop" id="drop-main">
+        <input type="file" id="file-main" accept=".ts,.xliff,.xlf,.xml">
+        <span class="drop-title">Translation file</span>
+        <span class="drop-hint" id="name-main">Choose or drop a .ts or .xliff file</span>
+      </label>
+      <label class="drop optional" id="drop-old">
+        <input type="file" id="file-old" accept=".ts,.xliff,.xlf,.xml">
+        <span class="drop-title">Previous release <em>(optional)</em></span>
+        <span class="drop-hint" id="name-old">Same file from the release before</span>
+      </label>
+    </div>
+    <p class="samples">No file at hand? <button type="button" class="link" id="sample">Try the sample pair</button> (a made-up app, two releases, with a few defects planted).</p>
+    <p id="status" class="status" role="status">Loading the checker…</p>
+  </section>
+
+  <section id="report" hidden>
+    <h2>Report <span id="report-name" class="muted"></span></h2>
+    <div class="cards" id="summary"></div>
+    <div id="diff" hidden>
+      <h3>Changes since the previous release</h3>
+      <div class="cards" id="diff-cards"></div>
+      <p class="muted small" id="diff-note"></p>
+      <details><summary>Changed strings</summary><div class="table-wrap"><table id="diff-table"><thead><tr><th>Line</th><th>Change</th><th>Context</th><th>Source</th></tr></thead><tbody></tbody></table></div></details>
+    </div>
+    <h3>Issues</h3>
+    <div class="filters" id="sev-filter">
+      <button type="button" data-sev="error" class="on">Errors</button>
+      <button type="button" data-sev="review" class="on">Review</button>
+      <button type="button" data-sev="warning">Warnings</button>
+    </div>
+    <p class="muted small" id="issues-empty" hidden>No issues of the selected kinds.</p>
+    <div class="table-wrap"><table id="issues"><thead><tr><th>Line</th><th>Rule</th><th>Source</th><th>Translation</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="projects">
+    <h2>Real projects</h2>
+    <p class="lead" id="projects-lead">Loading…</p>
+    <div id="project-list"></div>
+  </section>
+
+  <section class="about">
+    <h2>What it checks</h2>
+    <ul>
+      <li><strong>Placeholders.</strong> Qt <code>%1</code>, <code>%L1</code>, <code>%n</code> and printf <code>%@</code>, <code>%1$d</code>: missing, extra, wrong type, and lookalikes Qt never fills (<code>% 1</code>, <code>1%</code>, <code>٪1</code>, <code>$1</code>). Reordering positional placeholders is fine.</li>
+      <li><strong>Plurals.</strong> The number of forms Qt uses for the language, and a count in every form that covers more than one number.</li>
+      <li><strong>Markup.</strong> Rich-text tags in Qt strings, XLIFF inline elements and well-formed XML.</li>
+      <li><strong>Release diff.</strong> Strings are matched by key; a Qt message whose text changed is matched to the old one by similarity in the same context.</li>
+    </ul>
+    <p class="muted small">It checks structure, not meaning. Errors would show users broken text; review items need a person to decide.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>lexicon by Leo Zhang</span>
+  <a href="https://github.com/Leo-Zh9/lexicon">GitHub</a>
+</footer>
+
+<script src="wasm_exec.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
