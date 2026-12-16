@@ -60,6 +60,18 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 - Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; build #3 passed every stage on commit `91776df` (log in `results/ci/jenkins-build-3.log`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Later commits were checked with the same tests run locally; a second Jenkins run on the final commit could not start because the shared Docker VM was out of disk. Reproduce: [docs/ci.md](ci.md).
 
+## 8. Bug hunt over shipped translations
+
+- **Capability:** the validator run over the `.ts` files open-source Qt applications ship in a release, each finding confirmed with Qt's own `lrelease` and `QTranslator`, rechecked on the default branch, and turned into one draft report per project for its translation platform.
+- **Files:** `hunts/` (`fetch.py`, `confirm/confirm.py`, `recheck.py`, `drafts.py`), `cmd/lexicon/hunt.go`, line tracking in `internal/l10n`.
+- **Result:** 10 projects, 600 files, 1,065,231 finished translations; 1,550 validator errors, 1,465 shown by Qt as visible to users, 1,424 still on the default branch, 1,018 distinct strings reported after excluding empty sources and harmless cases. Random sample of 60: 59 real. Four false-positive classes found during the hunt were fixed with tests before counting.
+- **Limitations:** rich-text findings (70) were not confirmed and are not reported; QGIS was left out for disk; nothing has been filed, so maintainers have not confirmed any of it.
+- **Reproduce:** `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `drafts.py` as in `hunts/README.md`.
+
+## 9. In-browser checker
+
+- `cmd/wasm` compiles the same validator and a release diff (`internal/l10n/diff.go`) to WebAssembly; `site/` is a static page that checks a dropped file or diffs two releases without uploading anything, plus a gallery of the hunt with links to each line. Tested in Chrome at desktop and phone widths. Deployed by `.github/workflows/site.yml` once Pages is enabled.
+
 ## Not done
 
 - Experiment C (translation quality by prompt mode) has a harness, a frozen sample and a mock dry run, but no model run: it needs a paid API budget. No claim about translation quality is made anywhere in this repository.

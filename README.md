@@ -1,10 +1,31 @@
 # lexicon
 
+**[Check your translations in the browser](https://leo-zh9.github.io/lexicon/)**: drop a Qt `.ts` or XLIFF file, or two releases of it. Nothing is uploaded.
+
 Localization registry for software that ships translated UI release after release. It imports Qt Linguist TS and XLIFF 1.2 files into versioned source strings, asks for translation only where a string's source actually changed, drafts candidates with an LLM and approved translation memory, and blocks any export that would ship a missing, stale or structurally broken translation.
 
 Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and model calls, PostgreSQL + pgvector as a derived translation memory, a jQuery/DataTables review UI, Docker Compose, and a Jenkins pipeline.
 
 ![Review of a modified string](docs/screenshots/review-modified.png)
+
+## What it found in shipped translations
+
+I pointed the validator at the translation files ten open-source Qt applications ship in a release: 600 files, 1,065,231 finished translations. Every finding was then compiled with Qt's own `lrelease` and looked up through `QTranslator` the way the app does. 1,018 translated strings in those releases show users a raw placeholder (`% 1`, `1%`, `٪1`, `$1`, `%n`), lose a value, or fall back to English, and were still the same on each project's default branch. In a random sample of 60, 59 were real. Details and every false positive found on the way: [results/hunt.md](results/hunt.md).
+
+| project | release | strings | languages |
+|---|---|---|---|
+| Nextcloud desktop | v35.0.6 | 368 | 36 |
+| FreeCAD | 26.3 | 243 | 19 |
+| KeePassXC | 2.8.0 | 102 | 19 |
+| Shotcut | v26.11.15 | 75 | 17 |
+| qBittorrent | release-5.3.1 | 67 | 24 |
+| MuseScore | v4.7.8 | 66 | 25 |
+| Mumble | v1.5.939 | 64 | 13 |
+| Flameshot | v15.0.0 | 25 | 6 |
+| qTox | v1.17.6 | 7 | 4 |
+| LXQt panel | 2.5.1 | 1 | 1 |
+
+These projects fix translations on Transifex, Weblate or Crowdin rather than in pull requests; one draft report per project is in [hunts/reports](hunts/reports). None is filed yet.
 
 ## What it measured on real releases
 
@@ -80,4 +101,6 @@ datasets/          acquisition script and manifests
 benchmarks/        experiments A–F
 results/           outputs and summaries
 ci/, Jenkinsfile   local Jenkins and pipeline
+cmd/wasm, site/    the in-browser checker and the public page
+hunts/             the bug hunt over shipped translations
 ```
