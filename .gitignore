@@ -15,5 +15,3 @@ hunts/confirm/.venv/
 site/lexicon.wasm
 site/wasm_exec.js
 hunts/reports/*.draft.md
-hunts/evidence/nextcloud/test-account.txt
-hunts/evidence/nextcloud/sign-in-link.txt

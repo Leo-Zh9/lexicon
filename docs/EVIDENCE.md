@@ -97,7 +97,7 @@ Filed reports and their status, refreshed daily by `scripts/bugs.py`:
 | | |
 |---|---|
 | Limitations | 42 rich-text findings render close to the English and are not reported; no maintainer had confirmed any report when they were filed; the table above tracks their answers. `live.py` relies on lupdate plus a text search: a message whose text survives elsewhere in the code counts as live, so those matches are read by hand before filing. |
-| Live runs | Before a report goes out, its examples are reproduced in the released app on a virtual display (`ops/live/`), with window screenshots and steps in `hunts/evidence/`. Done for KeePassXC 2.8.0, qBittorrent 5.3.1 and Mixxx 2.5.6; Nextcloud 35.0.6 needs a signed-in client and has not been run live yet. |
+| Live runs | Before a report goes out, its examples are reproduced in the released app on a virtual display (`ops/live/`), with window screenshots and steps in `hunts/evidence/`. Done for KeePassXC 2.8.0, qBittorrent 5.3.1, Mixxx 2.5.6, Shotcut 26.11.15, Tiled 1.12.2 and Flameshot 15.0.0. Nextcloud 35.0.6 is not reproduced live and is on hold: its strings need a signed-in, syncing client (`hunts/evidence/nextcloud/STEPS.md`). |
 | Reproduce | `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `live.py`, `drafts.py` as in `hunts/README.md`. |
 
 ## 9. Translation check for other projects' CI
