@@ -111,7 +111,11 @@ func Check(in Input) []Issue {
 	srcTags := sourceMarkup(in)
 	for i, f := range in.Forms {
 		if strings.TrimSpace(f) == "" {
-			add(RuleEmptyForm, Error, i, "form %d is empty", i)
+			// An empty source (a placeholder message some tools emit) may
+			// have an empty translation.
+			if strings.TrimSpace(in.Source) != "" {
+				add(RuleEmptyForm, Error, i, "form %d is empty", i)
+			}
 			continue
 		}
 		countOptional := in.Numerus && i < len(rule.CountOptional) && rule.CountOptional[i]
@@ -162,8 +166,24 @@ type addFn func(rule string, sev Severity, form int, format string, args ...any)
 // the percent (right-to-left typing), or a dollar sign.
 var lookalike = regexp.MustCompile(`[٪﹪％]L?[0-9]+|[0-9]+[%٪]|\$[0-9]+|% [0-9]+`)
 
-func percentLiteral(source string, n int) bool {
-	return regexp.MustCompile(fmt.Sprintf(`(^|[^%%0-9])%d ?%%`, n)).MatchString(source)
+var percentNumber = regexp.MustCompile(`%(L?[0-9]+)`)
+
+// percentNumbers maps each Qt-looking token in text ("%10") to the whole
+// number written after the sign ("100" in "%100").
+func percentNumbers(text string) map[string]string {
+	out := map[string]string{}
+	for _, m := range percentNumber.FindAllStringSubmatch(text, -1) {
+		num := strings.TrimPrefix(m[1], "L")
+		for _, p := range l10n.Placeholders(l10n.PlaceholdersQt, m[0]) {
+			out[p.Token] = num
+		}
+	}
+	return out
+}
+
+// percentLiteral reports whether the source writes number as a percentage.
+func percentLiteral(source, number string) bool {
+	return regexp.MustCompile(`(^|[^%0-9])` + number + ` ?%`).MatchString(source)
 }
 
 func checkPlaceholders(style string, src []l10n.Placeholder, source, text string, form int, countOptional, numerus bool, add addFn) {
@@ -176,8 +196,9 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 		srcArgs[p.Arg] = true
 	}
 	kept := dst[:0:0]
+	literal := percentNumbers(text)
 	for _, p := range dst {
-		if style == l10n.PlaceholdersQt && p.Conv == "" && !srcArgs[p.Arg] && percentLiteral(source, p.Arg) {
+		if style == l10n.PlaceholdersQt && p.Conv == "" && !srcArgs[p.Arg] && literal[p.Token] != "" && percentLiteral(source, literal[p.Token]) {
 			continue
 		}
 		kept = append(kept, p)
@@ -238,6 +259,11 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 	extra := []string{}
 	for k := range dm {
 		if _, ok := sm[k]; !ok {
+			// Qt fills %n in any plural message, so showing the count where
+			// the English does not is a choice, not a defect.
+			if k == "%n" && numerus {
+				continue
+			}
 			extra = append(extra, display(dst, k))
 		}
 	}

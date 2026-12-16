@@ -77,6 +77,10 @@ def main(path):
             QtCore.QCoreApplication.installTranslator(_loaded[f"{f['target']}/{f['path']}"])
             problems = []
             leftover = re.findall(r"%L?[0-9]+|٪\s?[0-9n]|[0-9]\s?[%٪]|\$[0-9]|%\s[0-9n]|%n", tr)
+            # Percentages the English text also shows ("100%" as "%100") are
+            # text, not markers.
+            pct = set(re.findall(r"([0-9]+)\s?%", en))
+            leftover = [x for x in leftover if not (re.sub(r"[^0-9]", "", x) in pct and re.sub(r"[^0-9]", "", x))]
             if leftover:
                 problems.append("shows " + ", ".join(sorted(set(leftover))))
             for v in VALUES[:n_args]:

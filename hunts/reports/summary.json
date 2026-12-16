@@ -1,0 +1,117 @@
+{
+ "keepassxc": {
+  "repo": "keepassxreboot/keepassxc",
+  "ref": "2.8.0",
+  "platform": "Transifex",
+  "findings": 158,
+  "strings": 102,
+  "languages": 19,
+  "kinds": {
+   "plural_count_missing": 13,
+   "placeholder_missing": 45,
+   "placeholder_extra": 3,
+   "plural_forms": 41
+  }
+ },
+ "qbittorrent": {
+  "repo": "qbittorrent/qBittorrent",
+  "ref": "release-5.3.1",
+  "platform": "Transifex",
+  "findings": 80,
+  "strings": 67,
+  "languages": 24,
+  "kinds": {
+   "placeholder_missing": 66,
+   "placeholder_extra": 1
+  }
+ },
+ "nextcloud-desktop": {
+  "repo": "nextcloud/desktop",
+  "ref": "v35.0.6",
+  "platform": "Transifex",
+  "findings": 538,
+  "strings": 368,
+  "languages": 36,
+  "kinds": {
+   "plural_count_missing": 3,
+   "placeholder_missing": 324,
+   "plural_forms": 38,
+   "placeholder_extra": 3
+  }
+ },
+ "musescore": {
+  "repo": "musescore/MuseScore",
+  "ref": "v4.7.8",
+  "platform": "Transifex",
+  "findings": 111,
+  "strings": 66,
+  "languages": 25,
+  "kinds": {
+   "placeholder_missing": 35,
+   "placeholder_extra": 16,
+   "plural_count_missing": 15
+  }
+ },
+ "mumble": {
+  "repo": "mumble-voip/mumble",
+  "ref": "v1.5.939",
+  "platform": "Hosted Weblate",
+  "findings": 79,
+  "strings": 64,
+  "languages": 13,
+  "kinds": {
+   "placeholder_missing": 56,
+   "placeholder_extra": 7,
+   "markup_unbalanced": 1
+  }
+ },
+ "flameshot": {
+  "repo": "flameshot-org/flameshot",
+  "ref": "v15.0.0",
+  "platform": "Hosted Weblate",
+  "findings": 34,
+  "strings": 25,
+  "languages": 6,
+  "kinds": {
+   "placeholder_missing": 25
+  }
+ },
+ "shotcut": {
+  "repo": "mltframework/shotcut",
+  "ref": "v26.11.15",
+  "platform": "Transifex",
+  "findings": 100,
+  "strings": 75,
+  "languages": 17,
+  "kinds": {
+   "placeholder_missing": 70,
+   "placeholder_extra": 5
+  }
+ },
+ "freecad": {
+  "repo": "FreeCAD/FreeCAD",
+  "ref": "26.3",
+  "platform": "Crowdin",
+  "findings": 289,
+  "strings": 243,
+  "languages": 19,
+  "kinds": {
+   "placeholder_missing": 241,
+   "plural_forms": 1,
+   "placeholder_extra": 1
+  }
+ },
+ "qtox": {
+  "repo": "qTox/qTox",
+  "ref": "v1.17.6",
+  "platform": "Weblate",
+  "findings": 11,
+  "strings": 7,
+  "languages": 4,
+  "kinds": {
+   "placeholder_missing": 5,
+   "placeholder_extra": 1,
+   "empty_form": 1
+  }
+ }
+}
