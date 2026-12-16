@@ -1,0 +1,64 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  go:
+    runs-on: ubuntu-24.04
+    services:
+      mysql:
+        image: mysql:8.4.13
+        env:
+          MYSQL_ROOT_PASSWORD: lexicon-root
+          MYSQL_DATABASE: lexicon
+        ports: ['3306:3306']
+        options: --health-cmd "mysqladmin ping -h 127.0.0.1 -uroot -plexicon-root" --health-interval 3s --health-retries 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.4'
+      - run: go vet ./...
+      - run: go test ./...
+      - name: Integration tests
+        run: go test -tags integration -count=1 ./...
+        env:
+          LEXICON_TEST_MYSQL: 'root:lexicon-root@tcp(127.0.0.1:3306)/'
+      - name: Fixtures round-trip and invalid files are rejected
+        run: |
+          go build -o bin/ ./cmd/...
+          ./bin/lexicon roundtrip fixtures/ts/*.ts fixtures/xliff/*.xliff
+          for f in fixtures/invalid/*; do if ./bin/lexicon roundtrip "$f"; then echo "accepted $f"; exit 1; fi; done
+      - name: Checker builds for the browser
+        run: GOOS=js GOARCH=wasm go build -o /tmp/lexicon.wasm ./cmd/wasm
+
+  worker:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv sync --frozen --python 3.12
+        working-directory: worker
+      - run: uv run pytest -q tests
+        working-directory: worker
+
+  action:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Clean files pass
+        uses: ./
+        with:
+          paths: fixtures/ts/demo_de.ts fixtures/xliff
+      - name: Planted defects fail
+        id: planted
+        continue-on-error: true
+        uses: ./
+        with:
+          paths: site/samples/sample_de_1.1.ts
+      - name: Expect the planted defects to fail the check
+        if: steps.planted.outcome != 'failure'
+        run: exit 1

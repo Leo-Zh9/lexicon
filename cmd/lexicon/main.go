@@ -8,7 +8,9 @@ import (
 	"flag"
 	"fmt"
 	"os"
+	"path/filepath"
 	"sort"
+	"strings"
 
 	"github.com/Leo-Zh9/lexicon/internal/l10n"
 	"github.com/Leo-Zh9/lexicon/internal/validate"
@@ -44,7 +46,8 @@ func main() {
 func usage() {
 	fmt.Fprintln(os.Stderr, `usage:
   lexicon roundtrip FILE...         parse, write, compare structure and bytes
-  lexicon validate [-json] FILE...  check translations in files
+  lexicon validate [-json|-github] [-fail-on error|review|none] FILE|DIR...
+                                    check translations in files
   lexicon load [flags]              import dataset releases through the API
   lexicon check < lines.jsonl       validate JSON lines {format, locale, source, numerus, forms}
   lexicon plural LOCALE             Qt plural form names for a locale
@@ -86,38 +89,64 @@ func roundtrip(args []string) int {
 func validateFiles(args []string) int {
 	fs := flag.NewFlagSet("validate", flag.ExitOnError)
 	asJSON := fs.Bool("json", false, "print issues as JSON lines")
+	github := fs.Bool("github", false, "print GitHub Actions annotations (errors, and review items as warnings)")
+	failOn := fs.String("fail-on", "error", "exit 1 on: error, review, or none (report only)")
+	style := fs.String("placeholders", "", "qt or printf (default: from the file format)")
 	fs.Parse(args)
-	exit := 0
-	for _, p := range fs.Args() {
+	paths, err := expand(fs.Args())
+	if err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		return 2
+	}
+	failed := false
+	total := map[validate.Severity]int{}
+	for _, p := range paths {
 		data, err := os.ReadFile(p)
 		if err != nil {
 			fmt.Fprintln(os.Stderr, err)
-			return 1
+			return 2
 		}
 		doc, err := l10n.Parse(data)
 		if err != nil {
-			fmt.Printf("%s: %v\n", p, err)
-			exit = 1
+			if *github {
+				fmt.Printf("::error file=%s,title=lexicon::%s\n", p, ghEscape(err.Error()))
+			} else {
+				fmt.Printf("%s: %v\n", p, err)
+			}
+			failed = true
 			continue
+		}
+		st := *style
+		if st == "" {
+			st = l10n.DefaultPlaceholderStyle(doc.Format)
 		}
 		counts := map[string]int{}
 		for _, u := range doc.Units {
-			if u.Obsolete() || !u.HasTranslation || u.State == "unfinished" || allEmpty(u.Forms) {
+			if !finished(&u) {
 				continue
 			}
-			issues := validate.Check(validate.Input{Format: doc.Format, Locale: doc.Language, Source: u.Source, Numerus: u.Numerus, Forms: u.Forms})
+			issues := validate.Check(validate.Input{Format: doc.Format, Placeholders: st, Locale: doc.Language, Source: u.Source, Numerus: u.Numerus, Forms: u.Forms})
 			for _, is := range issues {
 				counts[string(is.Severity)+" "+is.Rule]++
-				if *asJSON {
+				total[is.Severity]++
+				switch {
+				case *asJSON:
 					b, _ := json.Marshal(map[string]any{"file": p, "line": u.Line, "context": u.Context, "id": u.ID, "source": u.Source, "comment": u.Comment, "numerus": u.Numerus, "forms": u.Forms, "issue": is})
 					fmt.Println(string(b))
+				case *github && is.Severity != validate.Warning:
+					kind := "error"
+					if is.Severity == validate.Review {
+						kind = "warning"
+					}
+					fmt.Printf("::%s file=%s,line=%d,title=%s::%s\n", kind, p, u.Line, "lexicon "+is.Rule,
+						ghEscape(fmt.Sprintf("%s (%s: %q → %q)", is.Message, u.Context, short(u.Source), short(strings.Join(u.Forms, " | ")))))
 				}
-				if is.Severity == validate.Error {
-					exit = 1
+				if is.Severity == validate.Error && *failOn != "none" || is.Severity == validate.Review && *failOn == "review" {
+					failed = true
 				}
 			}
 		}
-		if !*asJSON {
+		if !*asJSON && !*github {
 			keys := make([]string, 0, len(counts))
 			for k := range counts {
 				keys = append(keys, k)
@@ -130,7 +159,63 @@ func validateFiles(args []string) int {
 			fmt.Printf("%s: %d units%s\n", p, len(doc.Units), b.String())
 		}
 	}
-	return exit
+	if *github {
+		fmt.Printf("lexicon: %d files, %d errors, %d to review, %d warnings\n", len(paths), total[validate.Error], total[validate.Review], total[validate.Warning])
+	}
+	if failed {
+		return 1
+	}
+	return 0
+}
+
+// expand turns directory arguments into the .ts and .xliff files below them.
+func expand(args []string) ([]string, error) {
+	var out []string
+	for _, a := range args {
+		st, err := os.Stat(a)
+		if err != nil {
+			return nil, err
+		}
+		if !st.IsDir() {
+			out = append(out, a)
+			continue
+		}
+		err = filepath.WalkDir(a, func(p string, d os.DirEntry, err error) error {
+			if err != nil {
+				return err
+			}
+			if !d.IsDir() && (strings.HasSuffix(p, ".ts") || strings.HasSuffix(p, ".xliff") || strings.HasSuffix(p, ".xlf")) {
+				out = append(out, p)
+			}
+			return nil
+		})
+		if err != nil {
+			return nil, err
+		}
+	}
+	return out, nil
+}
+
+// finished reports a translation that ships: not obsolete, not marked
+// unfinished or needing work, and not empty.
+func finished(u *l10n.Unit) bool {
+	if u.Obsolete() || !u.HasTranslation || u.State == "unfinished" || u.State == "new" || strings.HasPrefix(u.State, "needs-") {
+		return false
+	}
+	return !allEmpty(u.Forms)
+}
+
+// ghEscape escapes a workflow command message.
+func ghEscape(s string) string {
+	return strings.NewReplacer("%", "%25", "\r", "%0D", "\n", "%0A").Replace(s)
+}
+
+func short(s string) string {
+	r := []rune(strings.ReplaceAll(s, "\n", " "))
+	if len(r) > 80 {
+		return string(r[:80]) + "…"
+	}
+	return s
 }
 
 func allEmpty(forms []string) bool {
