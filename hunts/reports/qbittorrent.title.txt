@@ -1,0 +1,1 @@
+67 translated strings in 24 languages show "% 1" or "1%" instead of names and numbers

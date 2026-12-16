@@ -1,0 +1,1 @@
+Khmer plural messages always show in English, and 61 translated strings show "1%", "% 1" or "٪n" instead of values
