@@ -15,7 +15,7 @@ Every report I have filed from the hunt. Counts are strings that the released co
 <!-- bugs:start -->
 | Project | Bug | Link | Filed | Status | Last activity |
 |---|---|---|---|---|---|
-| Nextcloud desktop client | 338 translations show "% 1" or "1%" instead of a file name, folder or number (Irish 212, Persian 33) | [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715) | 2026-12-15 | Closed by me | none yet |
+| Nextcloud desktop client | 338 translations show "% 1" or "1%" instead of a file name, folder or number (Irish 212, Persian 33) | [nextcloud/desktop#11715](https://github.com/nextcloud/desktop/issues/11715) | 2026-12-15 | Closed by me (1 of 338 strings fixed upstream) | none yet |
 | KeePassXC | 41 Khmer plural messages always show in English; 61 more strings show "1%", "% 1" or "٪n" instead of values | [keepassxreboot/keepassxc#14283](https://github.com/keepassxreboot/keepassxc/issues/14283) | 2026-12-15 | Closed, not planned | 2026-12-16 |
 | qBittorrent | 67 translations show "% 1" or "1%" instead of torrent names, paths and numbers; 6 have broken bold tags | [qbittorrent/qBittorrent#25564](https://github.com/qbittorrent/qBittorrent/issues/25564) | 2026-12-15 | Closed by me | 2026-12-16 |
 <!-- bugs:end -->
