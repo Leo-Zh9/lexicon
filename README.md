@@ -1,8 +1,8 @@
-# lexicon
+# Translation Quality Auditor
 
 Check your translations in the browser at [leo-zh9.github.io/lexicon](https://leo-zh9.github.io/lexicon/): drop a Qt `.ts` or XLIFF file, or two releases of it. Nothing is uploaded.
 
-Localization registry for software that ships translated UI release after release. It imports Qt Linguist TS and XLIFF 1.2 files into versioned source strings, asks for translation only where a string's source actually changed, drafts candidates with an LLM and approved translation memory, and blocks any export that would ship a missing, stale or structurally broken translation.
+Lexicon is a localization registry for software that ships translated UI release after release. It imports Qt Linguist TS and XLIFF 1.2 files into versioned source strings, asks for translation only where a string's source actually changed, drafts candidates with an LLM and approved translation memory, and blocks any export that would ship a missing, stale or structurally broken translation.
 
 Go/Gin API over MySQL (authoritative state), a Python worker for retrieval and model calls, PostgreSQL + pgvector as a derived translation memory, a jQuery/DataTables review UI, Docker Compose, and a Jenkins pipeline.
 
