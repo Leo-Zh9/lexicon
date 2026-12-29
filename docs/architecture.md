@@ -68,9 +68,9 @@ I measured exact search only. The largest per-locale memory in the evaluation is
 
 `internal/validate`, independent of the model, run on every stored translation and again at export:
 
-- errors (block approval and export): missing, extra or retyped placeholders (Qt `%1 %L1 %n`, printf `%@ %1$d`), lookalikes such as `٪1` or `1%`, empty forms, too few plural forms for the locale's Qt rule, malformed XLIFF inline markup or changed inline ids, unbalanced rich text, invalid locale;
+- errors (block approval and export): missing, extra or retyped placeholders (Qt `%1 %L1 %n`, printf `%@ %1$d`), lookalikes such as `٪1` or `1%`, an unescaped `%` that printf reads as a specifier (`100% fertig` for `100%% done`), a plural form without `%n` where the form covers more than one number, empty forms, too few plural forms for the locale's Qt rule, malformed XLIFF inline markup or changed inline ids, unbalanced rich text, invalid locale;
 - review (a person decides): more plural forms than Qt uses, rich-text tags that differ, glossary terms not used;
-- warnings: placeholder multiplicity in Qt, a plural form without `%n` where the form covers more than one number, whitespace, line breaks, length.
+- warnings: placeholder multiplicity in Qt, another placeholder missing from a plural form that covers one number, whitespace, line breaks, length.
 
 Reordering positional placeholders is allowed. A plural form that covers exactly one number may leave out the count, following Qt's own rule.
 

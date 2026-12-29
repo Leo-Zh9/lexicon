@@ -34,7 +34,7 @@ What the real ones are:
 
 Firefox for iOS had no errors in any of the 12 locales, consistent with Mozilla's own checks in Pontoon.
 
-These are findings from the files; I have not run KeePassXC to watch each one on screen.
+These are findings from the files. Three were later reproduced in the running app (`hunts/evidence/keepassxc/STEPS.md`); the rest were not watched on screen.
 
 ## Labelled corruptions
 
@@ -53,7 +53,7 @@ Up to 300 clean units per case, each corrupted once (seed 20261215). Detection m
 - A duplicated Qt placeholder is a warning by design: `arg()` fills every occurrence, so `%1 %1` is unusual but not broken. In printf a duplicate consumes an extra argument and is an error.
 - Undetected deletions removed a placeholder from a plural form that covers exactly one number, where Qt allows the count to be spelled out ("one row"). Of the five kept as examples, four removed `%n` and one (Estonian) removed a name, `%1`; the validator cannot tell which argument is the count, so that case is only a warning.
 - Every undetected dropped end tag was `</p>` or, in run 3, `</html>`: HTML lets both be omitted, and Qt renders them the same. All 170 drops of a required end tag were caught.
-- The one Firefox miss in run 3: Czech "a 1% dalších" reads as `% d`, a valid printf conversion with a space flag, so the validator sees the placeholder as present. At runtime that string would print a number in the middle of the word. The validator has since been changed to read this as a percentage, not `% d`; the numbers above are from the runs as made.
+- The one Firefox miss in run 3: Czech "a 1% dalších" reads as `% d`, a valid printf conversion with a space flag, so the validator sees the placeholder as present. At runtime that string would print a number in the middle of the word. The validator has since been changed to report this as an error; the numbers above are from the runs as made.
 
 ## Export gate
 

@@ -1,6 +1,6 @@
 # Bug hunt: translations shipped by open-source Qt apps
 
-Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`, `hunts/live.json`. Drafts: `hunts/reports/`. Filed reports: the README's "Bugs found" table.
+Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`, `hunts/live.json`. Drafts: `hunts/reports/`. Filed reports: the table in the README.
 
 ## Scanned
 
@@ -76,4 +76,4 @@ The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that 
 
 ## Drafts
 
-One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). Nextcloud's is filed as nextcloud/desktop#11715; the rest are drafts.
+One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). Nextcloud's, KeePassXC's and qBittorrent's have been filed; the rest are drafts.
