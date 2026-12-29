@@ -39,7 +39,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 | Commits | `7d6fc26`, `01ae269`, `1466455`. |
 | Measurement | experiment D: every approved translation in KeePassXC 2.8.0 (97,633 units) and Firefox iOS 2026-12-14 (23,964); all 168 error findings read and labelled by hand; up to 300 labelled corruptions and 300 benign edits per case; export gate checked against a synthetic release with 100 edited source strings. |
 | Result | user-visible defects in 107 shipped KeePassXC translations (81 distinct messages, 22 locales) (163 real findings of 168, precision 97.0%); 0 on Firefox iOS. Corruptions, frozen rules: added, lookalike and missing-plural cases 300/300, deleted placeholders 284/300 (KeePassXC) and 300/300 (Firefox), 0 of 1,200 benign edits flagged. Export gate: 100 of 100 stale strings flagged, none else. 1.6–2.1 µs per unit. |
-| Limitations | structure only, not meaning; duplicated Qt placeholders are warnings by design; two rule changes and one false-positive fix came from this experiment and are reported as separate runs; labels are mine; only three of the findings were watched in the running KeePassXC app. |
+| Limitations | structure only, not meaning; duplicated Qt placeholders are warnings by design; two rule changes and one false-positive fix came from this experiment and are reported as separate runs; labels are mine; only three of the strings were watched in the running KeePassXC app. |
 | Reproduce | `go run ./benchmarks/validation`, then `python3 benchmarks/validation/labels.py`. |
 
 ## 4. Durable job queue with leases

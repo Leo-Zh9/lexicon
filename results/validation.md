@@ -34,7 +34,7 @@ What the real ones are:
 
 Firefox for iOS had no errors in any of the 12 locales, consistent with Mozilla's own checks in Pontoon.
 
-These are findings from the files. Three were later reproduced in the running app (`hunts/evidence/keepassxc/STEPS.md`); the rest were not watched on screen.
+These are findings from the files. Three of the strings were later reproduced in the running app (`hunts/evidence/keepassxc/STEPS.md`); the rest were not watched on screen.
 
 ## Labelled corruptions
 
