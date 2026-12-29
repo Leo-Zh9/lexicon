@@ -1,8 +1,9 @@
 GO ?= $(shell command -v go 2>/dev/null || echo $(HOME)/sdk/go/bin/go)
 COMPOSE ?= docker compose
 TEST_MYSQL ?= root:lexicon-root@tcp(127.0.0.1:3306)/
+API ?= http://127.0.0.1:8080
 
-.PHONY: build test test-integration up down logs datasets load fixtures-check docker-trim
+.PHONY: build test test-integration up demo down logs datasets load fixtures-check docker-trim
 
 build:
 	$(GO) build -o bin/ ./cmd/...
@@ -17,6 +18,17 @@ test-integration:
 
 up:
 	$(COMPOSE) up -d --build
+
+# Import two releases of the demo app into the running stack. Release 1.1
+# changes a few strings; only those are sent to the worker.
+demo:
+	curl -fsS -o /dev/null -X POST $(API)/api/projects -d '{"slug":"demo","name":"Demo"}'
+	curl -fsS -o /dev/null -X POST $(API)/api/projects/demo/releases -d '{"name":"1.0"}'
+	curl -fsS -o /dev/null -X POST "$(API)/api/projects/demo/releases/1.0/files?resource=demo.ts&locale=en" --data-binary @fixtures/ts/demo_en.ts
+	curl -fsS -o /dev/null -X POST "$(API)/api/projects/demo/releases/1.0/files?resource=demo.ts&locale=de" --data-binary @fixtures/ts/demo_de.ts
+	curl -fsS -o /dev/null -X POST $(API)/api/projects/demo/releases -d '{"name":"1.1"}'
+	curl -fsS -o /dev/null -X POST "$(API)/api/projects/demo/releases/1.1/files?resource=demo.ts&locale=en" --data-binary @fixtures/ts/demo_en_v2.ts
+	@echo "Review: $(API)/review?project=demo&release=1.1&locale=de"
 
 down:
 	$(COMPOSE) down
