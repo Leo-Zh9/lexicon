@@ -11,6 +11,7 @@ import (
 	"path/filepath"
 	"sort"
 	"strings"
+	"unicode/utf8"
 
 	"github.com/Leo-Zh9/lexicon/internal/l10n"
 	"github.com/Leo-Zh9/lexicon/internal/validate"
@@ -93,6 +94,12 @@ func validateFiles(args []string) int {
 	failOn := fs.String("fail-on", "error", "exit 1 on: error, review, or none (report only)")
 	style := fs.String("placeholders", "", "qt or printf (default: from the file format)")
 	fs.Parse(args)
+	switch *failOn {
+	case "error", "review", "none":
+	default:
+		fmt.Fprintf(os.Stderr, "-fail-on must be error, review or none, not %q\n", *failOn)
+		return 2
+	}
 	paths, err := expand(fs.Args())
 	if err != nil {
 		fmt.Fprintln(os.Stderr, err)
@@ -169,6 +176,8 @@ func validateFiles(args []string) int {
 }
 
 // expand turns directory arguments into the .ts and .xliff files below them.
+// TypeScript shares the .ts extension, so a .ts file found this way is kept
+// only if it can be Qt TS. A file named on the command line is always read.
 func expand(args []string) ([]string, error) {
 	var out []string
 	for _, a := range args {
@@ -184,7 +193,19 @@ func expand(args []string) ([]string, error) {
 			if err != nil {
 				return err
 			}
-			if !d.IsDir() && (strings.HasSuffix(p, ".ts") || strings.HasSuffix(p, ".xliff") || strings.HasSuffix(p, ".xlf")) {
+			if err != nil || d.IsDir() {
+				return err
+			}
+			switch filepath.Ext(p) {
+			case ".ts":
+				data, err := os.ReadFile(p)
+				if err != nil {
+					return err
+				}
+				if !isTypeScript(data) {
+					out = append(out, p)
+				}
+			case ".xliff", ".xlf":
 				out = append(out, p)
 			}
 			return nil
@@ -194,6 +215,13 @@ func expand(args []string) ([]string, error) {
 		}
 	}
 	return out, nil
+}
+
+// isTypeScript reports UTF-8 text that is not XML. Anything else, such as a
+// UTF-16 or damaged Qt file, is left for the parser to reject.
+func isTypeScript(data []byte) bool {
+	text := bytes.TrimSpace(bytes.TrimPrefix(data, []byte("\ufeff")))
+	return utf8.Valid(data) && bytes.IndexByte(data, 0) < 0 && !bytes.HasPrefix(text, []byte("<"))
 }
 
 // finished reports a translation that ships: not obsolete, not marked
