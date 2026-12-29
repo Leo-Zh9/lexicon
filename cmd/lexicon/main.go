@@ -116,7 +116,7 @@ func validateFiles(args []string) int {
 		doc, err := l10n.Parse(data)
 		if err != nil {
 			if *github {
-				fmt.Printf("::error file=%s,title=lexicon::%s\n", p, ghEscape(err.Error()))
+				fmt.Printf("::error file=%s,title=lexicon::%s\n", ghProperty(p), ghEscape(err.Error()))
 			} else {
 				fmt.Printf("%s: %v\n", p, err)
 			}
@@ -145,7 +145,7 @@ func validateFiles(args []string) int {
 					if is.Severity == validate.Review {
 						kind = "warning"
 					}
-					fmt.Printf("::%s file=%s,line=%d,title=%s::%s\n", kind, p, u.Line, "lexicon "+is.Rule,
+					fmt.Printf("::%s file=%s,line=%d,title=%s::%s\n", kind, ghProperty(p), u.Line, "lexicon "+is.Rule,
 						ghEscape(fmt.Sprintf("%s (%s: %q → %q)", is.Message, u.Context, short(u.Source), short(strings.Join(u.Forms, " | ")))))
 				}
 				if is.Severity == validate.Error && *failOn != "none" || is.Severity == validate.Review && *failOn == "review" {
@@ -190,9 +190,6 @@ func expand(args []string) ([]string, error) {
 			continue
 		}
 		err = filepath.WalkDir(a, func(p string, d os.DirEntry, err error) error {
-			if err != nil {
-				return err
-			}
 			if err != nil || d.IsDir() {
 				return err
 			}
@@ -236,6 +233,12 @@ func finished(u *l10n.Unit) bool {
 // ghEscape escapes a workflow command message.
 func ghEscape(s string) string {
 	return strings.NewReplacer("%", "%25", "\r", "%0D", "\n", "%0A").Replace(s)
+}
+
+// ghProperty escapes a workflow command property. File names come from the
+// checked-out branch, so one with a line break could start its own command.
+func ghProperty(s string) string {
+	return strings.NewReplacer(":", "%3A", ",", "%2C").Replace(ghEscape(s))
 }
 
 func short(s string) string {

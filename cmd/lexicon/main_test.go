@@ -39,6 +39,7 @@ func TestExpandSkipsTypeScript(t *testing.T) {
 		"i18n/bom.ts":       "\ufeff" + broken,
 		"i18n/conflict.ts":  "<<<<<<< HEAD\n",
 		"i18n/utf16.ts":     "\xff\xfe<\x00T\x00S\x00",
+		"i18n/latin1.ts":    "\xd6ffnen",
 		"i18n/app.xlf":      "<xliff/>",
 		"src/app.ts":        "export const a: number = 1;\n",
 		"src/types.d.ts":    "// types\ndeclare module 'x';\n",
@@ -52,7 +53,7 @@ func TestExpandSkipsTypeScript(t *testing.T) {
 	for i := range got {
 		got[i], _ = filepath.Rel(dir, got[i])
 	}
-	want := []string{"i18n/app.xlf", "i18n/app_de.ts", "i18n/bom.ts", "i18n/conflict.ts", "i18n/utf16.ts"}
+	want := []string{"i18n/app.xlf", "i18n/app_de.ts", "i18n/bom.ts", "i18n/conflict.ts", "i18n/latin1.ts", "i18n/utf16.ts"}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
 	}
@@ -84,5 +85,11 @@ func TestValidateExitCode(t *testing.T) {
 		if got := validateFiles(c.args); got != c.want {
 			t.Errorf("validate %v: exit %d, want %d", c.args, got, c.want)
 		}
+	}
+}
+
+func TestGitHubPropertyEscaping(t *testing.T) {
+	if got, want := ghProperty("a\n::error::x,y%.ts"), "a%0A%3A%3Aerror%3A%3Ax%2Cy%25.ts"; got != want {
+		t.Errorf("got %q, want %q", got, want)
 	}
 }
