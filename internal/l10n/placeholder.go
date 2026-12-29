@@ -4,6 +4,8 @@ import (
 	"regexp"
 	"strconv"
 	"strings"
+	"unicode"
+	"unicode/utf8"
 )
 
 // Placeholder syntax depends on the file: Qt's QString::arg() markers in TS,
@@ -46,9 +48,15 @@ func Placeholders(style, s string) []Placeholder {
 	switch style {
 	case PlaceholdersPrintf:
 		implicit := 0
-		for _, m := range printfArg.FindAllStringSubmatch(s, -1) {
+		for _, loc := range printfArg.FindAllStringSubmatchIndex(s, -1) {
+			m := make([]string, len(loc)/2)
+			for i := range m {
+				if loc[2*i] >= 0 {
+					m[i] = s[loc[2*i]:loc[2*i+1]]
+				}
+			}
 			tok := m[0]
-			if tok == "%%" {
+			if tok == "%%" || isPercentage(s, loc[0], loc[1], m[1] != "", m[2]) {
 				continue
 			}
 			p := Placeholder{Token: tok}
@@ -88,6 +96,26 @@ func Placeholders(style, s string) []Placeholder {
 		}
 	}
 	return out
+}
+
+// isPercentage reports whether a printf match at s[start:end] is really a
+// percent sign followed by a word. "50% off" reads as the specifier "% o" and
+// German "50%iger" as "%i". Positional specifiers and %@ are never taken for
+// text.
+func isPercentage(s string, start, end int, positional bool, conv string) bool {
+	if positional || conv == "@" || conv == "" {
+		return false
+	}
+	before, size := utf8.DecodeLastRuneInString(s[:start])
+	if unicode.IsSpace(before) { // French writes "50 %".
+		before, _ = utf8.DecodeLastRuneInString(s[:start-size])
+	}
+	after, _ := utf8.DecodeRuneInString(s[end:])
+	number, word := unicode.IsDigit(before), unicode.IsLetter(after)
+	if strings.HasPrefix(s[start:end], "% ") {
+		return number || word
+	}
+	return number && word
 }
 
 // PlaceholderKey identifies the argument a placeholder consumes, ignoring

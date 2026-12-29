@@ -1,6 +1,7 @@
 package validate
 
 import (
+	"slices"
 	"testing"
 
 	"github.com/Leo-Zh9/lexicon/internal/l10n"
@@ -69,6 +70,109 @@ func TestValid(t *testing.T) {
 	for _, in := range ok {
 		if is := Check(in); len(is) > 0 {
 			t.Errorf("%q -> %q: unexpected %v", in.Source, in.Forms, is)
+		}
+	}
+}
+
+// found formats a check's result as "rule/severity" in the order returned.
+func found(in Input) []string {
+	var out []string
+	for _, i := range Check(in) {
+		out = append(out, i.Rule+"/"+string(i.Severity))
+	}
+	return out
+}
+
+func TestExactIssues(t *testing.T) {
+	ts := func(src string, forms ...string) Input {
+		return Input{Format: l10n.FormatTS, Locale: "de", Source: src, Forms: forms}
+	}
+	apple := func(src, form string) Input {
+		return Input{Format: l10n.FormatXLIFF, Locale: "de", Source: src, Forms: []string{form}}
+	}
+	plural := func(locale, src string, forms ...string) Input {
+		return Input{Format: l10n.FormatTS, Locale: locale, Source: src, Numerus: true, Forms: forms}
+	}
+	glossary := func(term, src, form string) Input {
+		in := ts(src, form)
+		in.Glossary = []GlossaryTerm{{Source: term, Target: "X"}}
+		return in
+	}
+	cases := []struct {
+		name string
+		in   Input
+		want []string
+	}{
+		// A percent sign before a word is not a printf specifier.
+		{"percent off", apple("Save 50% off today", "Heute 50% sparen"), nil},
+		{"percent off, French spacing", apple("Save 50% off today", "50 % de remise"), nil},
+		{"percent complete", apple("100% complete", "100% abgeschlossen"), nil},
+		{"percent of", apple("Show the % of files", "Anteil der Dateien in % anzeigen"), nil},
+		{"German percent adjective", apple("50% larger", "50%iger Zuwachs"), nil},
+		{"space flag alone is still a specifier", apple("Items: % d", "Elemente"), []string{"placeholder_missing/error"}},
+		{"specifier after a digit", apple("v2 has %d", "v2"), []string{"placeholder_missing/error"}},
+		{"typed percentage instead of specifier", apple("%d and others", "a 1% dalších"), []string{"placeholder_missing/error"}},
+
+		{"integer spellings match", apple("%lu items", "%d Elemente"), nil},
+		{"integer spellings, positions", apple("%1$u of %2$d", "%2$u von %1$d"), nil},
+		{"integer for object", apple("%@ items", "%d Elemente"), []string{"placeholder_type/error"}},
+
+		// "50%" and "$5" from the English are not mistyped placeholders, so
+		// leaving %1 out of a one-count form stays a warning.
+		{"literal percent in a one-count form", plural("de", "%1: %n file(s), 50% done", "Eine Datei, 50% fertig", "%1: %n Dateien, 50% fertig"), []string{"plural_count_missing/warning"}},
+		{"literal price in a one-count form", plural("de", "%1: %n file(s) for $5", "Eine Datei für $5", "%1: %n Dateien für $5"), []string{"plural_count_missing/warning"}},
+		{"lookalike next to a literal", plural("de", "%1: %n file(s), 50% done", "1%: eine Datei, 50% fertig", "%1: %n Dateien, 50% fertig"), []string{"placeholder_missing/error"}},
+		{"percent sign dropped after a placeholder", plural("de", "%1%: %n file(s)", "1%: eine Datei", "%1%: %n Dateien"), []string{"placeholder_missing/error"}},
+
+		{"no forms", ts("Open"), []string{"missing_translation/error"}},
+		{"two forms, not plural", ts("Open", "Öffnen", "Auf"), []string{"plural_forms/error"}},
+		{"count left out of a one-count form", plural("de", "%n file(s)", "Eine Datei", "%n Dateien"), nil},
+		{"Arabic plural, two forms short", plural("ar", "%n file(s)", "%n", "%n", "%n", "%n"), []string{"plural_forms/error"}},
+		{"line breaks lost", ts("One\nTwo", "Eins Zwei"), []string{"newlines/warning"}},
+		{"omitted end tag", ts("<p>A</p>", "<p>B"), nil},
+		{"angle brackets that are not tags", ts("Press <Enter>", "<Eingabe> drücken"), nil},
+		{"errors come first", ts("Open %1 ", "Öffnen"), []string{"placeholder_missing/error", "whitespace/warning"}},
+
+		{"glossary term with an accent", glossary("café", "Find a café nearby", "Suchen"), []string{"glossary_term/review"}},
+		{"glossary term with punctuation", glossary("C++", "Write C++ code", "Code"), []string{"glossary_term/review"}},
+		{"glossary term inside a word", glossary("log", "Open the dialog", "Öffnen"), nil},
+	}
+	for _, c := range cases {
+		if got := found(c.in); !slices.Equal(got, c.want) {
+			t.Errorf("%s: %q -> %q: got %v, want %v", c.name, c.in.Source, c.in.Forms, got, c.want)
+		}
+	}
+}
+
+func TestLength(t *testing.T) {
+	in := Input{Format: l10n.FormatTS, Locale: "de", Source: "OK", Forms: []string{"Einverstanden und weiter"}}
+	if got := found(in); got != nil {
+		t.Errorf("no limit: got %v", got)
+	}
+	in.MaxLengthRatio = 2
+	if got := found(in); !slices.Equal(got, []string{"length/warning"}) {
+		t.Errorf("limit 2: got %v", got)
+	}
+}
+
+// Blocking decides what the export gate and the review UI refuse; Status is
+// what the review table shows.
+func TestBlockingAndStatus(t *testing.T) {
+	issue := func(s Severity) Issue { return Issue{Severity: s} }
+	cases := []struct {
+		issues   []Issue
+		blocking bool
+		status   string
+	}{
+		{nil, false, "ok"},
+		{[]Issue{issue(Warning)}, false, "warning"},
+		{[]Issue{issue(Warning), issue(Review)}, false, "review"},
+		{[]Issue{issue(Review), issue(Warning)}, false, "review"},
+		{[]Issue{issue(Warning), issue(Error)}, true, "error"},
+	}
+	for _, c := range cases {
+		if b, s := Blocking(c.issues), Status(c.issues); b != c.blocking || s != c.status {
+			t.Errorf("%v: blocking %t status %q, want %t %q", c.issues, b, s, c.blocking, c.status)
 		}
 	}
 }

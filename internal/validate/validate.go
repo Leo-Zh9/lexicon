@@ -205,7 +205,7 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 		kept = append(kept, p)
 	}
 	dst = kept
-	looks := lookalike.FindAllString(text, -1)
+	looks := lookalikes(src, source, text)
 	count := func(ps []l10n.Placeholder) (map[string]int, map[int]string) {
 		m := map[string]int{}
 		conv := map[int]string{}
@@ -223,11 +223,19 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 		// A conversion change on the same argument is its own error, not a
 		// missing plus an extra placeholder.
 		for arg, c := range dconv {
-			if sc, ok := sconv[arg]; ok && sc != c && !compatible(sc, c) {
-				add(RulePlaceholderType, Error, form, "argument %d is %%%s in the source but %%%s here", arg, sc, c)
-				delete(sm, fmt.Sprintf("%%%d$%s", arg, sc))
-				delete(dm, fmt.Sprintf("%%%d$%s", arg, c))
+			sc, ok := sconv[arg]
+			if !ok || sc == c {
+				continue
 			}
+			from, to := fmt.Sprintf("%%%d$%s", arg, c), fmt.Sprintf("%%%d$%s", arg, sc)
+			if compatible(sc, c) {
+				// Another spelling of the same argument: count it as the source's.
+				dm[to] += dm[from]
+			} else {
+				add(RulePlaceholderType, Error, form, "argument %d is %%%s in the source but %%%s here", arg, sc, c)
+				delete(sm, to)
+			}
+			delete(dm, from)
 		}
 	}
 	keys := make([]string, 0, len(sm))
@@ -272,6 +280,26 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 	for _, k := range extra {
 		add(RulePlaceholderExtra, Error, form, "placeholder %s is not in the source", k)
 	}
+}
+
+// lookalikes finds markers in a translation that Qt will not substitute.
+// Text the source also shows outside its placeholders ("50%", "$5") is not
+// evidence that a placeholder was mistyped.
+func lookalikes(src []l10n.Placeholder, source, text string) []string {
+	for _, p := range src {
+		source = strings.Replace(source, p.Token, "\x00", 1)
+	}
+	inSource := map[string]bool{}
+	for _, l := range lookalike.FindAllString(source, -1) {
+		inSource[l] = true
+	}
+	var out []string
+	for _, l := range lookalike.FindAllString(text, -1) {
+		if !inSource[l] {
+			out = append(out, l)
+		}
+	}
+	return out
 }
 
 // %d and %ld (both stored as "d") or %@ and %s are not interchangeable, but
@@ -371,8 +399,11 @@ func checkText(in Input, f string, form int, add addFn) {
 func lead(s string) string  { return s[:len(s)-len(strings.TrimLeft(s, " \t\n"))] }
 func trail(s string) string { return s[len(strings.TrimRight(s, " \t\n")):] }
 
+// containsTerm matches a whole word or phrase. It spells out the boundaries
+// because \b knows only ASCII letters and would never match "café" or "C++".
 func containsTerm(text, term string) bool {
-	re, err := regexp.Compile(`(?i)\b` + regexp.QuoteMeta(term) + `\b`)
+	const edge = `[^\p{L}\p{M}\p{N}_]`
+	re, err := regexp.Compile(`(?i)(^|` + edge + `)` + regexp.QuoteMeta(term) + `($|` + edge + `)`)
 	if err != nil {
 		return false
 	}
