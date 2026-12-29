@@ -21,7 +21,9 @@
 - No authentication for the UI or the public API; the reviewer name is a header. Cross-site browser requests are refused by an `Origin` check, but anyone who can reach the port can act as a reviewer. Worker endpoints use a shared token, which defaults to `change-me` in `.env.example` and must be changed outside a laptop.
 - When a re-queued job's model answers with exactly a text a reviewer already rejected, the candidate stays rejected and the pair is queued again at the next scheduling.
 - Validation results are stored when a translation is written. Rule changes apply to new writes and at export, which always re-validates; stored statuses of older translations can lag behind the rules.
-- Glossary checks match whole words case-insensitively and cannot handle inflection; they are review items, not errors.
+- Glossary checks match whole words case-insensitively and cannot handle inflection or an accent encoded differently in the term and the text; they are review items, not errors.
+- In printf strings without a specifier or `%%`, `50% off` and `50%iger` are read as percentages, not as `% o` and `%i`.
+- A plural form that covers one number may leave out `%n`, so a mistyped one there (`٪n`) is not reported.
 - Deterministic validation checks structure and explicit constraints. It says nothing about whether a translation is accurate.
 
 ## Model calls

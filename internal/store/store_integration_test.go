@@ -21,16 +21,27 @@ import (
 // LEXICON_TEST_MYSQL (a root DSN without a database) and migrates it.
 func newStore(t *testing.T) *Store {
 	t.Helper()
-	root := os.Getenv("LEXICON_TEST_MYSQL")
+	root, named := os.LookupEnv("LEXICON_TEST_MYSQL")
 	if root == "" {
-		root = "root:lexicon-root@tcp(127.0.0.1:3306)/"
+		root, named = "root:lexicon-root@tcp(127.0.0.1:3306)/", false
 	}
 	admin, err := db.OpenMySQL(root)
 	if err != nil {
 		t.Fatal(err)
 	}
 	ctx := context.Background()
-	if err := db.Wait(ctx, admin); err != nil {
+	// A server named in the environment must be there, so CI cannot pass by
+	// skipping. Without one, skip.
+	wait := 3 * time.Second
+	if named {
+		wait = 60 * time.Second
+	}
+	wctx, cancel := context.WithTimeout(ctx, wait)
+	defer cancel()
+	if err := db.Wait(wctx, admin); err != nil {
+		if named {
+			t.Fatal("no MySQL:", err)
+		}
 		t.Skip("no MySQL:", err)
 	}
 	name := fmt.Sprintf("lexicon_it_%d", time.Now().UnixNano())

@@ -21,6 +21,8 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version: '1.27.4'
+      - name: gofmt
+        run: test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
       - run: go vet ./...
       - run: go test ./...
       - name: Integration tests
@@ -44,6 +46,44 @@ jobs:
         working-directory: worker
       - run: uv run pytest -q tests
         working-directory: worker
+
+  # The README's quick start, as written, then end-to-end checks on that stack.
+  quickstart:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Quick start
+        run: |
+          cp .env.example .env
+          make up
+          make demo
+      - name: The review page loads and the worker drafts the changed strings
+        run: |
+          curl -fsS -o /dev/null "http://127.0.0.1:8080/review?project=demo&release=1.1&locale=de"
+          for _ in $(seq 60); do
+            stats=$(curl -fsS http://127.0.0.1:8080/api/projects/demo/releases/1.1/stats)
+            if jq -e '.queue.done > 0 and .queue.pending == 0 and .queue.leased == 0 and .queue.failed == 0' <<<"$stats" >/dev/null; then
+              jq '{changes, queue, locales}' <<<"$stats"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "$stats"
+          docker compose logs worker
+          exit 1
+      - name: Re-import writes nothing, exports are identical, an incomplete release is refused
+        run: ci/determinism.sh
+      - name: The retrieval index follows approvals
+        working-directory: worker
+        run: |
+          docker compose stop worker
+          uv sync --frozen --python 3.12
+          LEXICON_IT=1 uv run pytest -q tests/test_integration.py
+      - name: Logs
+        if: failure()
+        run: docker compose logs --tail 200
 
   action:
     runs-on: ubuntu-24.04

@@ -39,7 +39,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 | Commits | `7d6fc26`, `01ae269`, `1466455`. |
 | Measurement | experiment D: every approved translation in KeePassXC 2.8.0 (97,633 units) and Firefox iOS 2026-12-14 (23,964); all 168 error findings read and labelled by hand; up to 300 labelled corruptions and 300 benign edits per case; export gate checked against a synthetic release with 100 edited source strings. |
 | Result | user-visible defects in 107 shipped KeePassXC translations (81 distinct messages, 22 locales) (163 real findings of 168, precision 97.0%); 0 on Firefox iOS. Corruptions, frozen rules: added, lookalike and missing-plural cases 300/300, deleted placeholders 284/300 (KeePassXC) and 300/300 (Firefox), 0 of 1,200 benign edits flagged. Export gate: 100 of 100 stale strings flagged, none else. 1.6–2.1 µs per unit. |
-| Limitations | structure only, not meaning; duplicated Qt placeholders are warnings by design; two rule changes and one false-positive fix came from this experiment and are reported as separate runs; labels are mine and the effects were not watched in the running KeePassXC app. |
+| Limitations | structure only, not meaning; duplicated Qt placeholders are warnings by design; two rule changes and one false-positive fix came from this experiment and are reported as separate runs; labels are mine; only three of the strings were watched in the running KeePassXC app. |
 | Reproduce | `go run ./benchmarks/validation`, then `python3 benchmarks/validation/labels.py`. |
 
 ## 4. Durable job queue with leases
@@ -74,7 +74,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 
 - Jenkins pipeline run locally from `ci/jenkins` with Configuration as Code; passed every stage on `91776df` and again on `d856546` (logs in `results/ci/`): build, unit tests, fixture round trips and rejections, containerized MySQL and pgvector with migrations, integration tests, determinism check, validation report. Reproduce: [docs/ci.md](ci.md).
 
-- GitHub Actions (`.github/workflows/ci.yml`) runs vet, unit and integration tests against a MySQL service, fixture round trips, the WebAssembly build, the worker tests and a self-test of the translation-check action on every push; green on `633edbd`.
+- GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and push to `main`: gofmt, vet, unit and integration tests against a MySQL service, fixture round trips, the WebAssembly build, the worker tests, the README quick start with the determinism check and the index integration test on that stack, and a self-test of the translation-check action.
 
 ## 8. Bug hunt over shipped translations
 
@@ -82,7 +82,7 @@ What each capability is, where it lives, how it was measured and how to reproduc
 |---|---|
 | Capability | the validator run over the `.ts` files open-source Qt applications ship in a release, each finding confirmed with Qt's own `lrelease` and `QTranslator`, rechecked on the default branch, checked against the code at the tag with lupdate, and turned into one draft report per project for its translation platform. |
 | Files | `hunts/` (`fetch.py`, `confirm/confirm.py`, `recheck.py`, `live.py`, `drafts.py`, `issue_*.py`), `cmd/lexicon/hunt.go`, line tracking in `internal/l10n`. |
-| Result | 24 projects, 1,154 files, 2,920,845 finished translations; 5,624 validator errors, 5,277 shown by Qt as visible to users (rich text laid out with `QTextDocument`; plural fallbacks where the translation was English already are not counted), 5,158 still on the default branch, 3,820 distinct strings reported after excluding strings the released code no longer uses, empty sources, harmless cases and lost-bold-only markup. Read by hand: 104, of which 98 real, 5 lost bold only, 1 false positive. Four false-positive classes found during the hunt were fixed with tests before counting. |
+| Result | 24 projects, 1,154 files, 2,920,845 finished translations; 5,623 validator errors, 5,276 shown by Qt as visible to users (rich text laid out with `QTextDocument`; plural fallbacks where the translation was English already are not counted), 5,158 still on the default branch, 3,816 distinct strings reported after excluding strings the released code no longer uses, empty sources, harmless cases and lost-bold-only markup. Read by hand: 104, of which 98 real, 5 lost bold only, 1 false positive. Four false-positive classes found during the hunt were fixed with tests before counting. |
 
 Filed reports and their status, refreshed daily by `scripts/bugs.py`:
 
@@ -96,8 +96,8 @@ Filed reports and their status, refreshed daily by `scripts/bugs.py`:
 
 | | |
 |---|---|
-| Limitations | 42 rich-text findings render close to the English and are not reported; no maintainer had confirmed any report when they were filed; the table above tracks their answers. `live.py` relies on lupdate plus a text search: a message whose text survives elsewhere in the code counts as live, so those matches are read by hand before filing. |
-| Live runs | Before a report goes out, its examples are reproduced in the released app on a virtual display (`ops/live/`), with window screenshots and steps in `hunts/evidence/`. Done for KeePassXC 2.8.0, qBittorrent 5.3.1, Mixxx 2.5.6, Shotcut 26.11.15, Tiled 1.12.2 and Flameshot 15.0.0. Nextcloud 35.0.6 is not reproduced live and is on hold: its strings need a signed-in, syncing client (`hunts/evidence/nextcloud/STEPS.md`). |
+| Limitations | 258 rich-text findings render close to the English or only lose bold, and are not reported; no maintainer has confirmed a report, and all three were filed before any live run (KeePassXC and qBittorrent were reproduced afterwards); the table above tracks their status. `live.py` relies on lupdate plus a text search: a message whose text survives elsewhere in the code counts as live, so those matches are read by hand before filing. |
+| Live runs | Examples are reproduced in the released app on a virtual display (`ops/live/`), with window screenshots and steps in `hunts/evidence/`. Done for KeePassXC 2.8.0, qBittorrent 5.3.1, Mixxx 2.5.6, Shotcut 26.11.15, Tiled 1.12.2 and Flameshot 15.0.0. Nextcloud 35.0.6 is not reproduced live and is on hold: its strings need a signed-in, syncing client (`hunts/evidence/nextcloud/STEPS.md`). |
 | Reproduce | `python3 hunts/fetch.py && ./bin/lexicon hunt`, then `confirm.py`, `recheck.py`, `live.py`, `drafts.py` as in `hunts/README.md`. |
 
 ## 9. Translation check for other projects' CI
@@ -106,7 +106,7 @@ Filed reports and their status, refreshed daily by `scripts/bugs.py`:
 
 ## 10. In-browser checker
 
-- `cmd/wasm` compiles the same validator and a release diff (`internal/l10n/diff.go`) to WebAssembly; `site/` is a static page that checks a dropped file or diffs two releases without uploading anything, plus a gallery of the hunt with links to each line. Tested in Chrome at desktop and phone widths. Deployed by `.github/workflows/site.yml` once Pages is enabled.
+- `cmd/wasm` compiles the same validator and a release diff (`internal/l10n/diff.go`) to WebAssembly; `site/` is a static page that checks a dropped file or diffs two releases without uploading anything, plus a gallery of the hunt with links to each line. Tested in Chrome at desktop and phone widths. Deployed by hand with `.github/workflows/site.yml`.
 
 ## Not done
 

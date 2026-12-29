@@ -11,6 +11,7 @@ import (
 	"path/filepath"
 	"sort"
 	"strings"
+	"unicode/utf8"
 
 	"github.com/Leo-Zh9/lexicon/internal/l10n"
 	"github.com/Leo-Zh9/lexicon/internal/validate"
@@ -93,6 +94,12 @@ func validateFiles(args []string) int {
 	failOn := fs.String("fail-on", "error", "exit 1 on: error, review, or none (report only)")
 	style := fs.String("placeholders", "", "qt or printf (default: from the file format)")
 	fs.Parse(args)
+	switch *failOn {
+	case "error", "review", "none":
+	default:
+		fmt.Fprintf(os.Stderr, "-fail-on must be error, review or none, not %q\n", *failOn)
+		return 2
+	}
 	paths, err := expand(fs.Args())
 	if err != nil {
 		fmt.Fprintln(os.Stderr, err)
@@ -109,7 +116,7 @@ func validateFiles(args []string) int {
 		doc, err := l10n.Parse(data)
 		if err != nil {
 			if *github {
-				fmt.Printf("::error file=%s,title=lexicon::%s\n", p, ghEscape(err.Error()))
+				fmt.Printf("::error file=%s,title=lexicon::%s\n", ghProperty(p), ghEscape(err.Error()))
 			} else {
 				fmt.Printf("%s: %v\n", p, err)
 			}
@@ -138,7 +145,7 @@ func validateFiles(args []string) int {
 					if is.Severity == validate.Review {
 						kind = "warning"
 					}
-					fmt.Printf("::%s file=%s,line=%d,title=%s::%s\n", kind, p, u.Line, "lexicon "+is.Rule,
+					fmt.Printf("::%s file=%s,line=%d,title=%s::%s\n", kind, ghProperty(p), u.Line, "lexicon "+is.Rule,
 						ghEscape(fmt.Sprintf("%s (%s: %q → %q)", is.Message, u.Context, short(u.Source), short(strings.Join(u.Forms, " | ")))))
 				}
 				if is.Severity == validate.Error && *failOn != "none" || is.Severity == validate.Review && *failOn == "review" {
@@ -169,6 +176,8 @@ func validateFiles(args []string) int {
 }
 
 // expand turns directory arguments into the .ts and .xliff files below them.
+// TypeScript shares the .ts extension, so a .ts file found this way is kept
+// only if it can be Qt TS. A file named on the command line is always read.
 func expand(args []string) ([]string, error) {
 	var out []string
 	for _, a := range args {
@@ -181,10 +190,19 @@ func expand(args []string) ([]string, error) {
 			continue
 		}
 		err = filepath.WalkDir(a, func(p string, d os.DirEntry, err error) error {
-			if err != nil {
+			if err != nil || d.IsDir() {
 				return err
 			}
-			if !d.IsDir() && (strings.HasSuffix(p, ".ts") || strings.HasSuffix(p, ".xliff") || strings.HasSuffix(p, ".xlf")) {
+			switch filepath.Ext(p) {
+			case ".ts":
+				data, err := os.ReadFile(p)
+				if err != nil {
+					return err
+				}
+				if !isTypeScript(data) {
+					out = append(out, p)
+				}
+			case ".xliff", ".xlf":
 				out = append(out, p)
 			}
 			return nil
@@ -194,6 +212,13 @@ func expand(args []string) ([]string, error) {
 		}
 	}
 	return out, nil
+}
+
+// isTypeScript reports UTF-8 text that is not XML. Anything else, such as a
+// UTF-16 or damaged Qt file, is left for the parser to reject.
+func isTypeScript(data []byte) bool {
+	text := bytes.TrimSpace(bytes.TrimPrefix(data, []byte("\ufeff")))
+	return utf8.Valid(data) && bytes.IndexByte(data, 0) < 0 && !bytes.HasPrefix(text, []byte("<"))
 }
 
 // finished reports a translation that ships: not obsolete, not marked
@@ -208,6 +233,12 @@ func finished(u *l10n.Unit) bool {
 // ghEscape escapes a workflow command message.
 func ghEscape(s string) string {
 	return strings.NewReplacer("%", "%25", "\r", "%0D", "\n", "%0A").Replace(s)
+}
+
+// ghProperty escapes a workflow command property. File names come from the
+// checked-out branch, so one with a line break could start its own command.
+func ghProperty(s string) string {
+	return strings.NewReplacer(":", "%3A", ",", "%2C").Replace(ghEscape(s))
 }
 
 func short(s string) string {

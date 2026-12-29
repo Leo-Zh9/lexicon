@@ -1,6 +1,6 @@
 # Bug hunt: translations shipped by open-source Qt apps
 
-Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`, `hunts/live.json`. Drafts: `hunts/reports/`. Filed reports: the README's "Bugs found" table.
+Method in `hunts/README.md`. Raw: `hunts/findings/`, `hunts/confirmed/`, `hunts/recheck.json`, `hunts/live.json`. Drafts: `hunts/reports/`. Filed reports: the table in the README.
 
 ## Scanned
 
@@ -45,8 +45,8 @@ What users get, per Qt:
 | | |
 |---|---|
 | Nextcloud, Persian | "1% از 2% در استفاده" for "«A» of «B» in use" |
-| QGIS, Tamil (most of its 2,612) | "கணிப்பு (% 1)" for "Projection («A»)" |
-| Nextcloud, Irish (327 strings) | "Earráid agus eolaire % 1 á oscailt" for "Error while opening directory «A»" |
+| QGIS, Tamil (2,046 of its 2,597) | "கணிப்பு (% 1)" for "Projection («A»)" |
+| Nextcloud, Irish (212 strings) | "Earráid agus eolaire % 1 á oscailt" for "Error while opening directory «A»" |
 | KeePassXC, Khmer (41 plural messages) | the English text for every count: the file has one plural form where Qt's rule for Khmer has two, and Qt falls back to the source |
 | KeePassXC, Arabic | "تم تسريب كلمة مرور لـ'«A»' ٪2 مرة!" for "Password for '«A»' has been leaked «B» time(s)!" |
 | Mumble, Albanian | translations attached to the wrong messages, e.g. "Deny «A»" shown as "Mohoje" with the value gone |
@@ -60,7 +60,7 @@ Two more kinds of finding, not counted above because they are not about a single
 ## How much of it is real
 
 - I read a random sample of 60 reported findings (6 per project for the first ten, seed 20261215): 59 real, 1 a message with an empty English source, a class now excluded. Eight more from QGIS, read after it was added: all real. 36 more from the 13 projects added last (3 each where there were findings): 31 real and 5 that only lost bold text, which led to counting lost bold as minor.
-- Qt showed no problem for 57 findings, 42 of them rich-text tags that render close enough to the English (for example a missing `</strong>` at the very end of a string). Those are not reported.
+- Qt showed no problem for 347 findings (5,623 found, 5,276 shown), 258 of them rich-text tags that render close enough to the English (for example a missing `</strong>` at the very end of a string) or only lose bold. Those are not reported.
 - False positives found during the hunt, each fixed in the validator with a test before the numbers above were taken:
   - `uz@Latn` rejected as a locale (562 findings on qBittorrent);
   - Turkish `%100` for "100%" read as a placeholder (18 on Shotcut);
@@ -76,4 +76,4 @@ The projects' own checks miss these: a Nextcloud maintainer noted in #9558 that 
 
 ## Drafts
 
-One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). Nextcloud's is filed as nextcloud/desktop#11715; the rest are drafts.
+One draft per project in `hunts/reports/<project>.md`, with a CSV of every string and line to attach. Each follows the project's bug template and says where the fix belongs (the translation platform, not a PR against synced files). Nextcloud's, KeePassXC's and qBittorrent's have been filed; the rest are drafts.

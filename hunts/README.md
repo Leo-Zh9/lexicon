@@ -11,6 +11,6 @@ The validator run over the translation files that open-source Qt applications sh
 
 Before a report is filed, its examples are also checked by hand against the code at the tag: the string is reachable in normal use (including which branch of the code runs, such as singular versus plural prompts or a Qt version check), the language is shipped and selectable (in the app or through the OS language), and, where a project commits compiled `.qm` files, the shipped `.qm` says the same. Findings ruled out this way are listed with the reason in `excluded.json`. Each project's contribution rules are read before a report is filed.
 
-Filed reports and their status: `../README.md#bugs-found`. Results: `../results/hunt.md`.
+Filed reports and their status: `../README.md#what-it-found`. Results: `../results/hunt.md`.
 
 The findings quote short strings from each project's translations, under the projects' own licences.

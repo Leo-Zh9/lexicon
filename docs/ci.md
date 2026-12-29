@@ -43,5 +43,5 @@ The databases and built images are removed after every build.
 - Jenkins runs as root in its container so the pipeline can use the host's Docker socket. Fine on a laptop; not a setup for a shared server.
 - Jenkins listens on 8080 inside its own container, so the API under test runs on 18080 there.
 - Passing runs are kept in `results/ci/`: the first on `91776df`, the latest on `d856546`. Jenkins takes its node offline when the Docker VM has under about 1 GB free, which happened once on this laptop.
-- GitHub Actions (`.github/workflows/ci.yml`) runs the same checks on every push, plus the translation-check action's self-test.
+- GitHub Actions (`.github/workflows/ci.yml`) covers these on every pull request and push to `main`, against the README's quick-start stack, plus the translation-check action's self-test. It does not build the validation report.
 - The build makes the API and worker images and pulls MySQL, pgvector, Go and Python images: allow about 4 GB of free Docker disk.
