@@ -112,7 +112,25 @@ func TestExactIssues(t *testing.T) {
 		{"space flag alone is still a specifier", apple("Items: % d", "Elemente"), []string{"placeholder_missing/error"}},
 		{"specifier after a digit", apple("v2 has %d", "v2"), []string{"placeholder_missing/error"}},
 		{"specifier before a Chinese counter", apple("%d items", "共2 %d个"), nil},
-		{"typed percentage instead of specifier", apple("%d and others", "a 1% dalších"), []string{"placeholder_missing/error"}},
+		{"percent before a width", apple("Get a 10% 3D bonus", "10% Bonus"), nil},
+		{"percent range, Spanish spacing", apple("From 50% to 60%", "Del 50 % a 60 %"), nil},
+		{"Estonian percent suffix", apple("50% larger", "50%line kasv"), nil},
+
+		{"space flag before a Chinese counter", apple("Items: % d", "% d个"), nil},
+		{"bare percent in the source as well", apple("50% off %@", "50% auf %@"), nil},
+		{"object specifier with a space", apple("Room 5 %@", "Raum 5 % @"), nil},
+
+		// Broken translations that must not pass as percentages.
+		{"typed percentage instead of specifier", apple("%d and others", "a 1% dalších"), []string{"placeholder_extra/error", "placeholder_missing/error"}},
+		{"unescaped percent next to a specifier", apple("%d%% done", "%d% abgeschlossen"), []string{"placeholder_extra/error"}},
+		{"unescaped percent", apple("100%% complete", "100% abgeschlossen"), []string{"placeholder_extra/error"}},
+		{"unescaped percent, French spacing", apple("%1$d%% of %2$@", "%1$d % de %2$@"), []string{"placeholder_extra/error"}},
+		{"unescaped percent suffix", apple("50%% more %@", "50%iger Zuwachs %@"), []string{"placeholder_extra/error"}},
+		{"specifier between a digit and a letter dropped", apple("x2%dpx", "x2 px"), []string{"placeholder_missing/error"}},
+		{"specifier between a digit and a letter added", apple("2 px", "2%dpx"), []string{"placeholder_extra/error"}},
+		{"specifier after a digit added", apple("Level 2", "Stufe 2%i"), []string{"placeholder_extra/error"}},
+		{"specifier between a digit and a letter kept", apple("x2%ipx", "x2%ipx"), nil},
+		{"space flag with a precision dropped", apple("Off by % .2fkm", "Abweichung"), []string{"placeholder_missing/error"}},
 
 		{"integer spellings match", apple("%lu items", "%d Elemente"), nil},
 		{"integer spellings, positions", apple("%1$u of %2$d", "%2$u von %1$d"), nil},
@@ -123,6 +141,7 @@ func TestExactIssues(t *testing.T) {
 		{"literal percent in a one-count form", plural("de", "%1: %n file(s), 50% done", "Eine Datei, 50% fertig", "%1: %n Dateien, 50% fertig"), []string{"plural_count_missing/warning"}},
 		{"literal price in a one-count form", plural("de", "%1: %n file(s) for $5", "Eine Datei für $5", "%1: %n Dateien für $5"), []string{"plural_count_missing/warning"}},
 		{"lookalike next to a literal", plural("de", "%1: %n file(s), 50% done", "1%: eine Datei, 50% fertig", "%1: %n Dateien, 50% fertig"), []string{"placeholder_missing/error"}},
+		{"literal with the placeholder's number", plural("de", "%1: %n file(s), 1% done", "1%: eine Datei", "%1: %n Dateien, 1% fertig"), []string{"placeholder_missing/error"}},
 		{"percent sign dropped after a placeholder", plural("de", "%1%: %n file(s)", "1%: eine Datei", "%1%: %n Dateien"), []string{"placeholder_missing/error"}},
 
 		{"no forms", ts("Open"), []string{"missing_translation/error"}},
@@ -136,6 +155,9 @@ func TestExactIssues(t *testing.T) {
 
 		{"glossary term with an accent", glossary("café", "Find a café nearby", "Suchen"), []string{"glossary_term/review"}},
 		{"glossary term with punctuation", glossary("C++", "Write C++ code", "Code"), []string{"glossary_term/review"}},
+		{"glossary term before a number", glossary("C++", "Needs C++20", "Code"), []string{"glossary_term/review"}},
+		{"glossary term starting with a symbol", glossary(".NET", "An ASP.NET page", "Seite"), []string{"glossary_term/review"}},
+		{"glossary term inside an accented word", glossary("caf", "Find a café", "Suchen"), nil},
 		{"glossary term inside a word", glossary("log", "Open the dialog", "Öffnen"), nil},
 	}
 	for _, c := range cases {

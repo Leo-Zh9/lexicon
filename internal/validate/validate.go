@@ -6,8 +6,11 @@ package validate
 import (
 	"fmt"
 	"regexp"
+	"slices"
 	"sort"
+	"strconv"
 	"strings"
+	"unicode"
 	"unicode/utf8"
 
 	"github.com/Leo-Zh9/lexicon/internal/l10n"
@@ -107,7 +110,9 @@ func Check(in Input) []Issue {
 	if style == "" {
 		style = l10n.DefaultPlaceholderStyle(in.Format)
 	}
-	src := l10n.Placeholders(style, in.Source)
+	src, percents := l10n.SourcePlaceholders(style, in.Source)
+	// A source that a formatter reads and that has no bare percent sign.
+	escaped := len(percents) == 0 && (len(src) > 0 || strings.Contains(in.Source, "%%"))
 	srcTags := sourceMarkup(in)
 	for i, f := range in.Forms {
 		if strings.TrimSpace(f) == "" {
@@ -119,7 +124,7 @@ func Check(in Input) []Issue {
 			continue
 		}
 		countOptional := in.Numerus && i < len(rule.CountOptional) && rule.CountOptional[i]
-		checkPlaceholders(style, src, in.Source, f, i, countOptional, in.Numerus, add)
+		checkPlaceholders(style, src, in.Source, f, i, escaped, countOptional, in.Numerus, add)
 		checkMarkup(in, srcTags, f, i, add)
 		checkText(in, f, i, add)
 	}
@@ -187,8 +192,14 @@ func percentLiteral(source, number string) bool {
 	return regexp.MustCompile(`(^|[^%0-9])` + number + `( ?%|[/–-][0-9]+ ?%)`).MatchString(source)
 }
 
-func checkPlaceholders(style string, src []l10n.Placeholder, source, text string, form int, countOptional, numerus bool, add addFn) {
-	dst := l10n.Placeholders(style, text)
+func checkPlaceholders(style string, src []l10n.Placeholder, source, text string, form int, escaped, countOptional, numerus bool, add addFn) {
+	dst, percents := l10n.TranslationPlaceholders(style, text, src)
+	if escaped {
+		// "100% fertig" for "100%% done" makes the formatter read "% f".
+		for _, p := range percents {
+			add(RulePlaceholderExtra, Error, form, "%q is read as a placeholder; write %%%% for a percent sign", p)
+		}
+	}
 	// Some languages write the percent sign before the number ("%10" for
 	// "10%" in Turkish). A %N whose number the source writes as a literal
 	// percentage, and that is not a source argument, is that.
@@ -283,19 +294,19 @@ func checkPlaceholders(style string, src []l10n.Placeholder, source, text string
 }
 
 // lookalikes finds markers in a translation that Qt will not substitute.
-// Text the source also shows outside its placeholders ("50%", "$5") is not
-// evidence that a placeholder was mistyped.
+// Text the source also shows ("50%", "$5") is not evidence that a placeholder
+// was mistyped, unless it has a placeholder's number: "1%" may be a mistyped
+// %1.
 func lookalikes(src []l10n.Placeholder, source, text string) []string {
-	for _, p := range src {
-		source = strings.Replace(source, p.Token, "\x00", 1)
-	}
 	inSource := map[string]bool{}
 	for _, l := range lookalike.FindAllString(source, -1) {
 		inSource[l] = true
 	}
 	var out []string
 	for _, l := range lookalike.FindAllString(text, -1) {
-		if !inSource[l] {
+		n, _ := strconv.Atoi(strings.Trim(l, "٪﹪％%$ L"))
+		isArg := slices.ContainsFunc(src, func(p l10n.Placeholder) bool { return p.Conv != "n" && p.Arg == n })
+		if isArg || !inSource[l] {
 			out = append(out, l)
 		}
 	}
@@ -400,14 +411,23 @@ func lead(s string) string  { return s[:len(s)-len(strings.TrimLeft(s, " \t\n"))
 func trail(s string) string { return s[len(strings.TrimRight(s, " \t\n")):] }
 
 // containsTerm matches a whole word or phrase. It spells out the boundaries
-// because \b knows only ASCII letters and would never match "café" or "C++".
+// because \b knows only ASCII letters and would never match "café". A term that
+// ends in a symbol needs no boundary there: "C++" is in "C++20".
 func containsTerm(text, term string) bool {
-	const edge = `[^\p{L}\p{M}\p{N}_]`
-	re, err := regexp.Compile(`(?i)(^|` + edge + `)` + regexp.QuoteMeta(term) + `($|` + edge + `)`)
-	if err != nil {
-		return false
+	const notWord = `[^\p{L}\p{M}\p{N}_]`
+	pattern := regexp.QuoteMeta(term)
+	if r, _ := utf8.DecodeRuneInString(term); isWord(r) {
+		pattern = `(^|` + notWord + `)` + pattern
 	}
-	return re.MatchString(text)
+	if r, _ := utf8.DecodeLastRuneInString(term); isWord(r) {
+		pattern += `($|` + notWord + `)`
+	}
+	re, err := regexp.Compile(`(?i)` + pattern)
+	return err == nil && term != "" && re.MatchString(text)
+}
+
+func isWord(r rune) bool {
+	return unicode.IsLetter(r) || unicode.IsMark(r) || unicode.IsNumber(r) || r == '_'
 }
 
 // Blocking reports whether any issue blocks approval or export.
