@@ -111,6 +111,7 @@ func TestExactIssues(t *testing.T) {
 		{"German percent adjective", apple("50% larger", "50%iger Zuwachs"), nil},
 		{"space flag alone is still a specifier", apple("Items: % d", "Elemente"), []string{"placeholder_missing/error"}},
 		{"specifier after a digit", apple("v2 has %d", "v2"), []string{"placeholder_missing/error"}},
+		{"specifier before a Chinese counter", apple("%d items", "共2 %d个"), nil},
 		{"typed percentage instead of specifier", apple("%d and others", "a 1% dalších"), []string{"placeholder_missing/error"}},
 
 		{"integer spellings match", apple("%lu items", "%d Elemente"), nil},

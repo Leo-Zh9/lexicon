@@ -111,7 +111,8 @@ func isPercentage(s string, start, end int, positional bool, conv string) bool {
 		before, _ = utf8.DecodeLastRuneInString(s[:start-size])
 	}
 	after, _ := utf8.DecodeRuneInString(s[end:])
-	number, word := unicode.IsDigit(before), unicode.IsLetter(after)
+	// Latin only: Chinese and Japanese write a word right after a specifier.
+	number, word := unicode.IsDigit(before), unicode.Is(unicode.Latin, after)
 	if strings.HasPrefix(s[start:end], "% ") {
 		return number || word
 	}
